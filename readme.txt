@@ -1,10 +1,10 @@
 === SmokyPost – Social Auto Share for Posts and Pages ===
-Contributors: smokypost
+Contributors: smokysystems
 Tags: auto post, social sharing, facebook, instagram, linkedin
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.1
+Stable tag: 0.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -143,6 +143,9 @@ See the External service section above for exactly what is sent and when.
 
 == Upgrade Notice ==
 
+= 0.2.2 =
+No changes for users. The plugin is now published under the SmokySystems account.
+
 = 0.2.1 =
 New "Delete shared posts" button in the post list and the editor.
 
@@ -207,6 +210,9 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.2.2 =
+* The plugin is now published under the SmokySystems WordPress.org account. No changes to how it works.
 
 = 0.2.1 =
 * New: "Delete shared posts" in the post list and in the editor takes an item's posts down again without deleting the item. A confirmation is shown first. Instagram does not allow other apps to delete posts, so you are reminded to delete that one in the app.
