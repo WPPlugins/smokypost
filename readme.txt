@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, linkedin
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.2
+Stable tag: 0.2.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,9 @@ Automatically share new and old posts and pages to your social media accounts. N
 
 SmokyPost shares your WordPress posts and pages to your social media accounts when you publish them. Connect your accounts in a few clicks, choose a page for each platform, and keep publishing as usual. You do not need developer accounts or API keys: you sign in with your normal account and SmokyPost does the rest.
 
-Facebook Pages, Instagram business accounts, LinkedIn company pages, Bluesky, Mastodon, Threads and Tumblr are supported today. More platforms are on the way.
+**Available now:** Bluesky and Mastodon.
+
+**Coming soon:** Facebook Pages, Instagram business accounts, LinkedIn company pages, Threads and Tumblr. The plugin is ready for them, but the platforms have to approve SmokyPost before everyone can connect an account. Until then, connecting these may not work yet. More platforms are on the way.
 
 = What you get =
 
@@ -34,7 +36,7 @@ Facebook Pages, Instagram business accounts, LinkedIn company pages, Bluesky, Ma
 = How it works =
 
 1. Install and activate the plugin, then create a free SmokyPost account from the SmokyPost screen in your WordPress admin.
-2. Connect Facebook, Instagram, LinkedIn, Bluesky, Mastodon, Threads and Tumblr and choose a page or account for each.
+2. Connect Bluesky or Mastodon and choose an account. Facebook, Instagram, LinkedIn, Threads and Tumblr follow as soon as each platform approves SmokyPost.
 3. Publish a post. SmokyPost shares it with its title, excerpt, link and image.
 
 = Free and paid plans =
@@ -83,7 +85,7 @@ No. You sign in with your normal account; SmokyPost uses its own apps.
 
 = Which platforms are supported? =
 
-Facebook Pages, Instagram business and creator accounts, LinkedIn company pages, Bluesky accounts, Mastodon accounts (any Mastodon server), Threads profiles and Tumblr blogs. More platforms are planned.
+Bluesky accounts and Mastodon accounts (any Mastodon server) work today. Facebook Pages, Instagram business and creator accounts, LinkedIn company pages, Threads profiles and Tumblr blogs are coming soon: SmokyPost is built for them, but each platform has to approve it before everyone can connect. More platforms are planned.
 
 = Is it free? =
 
@@ -142,6 +144,9 @@ See the External service section above for exactly what is sent and when.
 5. Settings: content types, message template, hashtags, default image and rules for automatically created items.
 
 == Upgrade Notice ==
+
+= 0.2.3 =
+No changes to how the plugin works. The description now says which platforms work today.
 
 = 0.2.2 =
 No changes for users. The plugin is now published under the SmokySystems account.
@@ -210,6 +215,9 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.2.3 =
+* The description now says which platforms work today (Bluesky, Mastodon) and which are coming soon once each platform approves SmokyPost.
 
 = 0.2.2 =
 * The plugin is now published under the SmokySystems WordPress.org account. No changes to how it works.
