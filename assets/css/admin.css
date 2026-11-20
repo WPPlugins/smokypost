@@ -12,7 +12,7 @@
 .smokypost-status .is-ok a, .smokypost-status .is-ok { color: #008a20; }
 .smokypost-status .is-failed, .smokypost-status .is-removal_failed { color: #b32d2e; }
 .smokypost-status .is-removed, .smokypost-status .is-removing, .smokypost-status .is-removal_queued { color: #646970; }
-.smokypost-badges { display: inline-flex; gap: 4px; }
+.smokypost-badges { display: inline-flex; flex-wrap: wrap; gap: 4px; max-width: 100%; }
 .smokypost-badge { display: inline-block; min-width: 22px; padding: 1px 4px; border-radius: 3px; font-size: 11px; line-height: 18px; text-align: center; background: #f0f0f1; color: #50575e; }
 .smokypost-badge.is-ok { background: #e6f4ea; color: #006b1b; }
 .smokypost-badge.is-failed { background: #fcf0f1; color: #b32d2e; }

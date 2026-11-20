@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, linkedin
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.3
+Stable tag: 0.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -145,6 +145,9 @@ See the External service section above for exactly what is sent and when.
 
 == Upgrade Notice ==
 
+= 0.2.4 =
+Fixes the SmokyPost column in the post list, which ran out of its table when many platforms are connected.
+
 = 0.2.3 =
 No changes to how the plugin works. The description now says which platforms work today.
 
@@ -215,6 +218,9 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.2.4 =
+* Fix: the SmokyPost column in the post list no longer runs out of the table when many platforms are connected. The platform badges now wrap onto a second line.
 
 = 0.2.3 =
 * The description now says which platforms work today (Bluesky, Mastodon) and which are coming soon once each platform approves SmokyPost.
