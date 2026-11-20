@@ -1,4 +1,4 @@
-# Copyright (C) 2026 Dumanli Web Tasarim
+# Copyright (C) 2026 SmokySystems
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""

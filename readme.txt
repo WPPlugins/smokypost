@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, linkedin
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.5
+Stable tag: 0.2.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -145,6 +145,9 @@ See the External service section above for exactly what is sent and when.
 
 == Upgrade Notice ==
 
+= 0.2.6 =
+The plugin author is now SmokySystems.
+
 = 0.2.5 =
 New: schedule a share for a date and time, free. The free plan now allows 30 items a day.
 
@@ -221,6 +224,9 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.2.6 =
+* The plugin author is now SmokySystems (smokysystems.com).
 
 = 0.2.5 =
 * New: "Share at" in the editor schedules a share for a date and time in your site time zone, once. It works for an item that is already published and for one you are still writing (it is then shared at that time after you publish). "Cancel the scheduled share" takes it back.

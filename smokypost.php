@@ -3,11 +3,11 @@
  * Plugin Name:       SmokyPost – Social Auto Share for Posts and Pages
  * Plugin URI:        https://www.smokypost.com/
  * Description:       Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed.
- * Version:           0.2.5
+ * Version:           0.2.6
  * Requires at least: 6.2
  * Requires PHP:      7.4
- * Author:            Dumanlı Web Tasarım
- * Author URI:        https://www.dumanli.com/en/
+ * Author:            SmokySystems
+ * Author URI:        https://www.smokysystems.com/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       smokypost
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SMOKYPOST_VERSION', '0.2.5' );
+define( 'SMOKYPOST_VERSION', '0.2.6' );
 define( 'SMOKYPOST_FILE', __FILE__ );
 define( 'SMOKYPOST_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SMOKYPOST_URL', plugin_dir_url( __FILE__ ) );
