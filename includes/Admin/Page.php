@@ -17,7 +17,7 @@ final class Page {
 
 	const SLUG = 'smokypost';
 
-	const ACTIONS = array( 'register', 'login', 'license', 'disconnect', 'resend', 'forgot', 'connect', 'connect_login', 'select', 'unselect', 'settings', 'dismiss_welcome', 'autoshare', 'checkout', 'confirm_plan', 'cancel_plan', 'refund', 'portal', 'clear_history' );
+	const ACTIONS = array( 'register', 'login', 'license', 'disconnect', 'resend', 'forgot', 'connect', 'connect_login', 'select', 'unselect', 'settings', 'dismiss_welcome', 'autoshare', 'checkout', 'confirm_plan', 'cancel_plan', 'refund', 'portal', 'clear_history', 'download_pro' );
 
 	public static function init() {
 		add_action( 'admin_menu', array( self::class, 'menu' ) );
@@ -506,10 +506,86 @@ final class Page {
 		echo '</td></tr>';
 		echo '<tr><th>' . esc_html__( 'This site', 'smokypost' ) . '</th><td>' . esc_html( (string) ( $site['site']['domain'] ?? '' ) ) . '</td></tr>';
 		echo '</tbody></table>';
+		self::render_paid_notice( $site );
+		self::render_pro_card();
 		self::render_plans( (string) ( $plan['slug'] ?? '' ) );
 		echo '<details class="smokypost-confirm"><summary class="button">' . esc_html__( 'Disconnect this site', 'smokypost' ) . '</summary><div class="notice notice-warning inline"><p>' . esc_html__( 'Disconnect this site from SmokyPost? Sharing stops until you sign in again.', 'smokypost' ) . '</p><p>';
 		self::form_open( 'disconnect', true );
 		echo '<button class="button button-primary">' . esc_html__( 'Yes, disconnect', 'smokypost' ) . '</button></form> <button type="button" class="button-link smokypost-confirm-cancel">' . esc_html__( 'Cancel', 'smokypost' ) . '</button></p></div></details>';
+	}
+
+	/**
+	 * What happens after paying, said before the money is asked for and again after.
+	 *
+	 * @param bool $paid Whether the plan is paid already (the download button is there).
+	 */
+	private static function render_pro_steps( $paid ) {
+		echo '<div class="notice notice-info inline smokypost-pro-steps"><p><strong>' . esc_html__( 'How Pro works', 'smokypost' ) . '</strong></p><ol>';
+		echo '<li>' . esc_html__( 'Pay securely through Paddle.', 'smokypost' ) . '</li>';
+		echo '<li>' . esc_html( $paid ? __( 'Download SmokyPost Pro with the button below.', 'smokypost' ) : __( 'Come back to this page. A "Download SmokyPost Pro" button appears, and we e-mail you the same link.', 'smokypost' ) ) . '</li>';
+		echo '<li>' . esc_html__( 'Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter.', 'smokypost' ) . '</li></ol>';
+		echo '<p>' . esc_html__( 'SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment.', 'smokypost' ) . '</p></div>';
+	}
+
+	/**
+	 * Right after paying: the plan can take a minute to arrive. Say so and check again.
+	 *
+	 * @param array<string, mixed> $site Site data.
+	 */
+	private static function render_paid_notice( array $site ) {
+		$tries = isset( $_GET['paid'] ) ? absint( $_GET['paid'] ) : 0; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		if ( $tries < 1 || Api::has_feature( 'pro_plugin' ) ) {
+			return;
+		}
+		if ( $tries > 12 ) {
+			echo '<div class="notice notice-warning inline"><p>' . esc_html__( 'Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com.', 'smokypost' ) . '</p></div>';
+			return;
+		}
+		delete_transient( 'smokypost_site' );
+		echo '<div class="notice notice-info inline"><p>' . esc_html__( 'Payment received. Your plan will be active in a moment, this page checks again by itself.', 'smokypost' ) . '</p></div>';
+		$next = esc_url_raw( self::url( array( 'tab' => 'account', 'paid' => $tries + 1 ) ) );
+		echo '<script>window.setTimeout(function(){window.location.href=' . wp_json_encode( $next ) . ';},5000);</script>';
+	}
+
+	/**
+	 * The SmokyPost Pro plugin: download it, or see that it is there.
+	 */
+	private static function render_pro_card() {
+		if ( ! Api::has_feature( 'pro_plugin' ) ) {
+			return;
+		}
+		echo '<h2>' . esc_html__( 'SmokyPost Pro', 'smokypost' ) . '</h2>';
+		if ( defined( 'SMOKYPOST_PRO_VERSION' ) ) {
+			/* translators: %s: version number */
+			echo '<p>' . esc_html( sprintf( __( 'SmokyPost Pro %s is installed and active.', 'smokypost' ), SMOKYPOST_PRO_VERSION ) ) . '</p>';
+			echo '<p class="description">' . esc_html__( 'Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself.', 'smokypost' ) . '</p>';
+			return;
+		}
+		if ( ! function_exists( 'get_plugins' ) ) {
+			require_once ABSPATH . 'wp-admin/includes/plugin.php';
+		}
+		if ( isset( get_plugins()['smokypost-pro/smokypost-pro.php'] ) ) {
+			echo '<div class="notice notice-warning inline"><p>' . esc_html__( 'SmokyPost Pro is installed but not active. Activate it on the Plugins page.', 'smokypost' ) . ' <a href="' . esc_url( admin_url( 'plugins.php' ) ) . '">' . esc_html__( 'Open Plugins', 'smokypost' ) . '</a></p></div>';
+			return;
+		}
+		self::render_pro_steps( true );
+		self::form_open( 'download_pro', true );
+		echo '<button class="button button-primary">' . esc_html__( 'Download SmokyPost Pro', 'smokypost' ) . '</button></form>';
+		echo '<p class="description">' . esc_html__( 'The link works for an hour. You can come back here and get a new one any time.', 'smokypost' ) . '</p>';
+	}
+
+	/**
+	 * A fresh download link for the Pro plugin.
+	 */
+	public static function handle_download_pro() {
+		self::verify( 'download_pro' );
+		$result = Api::request( 'POST', '/pro/download-link' );
+		if ( is_wp_error( $result ) || empty( $result['url'] ) ) {
+			self::notice( 'error', is_wp_error( $result ) ? $result->get_error_message() : __( 'Something went wrong. Please try again.', 'smokypost' ) );
+			self::back( array( 'tab' => 'account' ) );
+		}
+		wp_safe_redirect( (string) $result['url'] );
+		exit;
 	}
 
 	/**
@@ -526,6 +602,9 @@ final class Page {
 		$subscribed = ! empty( $billing['subscribed'] );
 		echo '<h2>' . esc_html__( 'Plans', 'smokypost' ) . '</h2>';
 		self::render_plan_confirmation();
+		if ( ! $subscribed ) {
+			self::render_pro_steps( false );
+		}
 		echo '<table class="widefat striped smokypost-plans"><thead><tr><th>' . esc_html__( 'Plan', 'smokypost' ) . '</th><th>' . esc_html__( 'Sites', 'smokypost' ) . '</th><th>' . esc_html__( 'Items per day', 'smokypost' ) . '</th><th>' . esc_html__( 'Price', 'smokypost' ) . '</th><th></th></tr></thead><tbody>';
 		foreach ( $billing['plans'] as $item ) {
 			$slug  = (string) $item['slug'];
@@ -1062,7 +1141,7 @@ final class Page {
 		self::verify( 'checkout' );
 		$result = Api::request( 'POST', '/billing/checkout', array(
 			'plan'       => sanitize_key( self::field( 'plan' ) ),
-			'return_url' => self::url( array( 'tab' => 'account' ) ),
+			'return_url' => self::url( array( 'tab' => 'account', 'paid' => 1 ) ),
 		) );
 		if ( is_wp_error( $result ) ) {
 			self::notice( 'error', $result->get_error_message() );
