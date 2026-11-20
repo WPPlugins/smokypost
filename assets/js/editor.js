@@ -152,6 +152,7 @@
 		var busyState = useState( false );
 		var removeState = useState( data.remove || null );
 		var confirmState = useState( false );
+		var waitingState = useState( !! data.waiting );
 
 		if ( ! data.connected || ! data.targets.length ) {
 			return el( Panel, { name: 'smokypost', title: 'SmokyPost' },
@@ -207,6 +208,8 @@
 			body.append( 'post_id', post.id );
 			body.append( 'message', post.meta._smokypost_message || '' );
 			body.append( 'image', post.meta._smokypost_image || '' );
+			var shareAtSent = data.scheduling ? ( post.meta._smokypost_share_at || '' ) : '';
+			body.append( 'share_at', shareAtSent );
 			// Add-ons can send more fields with "Share now".
 			var extra = hooks ? hooks.applyFilters( 'smokypost.shareNowFields', {}, post.meta ) : {};
 			Object.keys( extra || {} ).forEach( function ( key ) { body.append( key, extra[ key ] ); } );
@@ -219,11 +222,40 @@
 					if ( r.data && r.data.last ) {
 						lastState[ 1 ]( r.data.last );
 					}
+					if ( r.success && r.data && r.data.waiting ) {
+						waitingState[ 1 ]( true );
+					}
+					if ( r.success && shareAtSent ) {
+						editPost( { meta: { _smokypost_share_at: '' } } );
+					}
 					if ( hooks ) {
 						hooks.doAction( 'smokypost.shareNowDone', r );
 					}
 					if ( r.success && r.data && false === r.data.finished ) {
 						pollStatus( 0 );
+					}
+				} )
+				.catch( function () { resultState[ 1 ]( __( 'SmokyPost could not be reached. Please try again in a few minutes.', 'smokypost' ) ); } )
+				.finally( function () { busyState[ 1 ]( false ); } );
+		}
+
+		// Take back a share that still waits for its time.
+		function cancelScheduled() {
+			var body = new window.FormData();
+			body.append( 'action', 'smokypost_share_cancel' );
+			body.append( 'nonce', data.nonce );
+			body.append( 'post_id', post.id );
+			busyState[ 1 ]( true );
+			window.fetch( data.ajaxUrl, { method: 'POST', credentials: 'same-origin', body: body } )
+				.then( function ( r ) { return r.json(); } )
+				.then( function ( r ) {
+					resultState[ 1 ]( r.data && r.data.message ? r.data.message : '' );
+					if ( r.success ) {
+						waitingState[ 1 ]( false );
+						editPost( { meta: { _smokypost_share_at: '' } } );
+						if ( r.data.last ) {
+							lastState[ 1 ]( r.data.last );
+						}
 					}
 				} )
 				.catch( function () { resultState[ 1 ]( __( 'SmokyPost could not be reached. Please try again in a few minutes.', 'smokypost' ) ); } )
@@ -284,6 +316,19 @@
 			onChange: function ( value ) { editPost( { meta: { _smokypost_message: value } } ); }
 		} ) );
 
+		var L = data.labels;
+		var shareAt = post.meta._smokypost_share_at || '';
+		if ( data.scheduling ) {
+			children.push( el( C.TextControl, {
+				key: 'shareat',
+				label: L.shareAt,
+				help: ( shareAt && ! /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test( shareAt ) ) ? L.shareAtBad : L.shareAtHelp,
+				placeholder: '2026-12-31 18:30',
+				value: shareAt,
+				onChange: function ( value ) { editPost( { meta: { _smokypost_share_at: value } } ); }
+			} ) );
+		}
+
 		if ( ! published ) {
 			children.push( el( 'p', { key: 'when', className: 'description' }, __( 'Shared to the ticked platforms when you publish.', 'smokypost' ) ) );
 		} else {
@@ -291,7 +336,10 @@
 				children.push( el( 'p', { key: 'auto', className: 'description' }, __( 'Shared automatically when it was published.', 'smokypost' ) ) );
 			}
 			children.push( el( 'p', { key: 'noupdate', className: 'description' }, data.imageLabels.noUpdate ) );
-			children.push( el( C.Button, { key: 'share', variant: 'secondary', isBusy: busyState[ 0 ], disabled: busyState[ 0 ] || ! chosen.length, onClick: shareNow }, __( 'Share now', 'smokypost' ) ) );
+			children.push( el( C.Button, { key: 'share', variant: 'secondary', isBusy: busyState[ 0 ], disabled: busyState[ 0 ] || ! chosen.length, onClick: shareNow }, shareAt && data.scheduling ? L.schedule : __( 'Share now', 'smokypost' ) ) );
+		}
+		if ( waitingState[ 0 ] ) {
+			children.push( el( C.Button, { key: 'cancelsched', variant: 'secondary', isDestructive: true, disabled: busyState[ 0 ], onClick: cancelScheduled }, L.cancel ) );
 		}
 		if ( published && removeState[ 0 ] ) {
 			var L2 = data.removeLabels;

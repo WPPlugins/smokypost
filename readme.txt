@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, linkedin
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.4
+Stable tag: 0.2.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -41,9 +41,9 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 
 = Free and paid plans =
 
-SmokyPost is free to use. The free plan of the SmokyPost service covers one site and three items a day, each shared to all the platforms above. Paid plans of the service raise the daily limit to 100 items per site and cover more sites, and you can change plan from the Account tab. Plans and prices are listed at https://www.smokypost.com/.
+SmokyPost is free to use. The free plan of the SmokyPost service covers one site and 30 items a day, each shared to all the platforms above, with automatic and manual sharing and one-time scheduling. A Pro plan is planned for people who need more, such as a sharing queue with a calendar, automatic re-sharing of older items, a different text for each platform and links for clients. Plans and prices are listed at https://www.smokypost.com/.
 
-Everything in this plugin works without paying. Extra features for agencies and power users, such as scheduling, are planned as a separate add-on plugin.
+Everything in this plugin works without paying. The extra Pro features will come as a separate add-on plugin.
 
 = Good to know =
 
@@ -89,7 +89,7 @@ Bluesky accounts and Mastodon accounts (any Mastodon server) work today. Faceboo
 
 = Is it free? =
 
-The plugin is free software under the GPL. The sharing service has a free plan for one site and three items a day. Paid plans of the service raise the daily limit and cover more sites.
+The plugin is free software under the GPL. The sharing service has a free plan for one site and 30 items a day.
 
 = What counts towards the daily limit? =
 
@@ -125,7 +125,7 @@ No. Sharing is done by the SmokyPost service, not while your visitors load a pag
 
 = Can I use it on client sites? =
 
-Yes, each site connects with its own account. The free plan covers one site; paid plans cover more sites.
+Yes, each site connects with its own account. The free plan covers one site.
 
 = What happens to my shared posts if I stop using SmokyPost? =
 
@@ -144,6 +144,9 @@ See the External service section above for exactly what is sent and when.
 5. Settings: content types, message template, hashtags, default image and rules for automatically created items.
 
 == Upgrade Notice ==
+
+= 0.2.5 =
+New: schedule a share for a date and time, free. The free plan now allows 30 items a day.
 
 = 0.2.4 =
 Fixes the SmokyPost column in the post list, which ran out of its table when many platforms are connected.
@@ -218,6 +221,10 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.2.5 =
+* New: "Share at" in the editor schedules a share for a date and time in your site time zone, once. It works for an item that is already published and for one you are still writing (it is then shared at that time after you publish). "Cancel the scheduled share" takes it back.
+* The free plan of the SmokyPost service now allows 30 items a day (it was 3).
 
 = 0.2.4 =
 * Fix: the SmokyPost column in the post list no longer runs out of the table when many platforms are connected. The platform badges now wrap onto a second line.

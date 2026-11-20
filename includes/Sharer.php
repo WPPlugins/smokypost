@@ -205,6 +205,10 @@ final class Sharer {
 			}
 			return null;
 		}
+		$when = self::scheduled_time( $post_id );
+		if ( $when ) {
+			$payload['scheduled_at'] = gmdate( 'Y-m-d\TH:i:s\Z', $when );
+		}
 		$payload['idempotency_key'] = 'publish' === $trigger ? 'publish-' . $post_id : $trigger . '-' . $post_id . '-' . time();
 		$payload['trigger']         = $trigger;
 
@@ -219,6 +223,7 @@ final class Sharer {
 
 		delete_post_meta( $post_id, '_smokypost_error' );
 		delete_post_meta( $post_id, '_smokypost_retries' );
+		delete_post_meta( $post_id, '_smokypost_share_at' );
 		update_post_meta( $post_id, '_smokypost_shared_at', time() );
 		update_post_meta( $post_id, '_smokypost_last', $result['share'] );
 		self::track( (int) $result['share']['id'] );
@@ -487,6 +492,63 @@ final class Sharer {
 	 */
 	public static function no_image_message() {
 		return __( 'Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content.', 'smokypost' );
+	}
+
+	/**
+	 * The time chosen for this item as a Unix time, when it lies ahead and the plan allows it.
+	 *
+	 * @param int $post_id Post id.
+	 * @return int 0 when the item is shared right away.
+	 */
+	public static function scheduled_time( $post_id ) {
+		$text = (string) get_post_meta( $post_id, '_smokypost_share_at', true );
+		if ( '' === $text || ! Api::has_feature( 'scheduling' ) ) {
+			return 0;
+		}
+		$ts = self::parse_site_time( $text );
+		return $ts > time() + 60 ? $ts : 0;
+	}
+
+	/**
+	 * "2026-11-20 18:30" in the site's time zone to a Unix time.
+	 *
+	 * @param string $text Date and time.
+	 * @return int 0 when it is not a valid date.
+	 */
+	public static function parse_site_time( $text ) {
+		$text = trim( (string) $text );
+		if ( ! preg_match( '/^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})$/', $text, $m ) || ! checkdate( (int) $m[2], (int) $m[3], (int) $m[1] ) || (int) $m[4] > 23 || (int) $m[5] > 59 ) {
+			return 0;
+		}
+		try {
+			$date = new \DateTimeImmutable( $m[1] . '-' . $m[2] . '-' . $m[3] . ' ' . $m[4] . ':' . $m[5] . ':00', wp_timezone() );
+		} catch ( \Exception $e ) {
+			return 0;
+		}
+		return $date->getTimestamp();
+	}
+
+	/**
+	 * When the item's last share is due, if it still waits for its time.
+	 *
+	 * @param int $post_id Post id.
+	 * @return int Unix time, 0 when nothing is waiting.
+	 */
+	public static function waiting_since_schedule( $post_id ) {
+		$last = get_post_meta( $post_id, '_smokypost_last', true );
+		if ( ! is_array( $last ) || empty( $last['scheduled_at'] ) ) {
+			return 0;
+		}
+		$due = (int) strtotime( (string) $last['scheduled_at'] );
+		if ( $due <= time() ) {
+			return 0;
+		}
+		foreach ( (array) $last['targets'] as $t ) {
+			if ( 'queued' === $t['status'] ) {
+				return $due;
+			}
+		}
+		return 0;
 	}
 
 	/**

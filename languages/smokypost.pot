@@ -8,51 +8,51 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Domain: smokypost\n"
 
-#: assets/js/editor.js:158 includes/Editor.php:174
+#: assets/js/editor.js:159 includes/Editor.php:199
 msgid "Connect your pages to share this item."
 msgstr ""
 
-#: assets/js/editor.js:159 includes/Editor.php:174
+#: assets/js/editor.js:160 includes/Editor.php:199
 msgid "Open SmokyPost"
 msgstr ""
 
-#: assets/js/editor.js:177 includes/Admin/Page.php:75
+#: assets/js/editor.js:178 includes/Admin/Page.php:75
 msgid "Still sending. Check the History tab in a few minutes."
 msgstr ""
 
-#: assets/js/editor.js:229 assets/js/editor.js:256 includes/Api.php:106
+#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:106
 msgid "SmokyPost could not be reached. Please try again in a few minutes."
 msgstr ""
 
-#: assets/js/editor.js:266 includes/Editor.php:183
+#: assets/js/editor.js:298 includes/Editor.php:208
 msgid "Share now to:"
 msgstr ""
 
-#: assets/js/editor.js:266 includes/Editor.php:183
+#: assets/js/editor.js:298 includes/Editor.php:208
 msgid "Share when published to:"
 msgstr ""
 
-#: assets/js/editor.js:268
+#: assets/js/editor.js:300
 msgid "reconnect needed"
 msgstr ""
 
-#: assets/js/editor.js:281 includes/Editor.php:189
+#: assets/js/editor.js:313 includes/Editor.php:214
 msgid "Custom message (optional)"
 msgstr ""
 
-#: assets/js/editor.js:282
+#: assets/js/editor.js:314
 msgid "Leave empty to use your template."
 msgstr ""
 
-#: assets/js/editor.js:288
+#: assets/js/editor.js:333
 msgid "Shared to the ticked platforms when you publish."
 msgstr ""
 
-#: assets/js/editor.js:291
+#: assets/js/editor.js:336
 msgid "Shared automatically when it was published."
 msgstr ""
 
-#: assets/js/editor.js:294 includes/Editor.php:200
+#: assets/js/editor.js:339 includes/Editor.php:232
 msgid "Share now"
 msgstr ""
 
@@ -64,7 +64,7 @@ msgstr ""
 msgid "Sending…"
 msgstr ""
 
-#: includes/Admin/Page.php:74 includes/Editor.php:125
+#: includes/Admin/Page.php:74 includes/Editor.php:150
 msgid "Deleting…"
 msgstr ""
 
@@ -256,7 +256,7 @@ msgstr ""
 msgid "Try again"
 msgstr ""
 
-#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:512 includes/Admin/Page.php:575 includes/Admin/Page.php:631 includes/Editor.php:124 includes/Editor.php:379
+#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:512 includes/Admin/Page.php:575 includes/Admin/Page.php:631 includes/Editor.php:149 includes/Editor.php:481
 msgid "Cancel"
 msgstr ""
 
@@ -860,107 +860,147 @@ msgstr[1] ""
 msgid "This site is not connected to SmokyPost yet."
 msgstr ""
 
-#: includes/Editor.php:103 includes/Editor.php:110
+#: includes/Editor.php:117 includes/Editor.php:124
 msgid "Image to share"
 msgstr ""
 
-#: includes/Editor.php:104
+#: includes/Editor.php:118
 msgid "Chosen for sharing"
 msgstr ""
 
-#: includes/Editor.php:105
+#: includes/Editor.php:119
 msgid "Choose another image"
 msgstr ""
 
-#: includes/Editor.php:106
+#: includes/Editor.php:120
 msgid "Choose an image"
 msgstr ""
 
-#: includes/Editor.php:107
+#: includes/Editor.php:121
 msgid "Use the automatic choice"
 msgstr ""
 
-#: includes/Editor.php:108
+#: includes/Editor.php:122
 msgid "Images in this item:"
 msgstr ""
 
-#: includes/Editor.php:109
+#: includes/Editor.php:123
 msgid "Use this image"
 msgstr ""
 
-#: includes/Editor.php:111
+#: includes/Editor.php:125
 msgid "Updating this item does not share it again. Click \"Share now\" to share it."
 msgstr ""
 
-#: includes/Editor.php:112
+#: includes/Editor.php:126
 msgid "Featured image"
 msgstr ""
 
-#: includes/Editor.php:113
+#: includes/Editor.php:127
 msgid "First image in the content (this item has no featured image)"
 msgstr ""
 
-#: includes/Editor.php:114
+#: includes/Editor.php:128
 msgid "Default image from the SmokyPost settings (this item has no image)"
 msgstr ""
 
-#: includes/Editor.php:116
+#: includes/Editor.php:130
 msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
 msgstr ""
 
-#: includes/Editor.php:122 includes/Editor.php:376
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr ""
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr ""
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr ""
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr ""
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr ""
+
+#: includes/Editor.php:147 includes/Editor.php:478
 msgid "Delete shared posts"
 msgstr ""
 
-#: includes/Editor.php:123 includes/Editor.php:378
+#: includes/Editor.php:148 includes/Editor.php:480
 msgid "Yes, delete"
 msgstr ""
 
-#: includes/Editor.php:234
+#: includes/Editor.php:266
 msgid "Save the item to apply the change."
 msgstr ""
 
-#: includes/Editor.php:296 includes/Editor.php:428
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
 msgid "You are not allowed to share this item."
 msgstr ""
 
-#: includes/Editor.php:319
+#: includes/Editor.php:378
 msgid "Nothing to share: choose at least one connected platform."
 msgstr ""
 
-#: includes/Editor.php:324
+#: includes/Editor.php:383
 msgid "Sending… You can leave this page, sharing continues in the background."
 msgstr ""
 
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr ""
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr ""
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr ""
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr ""
+
 #. translators: %s: platform names, for example "Facebook, Bluesky"
-#: includes/Editor.php:354
+#: includes/Editor.php:456
 #, php-format
 msgid "Delete the shared posts from %s? The item itself stays on your site."
 msgstr ""
 
 #. translators: %s: platform names, for example "Instagram"
-#: includes/Editor.php:357 includes/Editor.php:409
+#: includes/Editor.php:459 includes/Editor.php:511
 #, php-format
 msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
 msgstr ""
 
-#: includes/Editor.php:391
+#: includes/Editor.php:493
 msgid "You are not allowed to change this item."
 msgstr ""
 
-#: includes/Editor.php:397
+#: includes/Editor.php:499
 msgid "There is nothing to delete for this item."
 msgstr ""
 
-#: includes/Editor.php:406
+#: includes/Editor.php:508
 msgid "Deleting… You can leave this page, it continues in the background."
 msgstr ""
 
-#: includes/Editor.php:448
+#: includes/Editor.php:550
 msgid "Finished, but something failed. See below."
 msgstr ""
 
-#: includes/Editor.php:448
+#: includes/Editor.php:550
 msgid "Done."
 msgstr ""
 
@@ -968,7 +1008,7 @@ msgstr ""
 msgid "Every 5 minutes (SmokyPost)"
 msgstr ""
 
-#: includes/Sharer.php:489
+#: includes/Sharer.php:494
 msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
 msgstr ""
 

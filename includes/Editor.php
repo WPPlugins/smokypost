@@ -21,6 +21,7 @@ final class Editor {
 		add_action( 'save_post', array( self::class, 'save_meta_box' ), 10, 2 );
 		add_action( 'wp_ajax_smokypost_share_now', array( self::class, 'ajax_share_now' ) );
 		add_action( 'wp_ajax_smokypost_share_status', array( self::class, 'ajax_share_status' ) );
+		add_action( 'wp_ajax_smokypost_share_cancel', array( self::class, 'ajax_share_cancel' ) );
 		add_action( 'wp_ajax_smokypost_unshare', array( self::class, 'ajax_unshare' ) );
 	}
 
@@ -64,6 +65,19 @@ final class Editor {
 					'single'            => true,
 					'show_in_rest'      => true,
 					'sanitize_callback' => 'sanitize_textarea_field',
+					'auth_callback'     => static function ( $allowed, $key, $post_id ) {
+						return current_user_can( 'edit_post', $post_id );
+					},
+				)
+			);
+			register_post_meta(
+				$type,
+				'_smokypost_share_at',
+				array(
+					'type'              => 'string',
+					'single'            => true,
+					'show_in_rest'      => true,
+					'sanitize_callback' => array( self::class, 'clean_share_at' ),
 					'auth_callback'     => static function ( $allowed, $key, $post_id ) {
 						return current_user_can( 'edit_post', $post_id );
 					},
@@ -114,6 +128,17 @@ final class Editor {
 				'default'  => __( 'Default image from the SmokyPost settings (this item has no image)', 'smokypost' ),
 			),
 			'noImage'     => __( 'Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram.', 'smokypost' ),
+			'scheduling'  => Api::has_feature( 'scheduling' ),
+			'shareAt'     => (string) get_post_meta( $post->ID, '_smokypost_share_at', true ),
+			'waiting'     => Sharer::waiting_since_schedule( $post->ID ) > 0,
+			'labels'      => array(
+				'shareAt'     => __( 'Share at (optional)', 'smokypost' ),
+				/* translators: 1: example date and time, 2: time zone name */
+				'shareAtHelp' => sprintf( __( 'Format: %1$s, in your site time (%2$s). Leave empty to share right away.', 'smokypost' ), '2026-12-31 18:30', wp_timezone_string() ),
+				'shareAtBad'  => __( 'This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30.', 'smokypost' ),
+				'schedule'    => __( 'Schedule', 'smokypost' ),
+				'cancel'      => __( 'Cancel the scheduled share', 'smokypost' ),
+			),
 			'last'        => Status::for_post( $post->ID ),
 			'error'       => (string) get_post_meta( $post->ID, '_smokypost_error', true ),
 			'alreadyAuto' => (bool) get_post_meta( $post->ID, '_smokypost_auto_done', true ),
@@ -194,7 +219,14 @@ final class Editor {
 		 * @param array<string, mixed> $data Editor data.
 		 */
 		do_action( 'smokypost_meta_box', $post, $data );
+		if ( $data['scheduling'] ) {
+			echo '<p><label for="smokypost_share_at">' . esc_html( $data['labels']['shareAt'] ) . '</label><input type="text" id="smokypost_share_at" name="smokypost_share_at" class="widefat" placeholder="2026-12-31 18:30" value="' . esc_attr( $data['shareAt'] ) . '" autocomplete="off"><span class="description">' . esc_html( $data['labels']['shareAtHelp'] ) . '</span></p>';
+		}
 		Status::render_box( $data );
+		if ( $data['waiting'] ) {
+			echo '<p><button type="button" class="button smokypost-share-cancel" data-post="' . (int) $post->ID . '" data-nonce="' . esc_attr( $data['nonce'] ) . '">' . esc_html( $data['labels']['cancel'] ) . '</button> <span class="smokypost-share-result" aria-live="polite"></span></p>';
+			Admin\Page::enqueue_admin_js();
+		}
 		if ( 'publish' === $post->post_status ) {
 			echo '<p class="description">' . esc_html( $data['imageLabels']['noUpdate'] ) . '</p>';
 			echo '<p><button type="button" class="button smokypost-share-now" data-post="' . (int) $post->ID . '" data-nonce="' . esc_attr( $data['nonce'] ) . '">' . esc_html__( 'Share now', 'smokypost' ) . '</button> <span class="smokypost-share-result" aria-live="polite"></span></p>';
@@ -259,8 +291,32 @@ final class Editor {
 		 * @param int $post_id Post id.
 		 */
 		do_action( 'smokypost_save_meta_box', $post_id );
+		if ( isset( $_POST['smokypost_share_at'] ) ) {
+			self::save_share_at( $post_id, sanitize_text_field( wp_unslash( $_POST['smokypost_share_at'] ) ) );
+		}
 		if ( isset( $_POST['smokypost_image'] ) ) {
 			self::save_image( $post_id, wp_unslash( $_POST['smokypost_image'] ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- cleaned in save_image().
+		}
+	}
+
+	/**
+	 * @param mixed $value "YYYY-MM-DD HH:MM" or empty.
+	 */
+	public static function clean_share_at( $value ) {
+		$value = trim( (string) $value );
+		return Sharer::parse_site_time( $value ) ? substr( str_replace( 'T', ' ', $value ), 0, 16 ) : '';
+	}
+
+	/**
+	 * @param int    $post_id Post id.
+	 * @param string $value   Date and time or empty.
+	 */
+	private static function save_share_at( $post_id, $value ) {
+		$clean = self::clean_share_at( $value );
+		if ( '' === $clean ) {
+			delete_post_meta( $post_id, '_smokypost_share_at' );
+		} else {
+			update_post_meta( $post_id, '_smokypost_share_at', $clean );
 		}
 	}
 
@@ -305,6 +361,9 @@ final class Editor {
 		 * @param int $post_id Post id.
 		 */
 		do_action( 'smokypost_share_now_request', $post_id );
+		if ( isset( $_POST['share_at'] ) ) {
+			self::save_share_at( $post_id, sanitize_text_field( wp_unslash( $_POST['share_at'] ) ) );
+		}
 		if ( isset( $_POST['image'] ) ) {
 			self::save_image( $post_id, wp_unslash( $_POST['image'] ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- cleaned in save_image().
 		}
@@ -321,14 +380,21 @@ final class Editor {
 				)
 			);
 		}
-		$message = __( 'Sending… You can leave this page, sharing continues in the background.', 'smokypost' );
+		$message   = __( 'Sending… You can leave this page, sharing continues in the background.', 'smokypost' );
+		$last      = get_post_meta( $post_id, '_smokypost_last', true );
+		$scheduled = is_array( $last ) && ! empty( $last['scheduled_at'] ) && strtotime( (string) $last['scheduled_at'] ) > time() + 90;
+		if ( $scheduled ) {
+			/* translators: %s: date and time */
+			$message = sprintf( __( 'Scheduled for %s. You can leave this page.', 'smokypost' ), wp_date( get_option( 'date_format' ) . ' ' . get_option( 'time_format' ), (int) strtotime( (string) $last['scheduled_at'] ) ) );
+		}
 		if ( get_post_meta( $post_id, '_smokypost_skipped', true ) ) {
 			$message .= ' ' . Sharer::no_image_message();
 		}
 		$response = array(
 			'message'  => $message,
 			'last'     => Status::for_post( $post_id ),
-			'finished' => false,
+			'finished' => $scheduled,
+			'waiting'  => $scheduled,
 		);
 		/**
 		 * The answer to "Share now", before it is sent to the editor.
@@ -337,6 +403,42 @@ final class Editor {
 		 * @param int                  $post_id  Post id.
 		 */
 		wp_send_json_success( apply_filters( 'smokypost_share_now_response', $response, $post_id ) );
+	}
+
+	/**
+	 * Take back a share that still waits for its time.
+	 */
+	public static function ajax_share_cancel() {
+		check_ajax_referer( 'smokypost_share_now', 'nonce' );
+		$post_id = isset( $_POST['post_id'] ) ? absint( $_POST['post_id'] ) : 0;
+		if ( ! $post_id || ! current_user_can( 'edit_post', $post_id ) ) {
+			wp_send_json_error( array( 'message' => __( 'You are not allowed to share this item.', 'smokypost' ) ), 403 );
+		}
+		$last = get_post_meta( $post_id, '_smokypost_last', true );
+		if ( ! is_array( $last ) || empty( $last['id'] ) ) {
+			wp_send_json_error( array( 'message' => __( 'Nothing is scheduled for this item.', 'smokypost' ) ) );
+		}
+		$result = Api::request( 'DELETE', '/shares/' . (int) $last['id'] );
+		if ( is_wp_error( $result ) ) {
+			wp_send_json_error( array( 'message' => $result->get_error_message() ) );
+		}
+		$share = (array) $result['share'];
+		Sharer::store_result( $share );
+		update_post_meta( $post_id, '_smokypost_last', $share );
+		delete_post_meta( $post_id, '_smokypost_share_at' );
+		$cancelled = false;
+		foreach ( (array) $share['targets'] as $t ) {
+			if ( 'cancelled' === $t['status'] ) {
+				$cancelled = true;
+			}
+		}
+		wp_send_json_success(
+			array(
+				'message' => $cancelled ? __( 'The scheduled share is cancelled.', 'smokypost' ) : __( 'Nothing to cancel: it was already sent.', 'smokypost' ),
+				'last'    => Status::for_post( $post_id ),
+				'waiting' => false,
+			)
+		);
 	}
 
 	/**

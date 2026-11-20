@@ -10,51 +10,51 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: assets/js/editor.js:158 includes/Editor.php:174
+#: assets/js/editor.js:159 includes/Editor.php:199
 msgid "Connect your pages to share this item."
 msgstr "Bu içeriği paylaşmak için sayfalarınızı bağlayın."
 
-#: assets/js/editor.js:159 includes/Editor.php:174
+#: assets/js/editor.js:160 includes/Editor.php:199
 msgid "Open SmokyPost"
 msgstr "SmokyPost'u aç"
 
-#: assets/js/editor.js:177 includes/Admin/Page.php:75
+#: assets/js/editor.js:178 includes/Admin/Page.php:75
 msgid "Still sending. Check the History tab in a few minutes."
 msgstr "Hâlâ gönderiliyor. Birkaç dakika sonra Geçmiş sekmesine bakın."
 
-#: assets/js/editor.js:229 assets/js/editor.js:256 includes/Api.php:106
+#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:106
 msgid "SmokyPost could not be reached. Please try again in a few minutes."
 msgstr "SmokyPost'a ulaşılamadı. Lütfen birkaç dakika sonra tekrar deneyin."
 
-#: assets/js/editor.js:266 includes/Editor.php:183
+#: assets/js/editor.js:298 includes/Editor.php:208
 msgid "Share now to:"
 msgstr "Şimdi şuralarda paylaş:"
 
-#: assets/js/editor.js:266 includes/Editor.php:183
+#: assets/js/editor.js:298 includes/Editor.php:208
 msgid "Share when published to:"
 msgstr "Yayınlanınca şuralarda paylaş:"
 
-#: assets/js/editor.js:268
+#: assets/js/editor.js:300
 msgid "reconnect needed"
 msgstr "yeniden bağlanmalı"
 
-#: assets/js/editor.js:281 includes/Editor.php:189
+#: assets/js/editor.js:313 includes/Editor.php:214
 msgid "Custom message (optional)"
 msgstr "Özel mesaj (isteğe bağlı)"
 
-#: assets/js/editor.js:282
+#: assets/js/editor.js:314
 msgid "Leave empty to use your template."
 msgstr "Şablonunuzu kullanmak için boş bırakın."
 
-#: assets/js/editor.js:288
+#: assets/js/editor.js:333
 msgid "Shared to the ticked platforms when you publish."
 msgstr "Yayınladığınızda işaretli platformlarda paylaşılır."
 
-#: assets/js/editor.js:291
+#: assets/js/editor.js:336
 msgid "Shared automatically when it was published."
 msgstr "Yayınlandığında otomatik olarak paylaşıldı."
 
-#: assets/js/editor.js:294 includes/Editor.php:200
+#: assets/js/editor.js:339 includes/Editor.php:232
 msgid "Share now"
 msgstr "Şimdi paylaş"
 
@@ -66,7 +66,7 @@ msgstr "Ayarlar"
 msgid "Sending…"
 msgstr "Gönderiliyor…"
 
-#: includes/Admin/Page.php:74 includes/Editor.php:125
+#: includes/Admin/Page.php:74 includes/Editor.php:150
 msgid "Deleting…"
 msgstr "Siliniyor…"
 
@@ -258,7 +258,7 @@ msgstr "Giriş yaptınız, ancak hesaplarınız listelenemedi: %s"
 msgid "Try again"
 msgstr "Tekrar dene"
 
-#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:512 includes/Admin/Page.php:575 includes/Admin/Page.php:631 includes/Editor.php:124 includes/Editor.php:379
+#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:512 includes/Admin/Page.php:575 includes/Admin/Page.php:631 includes/Editor.php:149 includes/Editor.php:481
 msgid "Cancel"
 msgstr "Vazgeç"
 
@@ -862,107 +862,147 @@ msgstr[1] "%d içerik paylaşılamadı; SmokyPost sütununa bakın."
 msgid "This site is not connected to SmokyPost yet."
 msgstr "Bu site henüz SmokyPost'a bağlı değil."
 
-#: includes/Editor.php:103 includes/Editor.php:110
+#: includes/Editor.php:117 includes/Editor.php:124
 msgid "Image to share"
 msgstr "Paylaşılacak görsel"
 
-#: includes/Editor.php:104
+#: includes/Editor.php:118
 msgid "Chosen for sharing"
 msgstr "Paylaşım için seçildi"
 
-#: includes/Editor.php:105
+#: includes/Editor.php:119
 msgid "Choose another image"
 msgstr "Başka görsel seç"
 
-#: includes/Editor.php:106
+#: includes/Editor.php:120
 msgid "Choose an image"
 msgstr "Görsel seç"
 
-#: includes/Editor.php:107
+#: includes/Editor.php:121
 msgid "Use the automatic choice"
 msgstr "Otomatik seçime dön"
 
-#: includes/Editor.php:108
+#: includes/Editor.php:122
 msgid "Images in this item:"
 msgstr "Bu içerikteki görseller:"
 
-#: includes/Editor.php:109
+#: includes/Editor.php:123
 msgid "Use this image"
 msgstr "Bu görseli kullan"
 
-#: includes/Editor.php:111
+#: includes/Editor.php:125
 msgid "Updating this item does not share it again. Click \"Share now\" to share it."
 msgstr "Bu içeriği güncellemek onu tekrar paylaşmaz. Paylaşmak için \"Şimdi paylaş\"a tıklayın."
 
-#: includes/Editor.php:112
+#: includes/Editor.php:126
 msgid "Featured image"
 msgstr "Öne çıkan görsel"
 
-#: includes/Editor.php:113
+#: includes/Editor.php:127
 msgid "First image in the content (this item has no featured image)"
 msgstr "İçerikteki ilk görsel (bu içeriğin öne çıkan görseli yok)"
 
-#: includes/Editor.php:114
+#: includes/Editor.php:128
 msgid "Default image from the SmokyPost settings (this item has no image)"
 msgstr "SmokyPost ayarlarındaki varsayılan görsel (bu içeriğin görseli yok)"
 
-#: includes/Editor.php:116
+#: includes/Editor.php:130
 msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
 msgstr "Instagram görsel istiyor ve bu içeriğin görseli yok. Bir öne çıkan görsel ya da içeriğe bir görsel ekleyin; yoksa Instagram'da paylaşılmaz."
 
-#: includes/Editor.php:122 includes/Editor.php:376
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "Paylaşım zamanı (isteğe bağlı)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "Biçim: %1$s, site saatinize göre (%2$s). Hemen paylaşmak için boş bırakın."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "Geçerli bir tarih ve saat değil. YYYY-AA-GG SS:DD biçimini kullanın, örneğin 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "Zamanla"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "Zamanlanmış paylaşımı iptal et"
+
+#: includes/Editor.php:147 includes/Editor.php:478
 msgid "Delete shared posts"
 msgstr "Paylaşılan gönderileri sil"
 
-#: includes/Editor.php:123 includes/Editor.php:378
+#: includes/Editor.php:148 includes/Editor.php:480
 msgid "Yes, delete"
 msgstr "Evet, sil"
 
-#: includes/Editor.php:234
+#: includes/Editor.php:266
 msgid "Save the item to apply the change."
 msgstr "Değişikliğin geçerli olması için içeriği kaydedin."
 
-#: includes/Editor.php:296 includes/Editor.php:428
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
 msgid "You are not allowed to share this item."
 msgstr "Bu içeriği paylaşma yetkiniz yok."
 
-#: includes/Editor.php:319
+#: includes/Editor.php:378
 msgid "Nothing to share: choose at least one connected platform."
 msgstr "Paylaşılacak bir şey yok: en az bir bağlı platform seçin."
 
-#: includes/Editor.php:324
+#: includes/Editor.php:383
 msgid "Sending… You can leave this page, sharing continues in the background."
 msgstr "Gönderiliyor… Bu sayfadan ayrılabilirsiniz, paylaşım arka planda devam eder."
 
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "%s için zamanlandı. Bu sayfadan ayrılabilirsiniz."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "Bu içerik için zamanlanmış bir şey yok."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "Zamanlanmış paylaşım iptal edildi."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "İptal edilecek bir şey yok: zaten gönderildi."
+
 #. translators: %s: platform names, for example "Facebook, Bluesky"
-#: includes/Editor.php:354
+#: includes/Editor.php:456
 #, php-format
 msgid "Delete the shared posts from %s? The item itself stays on your site."
 msgstr "Paylaşılan gönderiler %s üzerinden silinsin mi? İçeriğin kendisi sitenizde kalır."
 
 #. translators: %s: platform names, for example "Instagram"
-#: includes/Editor.php:357 includes/Editor.php:409
+#: includes/Editor.php:459 includes/Editor.php:511
 #, php-format
 msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
 msgstr "%s üzerindeki gönderiler buradan silinemez. Onları uygulamadan kendiniz silin."
 
-#: includes/Editor.php:391
+#: includes/Editor.php:493
 msgid "You are not allowed to change this item."
 msgstr "Bu içeriği değiştirme yetkiniz yok."
 
-#: includes/Editor.php:397
+#: includes/Editor.php:499
 msgid "There is nothing to delete for this item."
 msgstr "Bu içerik için silinecek bir şey yok."
 
-#: includes/Editor.php:406
+#: includes/Editor.php:508
 msgid "Deleting… You can leave this page, it continues in the background."
 msgstr "Siliniyor… Bu sayfadan ayrılabilirsiniz, işlem arka planda sürer."
 
-#: includes/Editor.php:448
+#: includes/Editor.php:550
 msgid "Finished, but something failed. See below."
 msgstr "Bitti, ama bir şey başarısız oldu. Aşağıya bakın."
 
-#: includes/Editor.php:448
+#: includes/Editor.php:550
 msgid "Done."
 msgstr "Bitti."
 
@@ -970,7 +1010,7 @@ msgstr "Bitti."
 msgid "Every 5 minutes (SmokyPost)"
 msgstr "5 dakikada bir (SmokyPost)"
 
-#: includes/Sharer.php:489
+#: includes/Sharer.php:494
 msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
 msgstr "Instagram'da paylaşılmadı: Instagram görsel istiyor ve bu içeriğin görseli yok. Bir öne çıkan görsel ya da içeriğe bir görsel ekleyin."
 
