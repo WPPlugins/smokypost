@@ -1,0 +1,1223 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: da_DK\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/editor.js:159 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "Forbind dine sider for at dele dette indlæg."
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "Åbn SmokyPost"
+
+#: assets/js/editor.js:178 includes/Admin/Page.php:75
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "Afsendelsen er stadig i gang. Tjek fanen Historik om et par minutter."
+
+#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:106
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "Kunne ikke få kontakt til SmokyPost. Prøv igen om et par minutter."
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "Del nu på:"
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "Del ved udgivelse på:"
+
+#: assets/js/editor.js:300
+msgid "reconnect needed"
+msgstr "skal forbindes igen"
+
+#: assets/js/editor.js:313 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "Egen besked (valgfrit)"
+
+#: assets/js/editor.js:314
+msgid "Leave empty to use your template."
+msgstr "Lad feltet stå tomt for at bruge din skabelon."
+
+#: assets/js/editor.js:333
+msgid "Shared to the ticked platforms when you publish."
+msgstr "Deles på de markerede platforme, når det udgives."
+
+#: assets/js/editor.js:336
+msgid "Shared automatically when it was published."
+msgstr "Delt automatisk ved udgivelse."
+
+#: assets/js/editor.js:339 includes/Editor.php:232
+msgid "Share now"
+msgstr "Del nu"
+
+#: includes/Admin/Page.php:42 includes/Admin/Page.php:121
+msgid "Settings"
+msgstr "Indstillinger"
+
+#: includes/Admin/Page.php:73 includes/Status.php:87
+msgid "Sending…"
+msgstr "Sender …"
+
+#: includes/Admin/Page.php:74 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "Sletter …"
+
+#: includes/Admin/Page.php:112
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "Der kræves en nyere version af SmokyPost. Opdater pluginnet."
+
+#: includes/Admin/Page.php:120
+msgid "Platforms"
+msgstr "Platforme"
+
+#: includes/Admin/Page.php:122
+msgid "History"
+msgstr "Historik"
+
+#: includes/Admin/Page.php:123 includes/Admin/Page.php:496
+msgid "Account"
+msgstr "Konto"
+
+#: includes/Admin/Page.php:151
+msgid "Terms of Service"
+msgstr "Vilkår for brug"
+
+#: includes/Admin/Page.php:152
+msgid "Privacy Policy"
+msgstr "Privatlivspolitik"
+
+#: includes/Admin/Page.php:153
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "Del automatisk dine indlæg og sider på dine sociale netværk. Opret en gratis konto, eller log ind for at forbinde dette websted."
+
+#: includes/Admin/Page.php:154
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "Når du forbinder, sender dette websted sin adresse, WordPress- og PHP-version, sprog og tidszone til SmokyPost-tjenesten (www.smokypost.com). Indholdet af hvert indlæg, du deler, sendes, når du deler det."
+
+#: includes/Admin/Page.php:158
+msgid "Create a free account"
+msgstr "Opret en gratis konto"
+
+#: includes/Admin/Page.php:160 includes/Admin/Page.php:169 includes/Admin/Page.php:182
+msgid "E-mail"
+msgstr "E-mail"
+
+#: includes/Admin/Page.php:161
+msgid "Password (at least 8 characters)"
+msgstr "Adgangskode (mindst 8 tegn)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:163
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "Jeg accepterer %1$s og %2$s."
+
+#: includes/Admin/Page.php:164
+msgid "Create account and connect"
+msgstr "Opret konto og forbind"
+
+#: includes/Admin/Page.php:167
+msgid "I already have an account"
+msgstr "Jeg har allerede en konto"
+
+#: includes/Admin/Page.php:170
+msgid "Password"
+msgstr "Adgangskode"
+
+#: includes/Admin/Page.php:171
+msgid "Sign in and connect"
+msgstr "Log ind og forbind"
+
+#: includes/Admin/Page.php:174
+msgid "Use a license key instead"
+msgstr "Brug i stedet en licensnøgle"
+
+#: includes/Admin/Page.php:177
+msgid "Connect with license key"
+msgstr "Forbind med licensnøgle"
+
+#: includes/Admin/Page.php:180
+msgid "Forgot your password?"
+msgstr "Glemt adgangskoden?"
+
+#: includes/Admin/Page.php:183
+msgid "Send reset link"
+msgstr "Send link til nulstilling"
+
+#: includes/Admin/Page.php:202
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "Forbind hver platform, og vælg den side eller konto, som dette websted skal dele på."
+
+#: includes/Admin/Page.php:217
+msgid "Not included in your plan."
+msgstr "Indgår ikke i dit abonnement."
+
+#: includes/Admin/Page.php:221
+msgid "Temporarily unavailable. Please try again later."
+msgstr "Midlertidigt utilgængelig. Prøv igen senere."
+
+#: includes/Admin/Page.php:232
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "Forbindelsen er udløbet. Forbind igen for at fortsætte med at dele."
+
+#: includes/Admin/Page.php:233
+msgid "Connect again"
+msgstr "Forbind igen"
+
+#: includes/Admin/Page.php:236
+msgid "Change"
+msgstr "Skift"
+
+#: includes/Admin/Page.php:238
+msgid "Remove"
+msgstr "Fjern"
+
+#: includes/Admin/Page.php:242
+msgid "Not connected."
+msgstr "Ikke forbundet."
+
+#: includes/Admin/Page.php:244 includes/Admin/Page.php:336
+msgid "Connect"
+msgstr "Forbind"
+
+#: includes/Admin/Page.php:248
+msgid "Choose from your Facebook login"
+msgstr "Vælg fra din Facebook-login"
+
+#: includes/Admin/Page.php:272
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "Udgiver din tekst og dit link på en af dine Facebook-sider. Du logger ind via Facebook."
+
+#: includes/Admin/Page.php:274
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Kræver en professionel Instagram-konto, der er knyttet til en Facebook-side. Du logger ind via Facebook."
+
+#: includes/Admin/Page.php:276
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "Udgiver din tekst og dit link på en af dine virksomhedssider på LinkedIn. Du logger ind via LinkedIn."
+
+#: includes/Admin/Page.php:278
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "Udgiver din tekst, dine hashtags og et linkkort med billede på din Bluesky-konto. Du forbinder med dit brugernavn og en app-adgangskode."
+
+#: includes/Admin/Page.php:280
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "Udgiver din tekst, dine hashtags og dit link på din Mastodon-konto på en vilkårlig Mastodon-server. Du godkender SmokyPost på din egen server."
+
+#: includes/Admin/Page.php:282
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "Udgiver din tekst og et linkkort på din Threads-profil. Du logger ind via Threads."
+
+#: includes/Admin/Page.php:284
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "Udgiver din tekst, dine tags og et linkkort med billede på en af dine Tumblr-blogs. Du logger ind via Tumblr."
+
+#: includes/Admin/Page.php:299
+msgid "Automatic sharing:"
+msgstr "Automatisk deling:"
+
+#: includes/Admin/Page.php:299
+msgid "On"
+msgstr "Til"
+
+#: includes/Admin/Page.php:299
+msgid "Off"
+msgstr "Fra"
+
+#: includes/Admin/Page.php:300
+msgid "Turn off"
+msgstr "Slå fra"
+
+#: includes/Admin/Page.php:300
+msgid "Turn on"
+msgstr "Slå til"
+
+#: includes/Admin/Page.php:301
+msgid "New items are shared here when they are published."
+msgstr "Nye indlæg deles her, når de udgives."
+
+#: includes/Admin/Page.php:301
+msgid "Only shared when you click \"Share now\"."
+msgstr "Deles kun, når du klikker på »Del nu«."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:317
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "Du er logget ind, men dine konti kunne ikke vises: %s"
+
+#: includes/Admin/Page.php:318
+msgid "Try again"
+msgstr "Prøv igen"
+
+#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:514 includes/Admin/Page.php:654 includes/Admin/Page.php:710 includes/Editor.php:149 includes/Editor.php:481
+msgid "Cancel"
+msgstr "Annuller"
+
+#: includes/Admin/Page.php:323
+msgid "Connect your account first."
+msgstr "Forbind først din konto."
+
+#: includes/Admin/Page.php:323
+msgid "Sign in first to see your pages."
+msgstr "Log først ind for at se dine sider."
+
+#: includes/Admin/Page.php:324
+msgid "No page or account with posting rights was found for this login."
+msgstr "Der blev ikke fundet nogen side eller konto, du kan udgive på, for denne login."
+
+#: includes/Admin/Page.php:326
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "Kontroller, at din Instagram-konto er en professionel konto og er knyttet til en af dine Facebook-sider."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:350
+#, php-format
+msgid "(via %s)"
+msgstr "(via %s)"
+
+#: includes/Admin/Page.php:355
+msgid "Use this account"
+msgstr "Brug denne konto"
+
+#: includes/Admin/Page.php:358
+msgid "Missing a page?"
+msgstr "Kan du ikke se den rigtige side?"
+
+#: includes/Admin/Page.php:359
+msgid "Sign in with another account"
+msgstr "Log ind med en anden konto"
+
+#: includes/Admin/Page.php:372
+msgid "Content types"
+msgstr "Indholdstyper"
+
+#: includes/Admin/Page.php:376
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "Kun disse typer deles automatisk, og kun de får SmokyPost-boksen i editoren."
+
+#: includes/Admin/Page.php:378
+msgid "Automatic sharing"
+msgstr "Automatisk deling"
+
+#: includes/Admin/Page.php:379
+msgid "Share new items automatically when they are published to:"
+msgstr "Del automatisk nye indlæg, når de udgives, på:"
+
+#: includes/Admin/Page.php:381
+msgid "not connected"
+msgstr "ikke forbundet"
+
+#: includes/Admin/Page.php:384
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "Fjern markeringen af en platform for at stoppe automatisk deling på den. Fjern alle for at slå automatisk deling fra. Du kan altid selv dele et indlæg med knappen »Del nu« i editoren eller i indlægslisten og fjerne markeringen af en platform for et enkelt indlæg i editoren."
+
+#: includes/Admin/Page.php:386
+msgid "Automatically created items"
+msgstr "Automatisk oprettede indlæg"
+
+#: includes/Admin/Page.php:386
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "Del også indlæg, der udgives af andre plugins, importværktøjer, REST API eller WP-CLI"
+
+#: includes/Admin/Page.php:387
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "Slået til som standard. Indlæg, der oprettes af kode (for eksempel en autoblog eller en feedimportør), deles på ovenstående platforme. Slå fra, hvis du kun vil dele det, du udgiver i editoren."
+
+#: includes/Admin/Page.php:388
+msgid "Skip imported items older than"
+msgstr "Spring importerede indlæg over, der er ældre end"
+
+#: includes/Admin/Page.php:388
+msgid "hours"
+msgstr "t"
+
+#: includes/Admin/Page.php:390
+msgid "Deleting items"
+msgstr "Sletning af indlæg"
+
+#: includes/Admin/Page.php:390
+msgid "Delete the shared posts when the item is deleted"
+msgstr "Slet delte opslag, når indlægget slettes"
+
+#: includes/Admin/Page.php:391
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "Slået fra som standard. Når du flytter et indlæg til papirkurven eller sletter det, sletter SmokyPost også dets opslag på Facebook, LinkedIn, Bluesky, Mastodon, Threads og Tumblr. Instagram tillader ikke, at andre apps sletter opslag, så de skal slettes i Instagram-appen. Hvis du gendanner et indlæg fra papirkurven, gendannes opslagene på de sociale netværk ikke."
+
+#: includes/Admin/Page.php:393
+msgid "Message template"
+msgstr "Beskedskabelon"
+
+#: includes/Admin/Page.php:395
+msgid "Placeholders:"
+msgstr "Pladsholdere:"
+
+#: includes/Admin/Page.php:395
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "Linket tilføjes af hver platform som et forhåndsvisningskort; på Instagram tilføjes det i slutningen af teksten."
+
+#: includes/Admin/Page.php:396
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "Gør indlæggets mærkater til hashtags for {hashtags}"
+
+#: includes/Admin/Page.php:398
+msgid "Default image"
+msgstr "Standardbillede"
+
+#: includes/Admin/Page.php:399
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "Bruges, når et indlæg ikke har et fremhævet billede eller et billede i indholdet. Instagram kræver altid et billede."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:417
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "Delinger det seneste døgn (%d dag)."
+msgstr[1] "Delinger de seneste %d dage."
+
+#: includes/Admin/Page.php:429
+msgid "Date"
+msgstr "Dato"
+
+#: includes/Admin/Page.php:429
+msgid "Item"
+msgstr "Indlæg"
+
+#: includes/Admin/Page.php:429
+msgid "Result"
+msgstr "Resultat"
+
+#: includes/Admin/Page.php:445
+msgid "Nothing shared yet."
+msgstr "Intet er delt endnu."
+
+#: includes/Admin/Page.php:454
+msgid "Clear history"
+msgstr "Ryd historik"
+
+#: includes/Admin/Page.php:454
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "Vil du rydde historikken for bestemte datoer eller det hele? Det, der allerede er delt, bliver på dine sociale netværk. Ryddede poster vises ikke længere på denne liste."
+
+#: includes/Admin/Page.php:456
+msgid "From"
+msgstr "Fra"
+
+#: includes/Admin/Page.php:458
+msgid "To"
+msgstr "Til"
+
+#: includes/Admin/Page.php:461
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "Lad en dato stå tom for at starte ved første post eller slutte i dag."
+
+#: includes/Admin/Page.php:462
+msgid "Clear these dates"
+msgstr "Ryd disse datoer"
+
+#: includes/Admin/Page.php:462
+msgid "Clear all history"
+msgstr "Ryd al historik"
+
+#: includes/Admin/Page.php:472 includes/Admin/Page.php:472
+msgid "Day"
+msgstr "Dag"
+
+#: includes/Admin/Page.php:476 includes/Admin/Page.php:476
+msgid "Month"
+msgstr "Måned"
+
+#: includes/Admin/Page.php:480 includes/Admin/Page.php:480
+msgid "Year"
+msgstr "År"
+
+#: includes/Admin/Page.php:497 includes/Admin/Page.php:608
+msgid "Plan"
+msgstr "Abonnement"
+
+#: includes/Admin/Page.php:498
+msgid "License key"
+msgstr "Licensnøgle"
+
+#: includes/Admin/Page.php:499
+msgid "Shared today"
+msgstr "Delt i dag"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:502 includes/Admin/Page.php:504
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%1$d af %2$d indlæg"
+
+#: includes/Admin/Page.php:507
+msgid "This site"
+msgstr "Dette websted"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site"
+msgstr "Afbryd forbindelsen til dette websted"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "Vil du afbryde forbindelsen mellem dette websted og SmokyPost? Delingen stopper, indtil du logger ind igen."
+
+#: includes/Admin/Page.php:514
+msgid "Yes, disconnect"
+msgstr "Ja, afbryd"
+
+#: includes/Admin/Page.php:523
+msgid "How Pro works"
+msgstr "Sådan fungerer Pro"
+
+#: includes/Admin/Page.php:524
+msgid "Pay securely through Paddle."
+msgstr "Betal sikkert via Paddle."
+
+#: includes/Admin/Page.php:525
+msgid "Download SmokyPost Pro with the button below."
+msgstr "Download SmokyPost Pro med knappen nedenfor."
+
+#: includes/Admin/Page.php:525
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "Kom tilbage til denne side. Knappen »Download SmokyPost Pro« vises, og vi sender dig det samme link på e-mail."
+
+#: includes/Admin/Page.php:526
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "Installer det under Plugins > Tilføj nyt > Upload plugin, og aktivér det. Din licens registreres automatisk, du behøver ikke indtaste en nøgle."
+
+#: includes/Admin/Page.php:527
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro er et ekstra plugin, der arbejder sammen med SmokyPost: lad begge være aktive. Det tager omkring et minut. Fuld refusion inden for 14 dage efter din første betaling."
+
+#: includes/Admin/Page.php:541
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "Din betaling er længere om at dukke op her end normalt. Genindlæs siden om et par minutter. Hvis dit abonnement stadig er Free efter en time, så skriv til info@smokypost.com."
+
+#: includes/Admin/Page.php:545
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "Betalingen er modtaget. Dit abonnement bliver aktivt om lidt, og denne side tjekker det selv."
+
+#: includes/Admin/Page.php:557
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:560
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s er installeret og aktivt."
+
+#: includes/Admin/Page.php:561
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "Dets indstillinger findes under SmokyPost > Pro, og kalenderen under SmokyPost > Kalender. Det opdaterer sig selv."
+
+#: includes/Admin/Page.php:568
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro er installeret, men ikke aktivt. Aktivér det på siden Plugins."
+
+#: includes/Admin/Page.php:568
+msgid "Open Plugins"
+msgstr "Åbn Plugins"
+
+#: includes/Admin/Page.php:573
+msgid "Download SmokyPost Pro"
+msgstr "Download SmokyPost Pro"
+
+#: includes/Admin/Page.php:574
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "Linket virker i en time. Du kan altid vende tilbage hertil for at få et nyt."
+
+#: includes/Admin/Page.php:584 includes/Admin/Page.php:1204 includes/Api.php:127
+msgid "Something went wrong. Please try again."
+msgstr "Noget gik galt. Prøv igen."
+
+#: includes/Admin/Page.php:603
+msgid "Plans"
+msgstr "Abonnementer"
+
+#: includes/Admin/Page.php:608
+msgid "Sites"
+msgstr "Websteder"
+
+#: includes/Admin/Page.php:608
+msgid "Items per day"
+msgstr "Indlæg pr. dag"
+
+#: includes/Admin/Page.php:608
+msgid "Price"
+msgstr "Pris"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:616
+#, php-format
+msgid "%s per year"
+msgstr "%s om året"
+
+#: includes/Admin/Page.php:618
+msgid "Current plan"
+msgstr "Nuværende abonnement"
+
+#: includes/Admin/Page.php:621
+msgid "Switch to this plan"
+msgstr "Skift til dette abonnement"
+
+#: includes/Admin/Page.php:621
+msgid "Upgrade"
+msgstr "Opgradér"
+
+#: includes/Admin/Page.php:626
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "Betalinger håndteres sikkert af Paddle. Priserne er i amerikanske dollar, og moms og afgifter lægges til ved betaling, hvor de gælder."
+
+#: includes/Admin/Page.php:628
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "Skift af abonnement træder i kraft med det samme. Du kan se det nøjagtige beløb og bekræfte det, før der trækkes noget."
+
+#: includes/Admin/Page.php:630 includes/Admin/Page.php:714
+msgid "Manage subscription"
+msgstr "Administrer abonnement"
+
+#: includes/Admin/Page.php:641
+msgid "Cancel and refund"
+msgstr "Annuller og få pengene tilbage"
+
+#: includes/Admin/Page.php:643
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "Refusion er mulig inden for 14 dage efter første betaling. Du kan når som helst stoppe fornyelsen under »Administrer abonnement«."
+
+#: includes/Admin/Page.php:644 includes/Admin/Page.php:655
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "Spørgsmål om betalingen? Skriv til info@smokypost.com."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:650
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "Du kan annullere og få fuld refusion til og med %s."
+
+#: includes/Admin/Page.php:652
+msgid "Cancel and get a refund"
+msgstr "Annuller og få refusion"
+
+#: includes/Admin/Page.php:652
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "Vil du annullere abonnementet og få fuld refusion? Alt, hvad du har betalt, refunderes til det kort, du betalte med. Der fratrækkes intet for de dage, du har brugt. Dit abonnement slutter med det samme, og dette websted går tilbage til Free."
+
+#: includes/Admin/Page.php:654
+msgid "Yes, cancel and refund"
+msgstr "Ja, annuller og refundér"
+
+#: includes/Admin/Page.php:668 includes/Admin/Page.php:752
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/Admin/Page.php:669 includes/Admin/Page.php:753
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:670 includes/Admin/Page.php:754
+msgid "Agency"
+msgstr "Agency"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:679
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "Skift til %s"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:685
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "I dag trækkes %1$s (%2$s) fra det kort, du betalte med."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:688
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "I dag trækkes %s fra det kort, du betalte med."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:693
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "Næste fornyelse bliver ved den %s."
+
+#: includes/Admin/Page.php:696
+msgid "Nothing is charged today."
+msgstr "Der trækkes ingenting i dag."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:700
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "Prisforskellen krediteres ved næste fornyelse den %s."
+
+#: includes/Admin/Page.php:702
+msgid "The price difference is credited at your next renewal."
+msgstr "Prisforskellen krediteres ved næste fornyelse."
+
+#: includes/Admin/Page.php:705
+msgid "Shall we continue?"
+msgstr "Vil du fortsætte?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:708
+#, php-format
+msgid "Yes, charge %s"
+msgstr "Ja, træk %s"
+
+#: includes/Admin/Page.php:708
+msgid "Yes, switch plan"
+msgstr "Ja, skift abonnement"
+
+#: includes/Admin/Page.php:712
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "Vil du betale med et andet kort? Åbn »Administrer abonnement«, opdater betalingsmetoden, og skift derefter abonnement igen."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:740
+#, php-format
+msgid "ending in %s"
+msgstr "der slutter på %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:743
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s, der slutter på %2$s"
+
+#: includes/Admin/Page.php:751
+msgid "Free"
+msgstr "Free"
+
+#: includes/Admin/Page.php:769
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "Delingen er sat på pause, indtil du bekræfter din e-mailadresse."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:771
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "Bekræft din e-mailadresse. Delingen sættes på pause om %d dag, hvis du ikke gør det."
+msgstr[1] "Bekræft din e-mailadresse. Delingen sættes på pause om %d dage, hvis du ikke gør det."
+
+#: includes/Admin/Page.php:774
+msgid "Send the link again"
+msgstr "Send linket igen"
+
+#: includes/Admin/Page.php:807
+msgid "Bluesky handle"
+msgstr "Bluesky-brugernavn"
+
+#: includes/Admin/Page.php:808
+msgid "App password"
+msgstr "App-adgangskode"
+
+#: includes/Admin/Page.php:809
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "Brug en app-adgangskode, ikke din almindelige Bluesky-adgangskode. Den kan kun bruges af apps som denne, og du kan til enhver tid slette den i Bluesky."
+
+#: includes/Admin/Page.php:810
+msgid "How do I get an app password?"
+msgstr "Hvordan får jeg en app-adgangskode?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:811
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "Åbn %s (eller i Bluesky: Indstillinger > Privatliv og sikkerhed > App-adgangskoder)."
+
+#: includes/Admin/Page.php:812
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "Klik på »Add App Password«, og kald den SmokyPost."
+
+#: includes/Admin/Page.php:813
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Kopiér den adgangskode, Bluesky viser, og indsæt den her."
+
+#: includes/Admin/Page.php:819
+msgid "Your Mastodon server"
+msgstr "Din Mastodon-server"
+
+#: includes/Admin/Page.php:820
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "Adressen på den server, din konto ligger på, for eksempel mastodon.social, eller dit fulde navn, som @navn@mastodon.social. Du godkender SmokyPost på den server."
+
+#: includes/Admin/Page.php:859
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "Du er logget ind. Vælg nu den konto, som dette websted skal dele på."
+
+#: includes/Admin/Page.php:861
+msgid "The sign-in was cancelled."
+msgstr "Login blev annulleret."
+
+#: includes/Admin/Page.php:862
+msgid "The sign-in did not work. Please try again."
+msgstr "Login mislykkedes. Prøv igen."
+
+#: includes/Admin/Page.php:878
+msgid "Good to know:"
+msgstr "Godt at vide:"
+
+#: includes/Admin/Page.php:878
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost deler automatisk nye indlæg, når de udgives, også indlæg der oprettes af andre plugins, importværktøjer eller REST API. Du kan slå automatisk deling til eller fra for hver platform på dens kort nedenfor eller under Indstillinger."
+
+#: includes/Admin/Page.php:880
+msgid "Got it"
+msgstr "Forstået"
+
+#: includes/Admin/Page.php:880
+msgid "Open settings"
+msgstr "Åbn indstillinger"
+
+#: includes/Admin/Page.php:892
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost er næsten klar."
+
+#: includes/Admin/Page.php:892
+msgid "Connect this site"
+msgstr "Forbind dette websted"
+
+#: includes/Admin/Page.php:905
+msgid "You are not allowed to do this."
+msgstr "Du har ikke tilladelse til at gøre dette."
+
+#: includes/Admin/Page.php:951 includes/Admin/Page.php:1019
+msgid "Please enter a valid e-mail address."
+msgstr "Indtast en gyldig e-mailadresse."
+
+#: includes/Admin/Page.php:953
+msgid "Please enter your password."
+msgstr "Indtast en adgangskode."
+
+#: includes/Admin/Page.php:955
+msgid "Please use a password with at least 8 characters."
+msgstr "Brug en adgangskode på mindst 8 tegn."
+
+#: includes/Admin/Page.php:957
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "Accepter vilkårene for brug og privatlivspolitikken."
+
+#: includes/Admin/Page.php:980
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "Din konto er klar, og dette websted er forbundet. Vi har sendt dig en e-mail for at bekræfte din adresse."
+
+#: includes/Admin/Page.php:996
+msgid "Signed in. This site is connected."
+msgstr "Du er logget ind. Dette websted er forbundet."
+
+#: includes/Admin/Page.php:1002
+msgid "Please enter your license key."
+msgstr "Indtast en licensnøgle."
+
+#: includes/Admin/Page.php:1013
+msgid "License activated. This site is connected."
+msgstr "Licensen er aktiveret. Dette websted er forbundet."
+
+#: includes/Admin/Page.php:1022
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "Hvis der findes en konto med denne adresse, har vi sendt et link til nulstilling af adgangskoden."
+
+#: includes/Admin/Page.php:1030
+msgid "This site is disconnected from SmokyPost."
+msgstr "Dette websted er afbrudt fra SmokyPost."
+
+#: includes/Admin/Page.php:1055
+msgid "Please choose valid dates."
+msgstr "Vælg gyldige datoer."
+
+#: includes/Admin/Page.php:1059
+msgid "The first date must be before the last date."
+msgstr "Den første dato skal ligge før den sidste."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1073
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "%d post blev ryddet fra historikken."
+msgstr[1] "%d poster blev ryddet fra historikken."
+
+#: includes/Admin/Page.php:1073
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "Der var intet at rydde. Poster, der stadig sendes, bliver på listen."
+
+#: includes/Admin/Page.php:1081
+msgid "We sent the confirmation link again."
+msgstr "Vi har sendt bekræftelseslinket igen."
+
+#: includes/Admin/Page.php:1131
+msgid "Connected. Now choose the account this site shares to."
+msgstr "Forbundet. Vælg nu den konto, som dette websted skal dele på."
+
+#: includes/Admin/Page.php:1166
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "Dette abonnementsskift er udløbet. Vælg abonnement igen."
+
+#: includes/Admin/Page.php:1178
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "Dit abonnement bliver skiftet. Det kan tage et minut, før det vises her."
+
+#: includes/Admin/Page.php:1195
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "Refusion er anmodet, og abonnementet er annulleret. Paddle refunderer til det kort, du betalte med; det kan tage et par dage."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1217
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s er nu forbundet til %2$s."
+
+#: includes/Admin/Page.php:1233
+msgid "Settings saved."
+msgstr "Indstillingerne er gemt."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1246
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "Automatisk deling på %s er slået til."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1248
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "Automatisk deling på %s er slået fra."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "Ikke delt"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "Del med SmokyPost"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d indlæg blev sat i kø til deling."
+msgstr[1] "%d indlæg blev sat i kø til deling."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d indlæg kunne ikke deles; se kolonnen SmokyPost."
+msgstr[1] "%d indlæg kunne ikke deles; se kolonnen SmokyPost."
+
+#: includes/Api.php:85
+msgid "This site is not connected to SmokyPost yet."
+msgstr "Dette websted er endnu ikke forbundet til SmokyPost."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "Billede, der skal deles"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "Valgt til deling"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "Vælg et andet billede"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "Vælg et billede"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "Brug automatisk valg"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "Billeder i dette indlæg:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "Brug dette billede"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "Opdatering af et indlæg deler det ikke igen. Klik på »Del nu« for at dele det."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "Indlæggets fremhævede billede"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "Det første billede i indholdet (dette indlæg har intet fremhævet billede)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "Standardbilledet fra SmokyPost-indstillingerne (dette indlæg har intet billede)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram kræver et billede, og dette indlæg har ikke noget. Tilføj et fremhævet billede eller et billede i indholdet, ellers deles det ikke på Instagram."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "Del kl. (valgfrit)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "Format: %1$s, i dit websteds tid (%2$s). Lad feltet stå tomt for at dele med det samme."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "Det ligner ikke en dato og et klokkeslæt. Brug formatet ÅÅÅÅ-MM-DD TT:MM, for eksempel 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "Planlæg"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "Annuller planlagt deling"
+
+#: includes/Editor.php:147 includes/Editor.php:478
+msgid "Delete shared posts"
+msgstr "Slet delte opslag"
+
+#: includes/Editor.php:148 includes/Editor.php:480
+msgid "Yes, delete"
+msgstr "Ja, slet"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "Gem indlægget for at anvende ændringen."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
+msgid "You are not allowed to share this item."
+msgstr "Du har ikke tilladelse til at dele dette indlæg."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "Intet at dele: vælg mindst én forbundet platform."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "Sender … Du kan forlade denne side, delingen fortsætter i baggrunden."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "Planlagt til %s. Du kan forlade denne side."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "Intet er planlagt for dette indlæg."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "Den planlagte deling blev annulleret."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "Intet at annullere: den er allerede sendt."
+
+#. translators: %s: platform names, for example "Facebook, Bluesky"
+#: includes/Editor.php:456
+#, php-format
+msgid "Delete the shared posts from %s? The item itself stays on your site."
+msgstr "Vil du slette de delte opslag fra %s? Selve indlægget bliver på dit websted."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:459 includes/Editor.php:511
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "Opslag på %s kan ikke slettes herfra. Slet dem selv i appen."
+
+#: includes/Editor.php:493
+msgid "You are not allowed to change this item."
+msgstr "Du har ikke tilladelse til at ændre dette indlæg."
+
+#: includes/Editor.php:499
+msgid "There is nothing to delete for this item."
+msgstr "Der er intet at slette for dette indlæg."
+
+#: includes/Editor.php:508
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "Sletter … Du kan forlade denne side, sletningen fortsætter i baggrunden."
+
+#: includes/Editor.php:550
+msgid "Finished, but something failed. See below."
+msgstr "Færdig, men noget mislykkedes. Se nedenfor."
+
+#: includes/Editor.php:550
+msgid "Done."
+msgstr "Færdig."
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "Hvert 5. minut (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Ikke delt på Instagram: Instagram kræver et billede, og dette indlæg har ikke noget. Tilføj et fremhævet billede eller et billede i indholdet."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "Ikke delt: kræver et billede"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "Delt (slet selv i appen)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "Delt"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "Fejl: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "Fejl"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "Annulleret"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "Sletter …"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "Slettet"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "Sletningen mislykkedes: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "Sletningen mislykkedes"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "Venter: dagsgrænsen er nået, deles efter midnat"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "Venter: bekræft din e-mailadresse"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "Planlagt til %s"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "Prøver igen snart"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "I kø"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "Forbindelsen er udløbet. Forbind igen i SmokyPost."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "Der er ikke valgt nogen side eller konto til denne platform."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "Dette websted er ikke længere forbundet til SmokyPost."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "Din SmokyPost-konto eller -licens er ikke aktiv."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "Denne platform indgår ikke i dit abonnement."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "Platformen tillod ikke udgivelsen. Kontroller, at du stadig er administrator af siden, og forbind igen."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "Platformen blokerede dette opslag."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "Platformen afviste dette opslag som en dublet."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram kræver et billede. Tilføj et fremhævet billede til indlægget."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "Platformen kunne ikke bruge billedet. Prøv et JPEG- eller PNG-billede, der er mindst 600 pixel bredt."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "Billedet kunne ikke læses. Brug JPEG, PNG eller WebP."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "Billedet er for lille. Brug et billede, der er mindst 600 pixel bredt."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost kunne ikke hente billedet fra dit websted."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "Billedet kunne ikke forberedes."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "Platformen var utilgængelig. SmokyPost prøvede flere gange."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "Kunne ikke få kontakt til platformen. SmokyPost prøvede flere gange."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram accepterede ikke billedet i tide."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "Platformen afviste opslaget."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "Kontoen, der udgav dette opslag, er ikke længere forbundet. Slet opslaget selv på platformen."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "Dette opslag kan ikke slettes automatisk. Slet det selv på platformen."

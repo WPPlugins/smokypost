@@ -1,0 +1,1228 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: assets/js/editor.js:159 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "Підключіть свої сторінки, щоб поділитися цим матеріалом."
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "Відкрити SmokyPost"
+
+#: assets/js/editor.js:178 includes/Admin/Page.php:75
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "Надсилання ще триває. Перевірте вкладку «Історія» за кілька хвилин."
+
+#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:106
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "Не вдалося зв’язатися зі SmokyPost. Спробуйте ще раз за кілька хвилин."
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "Поділитися зараз у:"
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "Поділитися під час публікації у:"
+
+#: assets/js/editor.js:300
+msgid "reconnect needed"
+msgstr "потрібно підключити знову"
+
+#: assets/js/editor.js:313 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "Власне повідомлення (необов’язково)"
+
+#: assets/js/editor.js:314
+msgid "Leave empty to use your template."
+msgstr "Залиште порожнім, щоб використати ваш шаблон."
+
+#: assets/js/editor.js:333
+msgid "Shared to the ticked platforms when you publish."
+msgstr "Буде опубліковано на позначених платформах під час публікації."
+
+#: assets/js/editor.js:336
+msgid "Shared automatically when it was published."
+msgstr "Автоматично опубліковано під час публікації."
+
+#: assets/js/editor.js:339 includes/Editor.php:232
+msgid "Share now"
+msgstr "Поділитися зараз"
+
+#: includes/Admin/Page.php:42 includes/Admin/Page.php:121
+msgid "Settings"
+msgstr "Налаштування"
+
+#: includes/Admin/Page.php:73 includes/Status.php:87
+msgid "Sending…"
+msgstr "Надсилання…"
+
+#: includes/Admin/Page.php:74 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "Видалення…"
+
+#: includes/Admin/Page.php:112
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "Потрібна новіша версія SmokyPost. Оновіть плагін."
+
+#: includes/Admin/Page.php:120
+msgid "Platforms"
+msgstr "Платформи"
+
+#: includes/Admin/Page.php:122
+msgid "History"
+msgstr "Історія"
+
+#: includes/Admin/Page.php:123 includes/Admin/Page.php:496
+msgid "Account"
+msgstr "Обліковий запис"
+
+#: includes/Admin/Page.php:151
+msgid "Terms of Service"
+msgstr "Умови користування"
+
+#: includes/Admin/Page.php:152
+msgid "Privacy Policy"
+msgstr "Політика конфіденційності"
+
+#: includes/Admin/Page.php:153
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "Автоматично діліться своїми записами та сторінками у соціальних мережах. Створіть безкоштовний обліковий запис або увійдіть, щоб підключити цей сайт."
+
+#: includes/Admin/Page.php:154
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "Під час підключення цей сайт надсилає службі SmokyPost (www.smokypost.com) свою адресу, версії WordPress і PHP, мову та часовий пояс. Вміст кожного матеріалу, яким ви ділитеся, надсилається в момент публікації."
+
+#: includes/Admin/Page.php:158
+msgid "Create a free account"
+msgstr "Створити безкоштовний обліковий запис"
+
+#: includes/Admin/Page.php:160 includes/Admin/Page.php:169 includes/Admin/Page.php:182
+msgid "E-mail"
+msgstr "Ел. пошта"
+
+#: includes/Admin/Page.php:161
+msgid "Password (at least 8 characters)"
+msgstr "Пароль (щонайменше 8 символів)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:163
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "Я приймаю такі документи: %1$s і %2$s."
+
+#: includes/Admin/Page.php:164
+msgid "Create account and connect"
+msgstr "Створити обліковий запис і підключити"
+
+#: includes/Admin/Page.php:167
+msgid "I already have an account"
+msgstr "У мене вже є обліковий запис"
+
+#: includes/Admin/Page.php:170
+msgid "Password"
+msgstr "Пароль"
+
+#: includes/Admin/Page.php:171
+msgid "Sign in and connect"
+msgstr "Увійти й підключити"
+
+#: includes/Admin/Page.php:174
+msgid "Use a license key instead"
+msgstr "Використати ліцензійний ключ"
+
+#: includes/Admin/Page.php:177
+msgid "Connect with license key"
+msgstr "Підключити за ліцензійним ключем"
+
+#: includes/Admin/Page.php:180
+msgid "Forgot your password?"
+msgstr "Забули пароль?"
+
+#: includes/Admin/Page.php:183
+msgid "Send reset link"
+msgstr "Надіслати посилання для скидання"
+
+#: includes/Admin/Page.php:202
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "Підключіть кожну платформу та виберіть сторінку або обліковий запис, на які цей сайт публікуватиме."
+
+#: includes/Admin/Page.php:217
+msgid "Not included in your plan."
+msgstr "Не входить до вашого тарифу."
+
+#: includes/Admin/Page.php:221
+msgid "Temporarily unavailable. Please try again later."
+msgstr "Тимчасово недоступно. Спробуйте пізніше."
+
+#: includes/Admin/Page.php:232
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "Термін підключення минув. Підключіться знову, щоб продовжити публікації."
+
+#: includes/Admin/Page.php:233
+msgid "Connect again"
+msgstr "Підключити знову"
+
+#: includes/Admin/Page.php:236
+msgid "Change"
+msgstr "Змінити"
+
+#: includes/Admin/Page.php:238
+msgid "Remove"
+msgstr "Вилучити"
+
+#: includes/Admin/Page.php:242
+msgid "Not connected."
+msgstr "Не підключено."
+
+#: includes/Admin/Page.php:244 includes/Admin/Page.php:336
+msgid "Connect"
+msgstr "Підключити"
+
+#: includes/Admin/Page.php:248
+msgid "Choose from your Facebook login"
+msgstr "Вибрати з вашого входу у Facebook"
+
+#: includes/Admin/Page.php:272
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "Публікує ваш текст і посилання на одній із ваших сторінок Facebook. Ви входите через Facebook."
+
+#: includes/Admin/Page.php:274
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Потрібен професійний обліковий запис Instagram, пов’язаний зі сторінкою Facebook. Ви входите через Facebook."
+
+#: includes/Admin/Page.php:276
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "Публікує ваш текст і посилання на одній із ваших сторінок компанії в LinkedIn. Ви входите через LinkedIn."
+
+#: includes/Admin/Page.php:278
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "Публікує ваш текст, хештеги та картку посилання із зображенням у вашому обліковому записі Bluesky. Ви підключаєтеся за допомогою імені користувача та пароля застосунку."
+
+#: includes/Admin/Page.php:280
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "Публікує ваш текст, хештеги та посилання у вашому обліковому записі Mastodon на будь-якому сервері Mastodon. Ви надаєте дозвіл SmokyPost на власному сервері."
+
+#: includes/Admin/Page.php:282
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "Публікує ваш текст і картку посилання у вашому профілі Threads. Ви входите через Threads."
+
+#: includes/Admin/Page.php:284
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "Публікує ваш текст, теги та картку посилання із зображенням в одному з ваших блогів Tumblr. Ви входите через Tumblr."
+
+#: includes/Admin/Page.php:299
+msgid "Automatic sharing:"
+msgstr "Автоматична публікація:"
+
+#: includes/Admin/Page.php:299
+msgid "On"
+msgstr "Увімк."
+
+#: includes/Admin/Page.php:299
+msgid "Off"
+msgstr "Вимк."
+
+#: includes/Admin/Page.php:300
+msgid "Turn off"
+msgstr "Вимкнути"
+
+#: includes/Admin/Page.php:300
+msgid "Turn on"
+msgstr "Увімкнути"
+
+#: includes/Admin/Page.php:301
+msgid "New items are shared here when they are published."
+msgstr "Нові матеріали публікуються тут одразу після виходу."
+
+#: includes/Admin/Page.php:301
+msgid "Only shared when you click \"Share now\"."
+msgstr "Публікується лише після натискання «Поділитися зараз»."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:317
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "Ви увійшли, але отримати список ваших облікових записів не вдалося: %s"
+
+#: includes/Admin/Page.php:318
+msgid "Try again"
+msgstr "Повторити"
+
+#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:514 includes/Admin/Page.php:654 includes/Admin/Page.php:710 includes/Editor.php:149 includes/Editor.php:481
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: includes/Admin/Page.php:323
+msgid "Connect your account first."
+msgstr "Спочатку підключіть свій обліковий запис."
+
+#: includes/Admin/Page.php:323
+msgid "Sign in first to see your pages."
+msgstr "Спочатку увійдіть, щоб побачити свої сторінки."
+
+#: includes/Admin/Page.php:324
+msgid "No page or account with posting rights was found for this login."
+msgstr "Для цього входу не знайдено жодної сторінки чи облікового запису з правом публікації."
+
+#: includes/Admin/Page.php:326
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "Переконайтеся, що ваш обліковий запис Instagram професійний і пов’язаний з однією з ваших сторінок Facebook."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:350
+#, php-format
+msgid "(via %s)"
+msgstr "(через %s)"
+
+#: includes/Admin/Page.php:355
+msgid "Use this account"
+msgstr "Використати цей обліковий запис"
+
+#: includes/Admin/Page.php:358
+msgid "Missing a page?"
+msgstr "Немає потрібної сторінки?"
+
+#: includes/Admin/Page.php:359
+msgid "Sign in with another account"
+msgstr "Увійти з іншим обліковим записом"
+
+#: includes/Admin/Page.php:372
+msgid "Content types"
+msgstr "Типи матеріалів"
+
+#: includes/Admin/Page.php:376
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "Автоматично публікуються лише ці типи, і лише в них у редакторі з’являється блок SmokyPost."
+
+#: includes/Admin/Page.php:378
+msgid "Automatic sharing"
+msgstr "Автоматична публікація"
+
+#: includes/Admin/Page.php:379
+msgid "Share new items automatically when they are published to:"
+msgstr "Автоматично публікувати нові матеріали під час виходу у:"
+
+#: includes/Admin/Page.php:381
+msgid "not connected"
+msgstr "не підключено"
+
+#: includes/Admin/Page.php:384
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "Зніміть позначку з платформи, щоб припинити автоматичну публікацію в ній. Зніміть усі позначки, щоб вимкнути автоматичну публікацію. Ви завжди можете самі опублікувати будь-який матеріал кнопкою «Поділитися зараз» у редакторі чи в списку записів, а також зняти позначку з платформи для окремого матеріалу в редакторі."
+
+#: includes/Admin/Page.php:386
+msgid "Automatically created items"
+msgstr "Автоматично створені матеріали"
+
+#: includes/Admin/Page.php:386
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "Також публікувати матеріали, опубліковані іншими плагінами, імпортерами, через REST API або WP-CLI"
+
+#: includes/Admin/Page.php:387
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "Увімкнено за замовчуванням. Матеріали, створені кодом (наприклад, автоблогом чи імпортером стрічок), публікуються на зазначених вище платформах. Вимкніть, якщо хочете публікувати лише те, що ви публікуєте в редакторі."
+
+#: includes/Admin/Page.php:388
+msgid "Skip imported items older than"
+msgstr "Пропускати імпортовані матеріали, старші за"
+
+#: includes/Admin/Page.php:388
+msgid "hours"
+msgstr "год"
+
+#: includes/Admin/Page.php:390
+msgid "Deleting items"
+msgstr "Видалення матеріалів"
+
+#: includes/Admin/Page.php:390
+msgid "Delete the shared posts when the item is deleted"
+msgstr "Видаляти опубліковані дописи під час видалення матеріалу"
+
+#: includes/Admin/Page.php:391
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "За замовчуванням вимкнено. Коли ви переміщуєте матеріал до кошика або видаляєте його, SmokyPost також видаляє його дописи у Facebook, LinkedIn, Bluesky, Mastodon, Threads і Tumblr. Instagram не дозволяє іншим застосункам видаляти дописи, тому їх потрібно видаляти в застосунку Instagram. Відновлення матеріалу з кошика не повертає дописи в соціальних мережах."
+
+#: includes/Admin/Page.php:393
+msgid "Message template"
+msgstr "Шаблон повідомлення"
+
+#: includes/Admin/Page.php:395
+msgid "Placeholders:"
+msgstr "Підстановки:"
+
+#: includes/Admin/Page.php:395
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "Посилання додається кожною платформою як картка попереднього перегляду; в Instagram воно додається в кінець тексту."
+
+#: includes/Admin/Page.php:396
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "Перетворювати теги запису на хештеги для {hashtags}"
+
+#: includes/Admin/Page.php:398
+msgid "Default image"
+msgstr "Зображення за замовчуванням"
+
+#: includes/Admin/Page.php:399
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "Використовується, якщо в матеріалу немає мініатюри й немає зображення у вмісті. Instagram завжди вимагає зображення."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:417
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "Публікації за останній %d день."
+msgstr[1] "Публікації за останні %d дні."
+msgstr[2] "Публікації за останні %d днів."
+
+#: includes/Admin/Page.php:429
+msgid "Date"
+msgstr "Дата"
+
+#: includes/Admin/Page.php:429
+msgid "Item"
+msgstr "Матеріал"
+
+#: includes/Admin/Page.php:429
+msgid "Result"
+msgstr "Результат"
+
+#: includes/Admin/Page.php:445
+msgid "Nothing shared yet."
+msgstr "Поки що нічого не опубліковано."
+
+#: includes/Admin/Page.php:454
+msgid "Clear history"
+msgstr "Очистити історію"
+
+#: includes/Admin/Page.php:454
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "Очистити історію за вибрані дати чи повністю? Те, що вже опубліковано, залишається у ваших соціальних мережах. Очищені записи більше не відображаються в цьому списку."
+
+#: includes/Admin/Page.php:456
+msgid "From"
+msgstr "Від"
+
+#: includes/Admin/Page.php:458
+msgid "To"
+msgstr "До"
+
+#: includes/Admin/Page.php:461
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "Залиште дату порожньою, щоб почати з першого запису або закінчити сьогоднішнім днем."
+
+#: includes/Admin/Page.php:462
+msgid "Clear these dates"
+msgstr "Очистити ці дати"
+
+#: includes/Admin/Page.php:462
+msgid "Clear all history"
+msgstr "Очистити всю історію"
+
+#: includes/Admin/Page.php:472 includes/Admin/Page.php:472
+msgid "Day"
+msgstr "День"
+
+#: includes/Admin/Page.php:476 includes/Admin/Page.php:476
+msgid "Month"
+msgstr "Місяць"
+
+#: includes/Admin/Page.php:480 includes/Admin/Page.php:480
+msgid "Year"
+msgstr "Рік"
+
+#: includes/Admin/Page.php:497 includes/Admin/Page.php:608
+msgid "Plan"
+msgstr "Тариф"
+
+#: includes/Admin/Page.php:498
+msgid "License key"
+msgstr "Ліцензійний ключ"
+
+#: includes/Admin/Page.php:499
+msgid "Shared today"
+msgstr "Опубліковано сьогодні"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:502 includes/Admin/Page.php:504
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%1$d із %2$d матеріалів"
+
+#: includes/Admin/Page.php:507
+msgid "This site"
+msgstr "Цей сайт"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site"
+msgstr "Відключити цей сайт"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "Відключити цей сайт від SmokyPost? Публікації припиняться, доки ви не увійдете знову."
+
+#: includes/Admin/Page.php:514
+msgid "Yes, disconnect"
+msgstr "Так, відключити"
+
+#: includes/Admin/Page.php:523
+msgid "How Pro works"
+msgstr "Як працює Pro"
+
+#: includes/Admin/Page.php:524
+msgid "Pay securely through Paddle."
+msgstr "Сплатіть безпечно через Paddle."
+
+#: includes/Admin/Page.php:525
+msgid "Download SmokyPost Pro with the button below."
+msgstr "Завантажте SmokyPost Pro кнопкою нижче."
+
+#: includes/Admin/Page.php:525
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "Поверніться на цю сторінку. З’явиться кнопка «Завантажити SmokyPost Pro», а таке саме посилання ми надішлемо вам електронною поштою."
+
+#: includes/Admin/Page.php:526
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "Установіть його через «Плагіни» > «Додати новий» > «Завантажити плагін» і активуйте. Вашу ліцензію буде виявлено автоматично, вводити ключ не потрібно."
+
+#: includes/Admin/Page.php:527
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro — другий плагін, який працює разом зі SmokyPost: залишайте активними обидва. Це займає близько хвилини. Повне відшкодування протягом 14 днів після першого платежу."
+
+#: includes/Admin/Page.php:541
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "Ваш платіж відображається тут довше, ніж зазвичай. Перезавантажте сторінку за кілька хвилин. Якщо за годину ваш тариф усе ще Free, напишіть на info@smokypost.com."
+
+#: includes/Admin/Page.php:545
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "Платіж отримано. Ваш тариф скоро стане активним, ця сторінка перевірить це сама."
+
+#: includes/Admin/Page.php:557
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:560
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s установлено й активовано."
+
+#: includes/Admin/Page.php:561
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "Його налаштування розташовано в розділі SmokyPost > Pro, а календар — у SmokyPost > Календар. Він оновлюється сам."
+
+#: includes/Admin/Page.php:568
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro установлено, але не активовано. Активуйте його на сторінці «Плагіни»."
+
+#: includes/Admin/Page.php:568
+msgid "Open Plugins"
+msgstr "Відкрити «Плагіни»"
+
+#: includes/Admin/Page.php:573
+msgid "Download SmokyPost Pro"
+msgstr "Завантажити SmokyPost Pro"
+
+#: includes/Admin/Page.php:574
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "Посилання діє одну годину. Ви можете будь-коли повернутися сюди по нове."
+
+#: includes/Admin/Page.php:584 includes/Admin/Page.php:1204 includes/Api.php:127
+msgid "Something went wrong. Please try again."
+msgstr "Щось пішло не так. Спробуйте ще раз."
+
+#: includes/Admin/Page.php:603
+msgid "Plans"
+msgstr "Тарифи"
+
+#: includes/Admin/Page.php:608
+msgid "Sites"
+msgstr "Сайти"
+
+#: includes/Admin/Page.php:608
+msgid "Items per day"
+msgstr "Матеріалів на день"
+
+#: includes/Admin/Page.php:608
+msgid "Price"
+msgstr "Ціна"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:616
+#, php-format
+msgid "%s per year"
+msgstr "%s на рік"
+
+#: includes/Admin/Page.php:618
+msgid "Current plan"
+msgstr "Поточний тариф"
+
+#: includes/Admin/Page.php:621
+msgid "Switch to this plan"
+msgstr "Перейти на цей тариф"
+
+#: includes/Admin/Page.php:621
+msgid "Upgrade"
+msgstr "Підвищити тариф"
+
+#: includes/Admin/Page.php:626
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "Платежі безпечно обробляє Paddle. Ціни вказано в доларах США, податки додаються під час оформлення замовлення там, де вони застосовуються."
+
+#: includes/Admin/Page.php:628
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "Зміна тарифу діє одразу. Ви побачите точну суму й підтвердите її до списання коштів."
+
+#: includes/Admin/Page.php:630 includes/Admin/Page.php:714
+msgid "Manage subscription"
+msgstr "Керування підпискою"
+
+#: includes/Admin/Page.php:641
+msgid "Cancel and refund"
+msgstr "Скасувати й повернути гроші"
+
+#: includes/Admin/Page.php:643
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "Повернення можливе протягом 14 днів після першого платежу. Ви можете будь-коли вимкнути поновлення в розділі «Керування підпискою»."
+
+#: includes/Admin/Page.php:644 includes/Admin/Page.php:655
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "Питання щодо платежу? Пишіть на info@smokypost.com."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:650
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "Ви можете скасувати підписку й отримати повне відшкодування до %s."
+
+#: includes/Admin/Page.php:652
+msgid "Cancel and get a refund"
+msgstr "Скасувати й отримати відшкодування"
+
+#: includes/Admin/Page.php:652
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "Скасувати підписку й отримати повне відшкодування? Усе, що ви сплатили, буде повернено на картку, якою ви платили. За використані дні нічого не утримується. Ваш тариф закінчиться одразу, і цей сайт повернеться на Free."
+
+#: includes/Admin/Page.php:654
+msgid "Yes, cancel and refund"
+msgstr "Так, скасувати й повернути гроші"
+
+#: includes/Admin/Page.php:668 includes/Admin/Page.php:752
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/Admin/Page.php:669 includes/Admin/Page.php:753
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:670 includes/Admin/Page.php:754
+msgid "Agency"
+msgstr "Agency"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:679
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "Перейти на тариф %s"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:685
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "Сьогодні з картки, якою ви платили, буде списано %1$s (%2$s)."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:688
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "Сьогодні з картки, якою ви платили, буде списано %s."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:693
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "Наступне поновлення залишається на %s."
+
+#: includes/Admin/Page.php:696
+msgid "Nothing is charged today."
+msgstr "Сьогодні нічого не списується."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:700
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "Різницю в ціні буде зараховано під час наступного поновлення, %s."
+
+#: includes/Admin/Page.php:702
+msgid "The price difference is credited at your next renewal."
+msgstr "Різницю в ціні буде зараховано під час наступного поновлення."
+
+#: includes/Admin/Page.php:705
+msgid "Shall we continue?"
+msgstr "Продовжити?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:708
+#, php-format
+msgid "Yes, charge %s"
+msgstr "Так, списати %s"
+
+#: includes/Admin/Page.php:708
+msgid "Yes, switch plan"
+msgstr "Так, змінити тариф"
+
+#: includes/Admin/Page.php:712
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "Хочете заплатити іншою карткою? Відкрийте «Керування підпискою», оновіть спосіб оплати й знову змініть тариф."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:740
+#, php-format
+msgid "ending in %s"
+msgstr "що закінчується на %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:743
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s, що закінчується на %2$s"
+
+#: includes/Admin/Page.php:751
+msgid "Free"
+msgstr "Free"
+
+#: includes/Admin/Page.php:769
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "Публікації призупинено, доки ви не підтвердите адресу ел. пошти."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:771
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "Підтвердьте адресу ел. пошти. Публікації буде призупинено через %d день, якщо ви цього не зробите."
+msgstr[1] "Підтвердьте адресу ел. пошти. Публікації буде призупинено через %d дні, якщо ви цього не зробите."
+msgstr[2] "Підтвердьте адресу ел. пошти. Публікації буде призупинено через %d днів, якщо ви цього не зробите."
+
+#: includes/Admin/Page.php:774
+msgid "Send the link again"
+msgstr "Надіслати посилання знову"
+
+#: includes/Admin/Page.php:807
+msgid "Bluesky handle"
+msgstr "Ім’я користувача Bluesky"
+
+#: includes/Admin/Page.php:808
+msgid "App password"
+msgstr "Пароль застосунку"
+
+#: includes/Admin/Page.php:809
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "Використовуйте пароль застосунку, а не основний пароль Bluesky. Його можуть використовувати лише такі застосунки, як цей, і ви можете видалити його в Bluesky будь-коли."
+
+#: includes/Admin/Page.php:810
+msgid "How do I get an app password?"
+msgstr "Як отримати пароль застосунку?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:811
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "Відкрийте %s (або в Bluesky: «Налаштування» > «Конфіденційність і безпека» > «Паролі застосунків»)."
+
+#: includes/Admin/Page.php:812
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "Натисніть «Add App Password» і назвіть його SmokyPost."
+
+#: includes/Admin/Page.php:813
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Скопіюйте пароль, який показує Bluesky, і вставте його сюди."
+
+#: includes/Admin/Page.php:819
+msgid "Your Mastodon server"
+msgstr "Ваш сервер Mastodon"
+
+#: includes/Admin/Page.php:820
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "Адреса сервера, на якому розміщено ваш обліковий запис, наприклад mastodon.social, або ваше повне ім’я у вигляді @ім’я@mastodon.social. Ви надасте дозвіл SmokyPost на цьому сервері."
+
+#: includes/Admin/Page.php:859
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "Вхід виконано. Тепер виберіть обліковий запис, на який цей сайт публікуватиме."
+
+#: includes/Admin/Page.php:861
+msgid "The sign-in was cancelled."
+msgstr "Вхід скасовано."
+
+#: includes/Admin/Page.php:862
+msgid "The sign-in did not work. Please try again."
+msgstr "Увійти не вдалося. Спробуйте ще раз."
+
+#: includes/Admin/Page.php:878
+msgid "Good to know:"
+msgstr "Корисно знати:"
+
+#: includes/Admin/Page.php:878
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost автоматично публікує нові записи одразу після виходу, зокрема записи, створені іншими плагінами, імпортерами чи через REST API. Автоматичну публікацію можна ввімкнути або вимкнути для кожної платформи на її картці нижче або в розділі «Налаштування»."
+
+#: includes/Admin/Page.php:880
+msgid "Got it"
+msgstr "Зрозуміло"
+
+#: includes/Admin/Page.php:880
+msgid "Open settings"
+msgstr "Відкрити налаштування"
+
+#: includes/Admin/Page.php:892
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost майже готовий."
+
+#: includes/Admin/Page.php:892
+msgid "Connect this site"
+msgstr "Підключити цей сайт"
+
+#: includes/Admin/Page.php:905
+msgid "You are not allowed to do this."
+msgstr "У вас немає прав на цю дію."
+
+#: includes/Admin/Page.php:951 includes/Admin/Page.php:1019
+msgid "Please enter a valid e-mail address."
+msgstr "Введіть дійсну адресу ел. пошти."
+
+#: includes/Admin/Page.php:953
+msgid "Please enter your password."
+msgstr "Введіть пароль."
+
+#: includes/Admin/Page.php:955
+msgid "Please use a password with at least 8 characters."
+msgstr "Використовуйте пароль не коротший за 8 символів."
+
+#: includes/Admin/Page.php:957
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "Прийміть Умови користування та Політику конфіденційності."
+
+#: includes/Admin/Page.php:980
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "Ваш обліковий запис готовий, а цей сайт підключено. Ми надіслали вам лист для підтвердження адреси."
+
+#: includes/Admin/Page.php:996
+msgid "Signed in. This site is connected."
+msgstr "Вхід виконано. Цей сайт підключено."
+
+#: includes/Admin/Page.php:1002
+msgid "Please enter your license key."
+msgstr "Введіть ліцензійний ключ."
+
+#: includes/Admin/Page.php:1013
+msgid "License activated. This site is connected."
+msgstr "Ліцензію активовано. Цей сайт підключено."
+
+#: includes/Admin/Page.php:1022
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "Якщо для цієї адреси існує обліковий запис, ми надіслали посилання для скидання пароля."
+
+#: includes/Admin/Page.php:1030
+msgid "This site is disconnected from SmokyPost."
+msgstr "Цей сайт відключено від SmokyPost."
+
+#: includes/Admin/Page.php:1055
+msgid "Please choose valid dates."
+msgstr "Виберіть дійсні дати."
+
+#: includes/Admin/Page.php:1059
+msgid "The first date must be before the last date."
+msgstr "Перша дата має бути раніше за останню."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1073
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "З історії видалено %d елемент."
+msgstr[1] "З історії видалено %d елементи."
+msgstr[2] "З історії видалено %d елементів."
+
+#: includes/Admin/Page.php:1073
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "Очищати було нічого. Записи, які ще надсилаються, залишаються в списку."
+
+#: includes/Admin/Page.php:1081
+msgid "We sent the confirmation link again."
+msgstr "Ми надіслали посилання для підтвердження знову."
+
+#: includes/Admin/Page.php:1131
+msgid "Connected. Now choose the account this site shares to."
+msgstr "Підключено. Тепер виберіть обліковий запис, на який цей сайт публікуватиме."
+
+#: includes/Admin/Page.php:1166
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "Термін цієї зміни тарифу минув. Виберіть тариф знову."
+
+#: includes/Admin/Page.php:1178
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "Ваш тариф змінюється. Тут це може з’явитися за хвилину."
+
+#: includes/Admin/Page.php:1195
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "Повернення коштів запитано, підписку скасовано. Paddle повертає гроші на картку, якою ви платили; це може тривати кілька днів."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1217
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s тепер підключено до %2$s."
+
+#: includes/Admin/Page.php:1233
+msgid "Settings saved."
+msgstr "Налаштування збережено."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1246
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "Автоматичну публікацію в %s увімкнено."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1248
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "Автоматичну публікацію в %s вимкнено."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "Не опубліковано"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "Поділитися через SmokyPost"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d матеріал поставлено в чергу на публікацію."
+msgstr[1] "%d матеріали поставлено в чергу на публікацію."
+msgstr[2] "%d матеріалів поставлено в чергу на публікацію."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d матеріал не вдалося опублікувати; див. стовпець SmokyPost."
+msgstr[1] "%d матеріали не вдалося опублікувати; див. стовпець SmokyPost."
+msgstr[2] "%d матеріалів не вдалося опублікувати; див. стовпець SmokyPost."
+
+#: includes/Api.php:85
+msgid "This site is not connected to SmokyPost yet."
+msgstr "Цей сайт ще не підключено до SmokyPost."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "Зображення для публікації"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "Вибрано для публікації"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "Вибрати інше зображення"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "Вибрати зображення"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "Використовувати автоматичний вибір"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "Зображення в цьому матеріалі:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "Використати це зображення"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "Оновлення матеріалу не публікує його повторно. Натисніть «Поділитися зараз», щоб опублікувати."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "Мініатюра запису"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "Перше зображення у вмісті (у цього матеріалу немає мініатюри)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "Зображення за замовчуванням із налаштувань SmokyPost (у цього матеріалу немає зображення)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram вимагає зображення, а в цього матеріалу його немає. Додайте мініатюру або зображення у вміст, інакше матеріал не буде опубліковано в Instagram."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "Опублікувати о (необов’язково)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "Формат: %1$s, за часом вашого сайту (%2$s). Залиште порожнім, щоб опублікувати одразу."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "Це не схоже на дату й час. Використовуйте формат РРРР-ММ-ДД ГГ:ХХ, наприклад 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "Запланувати"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "Скасувати заплановану публікацію"
+
+#: includes/Editor.php:147 includes/Editor.php:478
+msgid "Delete shared posts"
+msgstr "Видалити опубліковані дописи"
+
+#: includes/Editor.php:148 includes/Editor.php:480
+msgid "Yes, delete"
+msgstr "Так, видалити"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "Збережіть матеріал, щоб застосувати зміну."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
+msgid "You are not allowed to share this item."
+msgstr "У вас немає прав публікувати цей матеріал."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "Нічого публікувати: виберіть принаймні одну підключену платформу."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "Надсилання… Ви можете закрити цю сторінку, публікація триває у фоні."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "Заплановано на %s. Ви можете закрити цю сторінку."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "Для цього матеріалу нічого не заплановано."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "Заплановану публікацію скасовано."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "Скасовувати нічого: її вже надіслано."
+
+#. translators: %s: platform names, for example "Facebook, Bluesky"
+#: includes/Editor.php:456
+#, php-format
+msgid "Delete the shared posts from %s? The item itself stays on your site."
+msgstr "Видалити опубліковані дописи з %s? Сам матеріал залишиться на вашому сайті."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:459 includes/Editor.php:511
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "Дописи в %s звідси видалити не можна. Видаліть їх самі в застосунку."
+
+#: includes/Editor.php:493
+msgid "You are not allowed to change this item."
+msgstr "У вас немає прав змінювати цей матеріал."
+
+#: includes/Editor.php:499
+msgid "There is nothing to delete for this item."
+msgstr "Для цього матеріалу нічого видаляти."
+
+#: includes/Editor.php:508
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "Видалення… Ви можете закрити цю сторінку, видалення триває у фоні."
+
+#: includes/Editor.php:550
+msgid "Finished, but something failed. See below."
+msgstr "Завершено, але щось не вдалося. Див. нижче."
+
+#: includes/Editor.php:550
+msgid "Done."
+msgstr "Готово."
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "Кожні 5 хвилин (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Не опубліковано в Instagram: Instagram вимагає зображення, а в цього матеріалу його немає. Додайте мініатюру або зображення у вміст."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "Не опубліковано: потрібне зображення"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "Опубліковано (видаліть самі в застосунку)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "Опубліковано"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "Помилка: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "Помилка"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "Скасовано"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "Видалення…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "Видалено"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "Не вдалося видалити: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "Не вдалося видалити"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "Очікування: досягнуто денного ліміту, публікація після півночі"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "Очікування: підтвердіть адресу ел. пошти"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "Заплановано на %s"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "Невдовзі повторна спроба"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "У черзі"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "Термін підключення минув. Підключіться знову в SmokyPost."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "Для цієї платформи не вибрано сторінку чи обліковий запис."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "Цей сайт більше не підключено до SmokyPost."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "Ваш обліковий запис або ліцензія SmokyPost не активні."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "Ця платформа не входить до вашого тарифу."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "Платформа не дозволила публікацію. Переконайтеся, що ви досі адміністратор сторінки, і підключіться знову."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "Платформа заблокувала цей допис."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "Платформа відхилила цей допис як дублікат."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram вимагає зображення. Додайте мініатюру запису."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "Платформа не змогла використати зображення. Спробуйте зображення JPEG або PNG завширшки щонайменше 600 пікселів."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "Не вдалося прочитати зображення. Використовуйте JPEG, PNG або WebP."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "Зображення замале. Використовуйте зображення завширшки щонайменше 600 пікселів."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost не зміг завантажити зображення з вашого сайту."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "Не вдалося підготувати зображення."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "Платформа була недоступна. SmokyPost спробував кілька разів."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "Не вдалося зв’язатися з платформою. SmokyPost спробував кілька разів."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram не прийняв зображення вчасно."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "Платформа відхилила допис."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "Обліковий запис, який опублікував цей допис, більше не підключено. Видаліть допис самі на платформі."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "Цей допис не можна видалити автоматично. Видаліть його самі на платформі."

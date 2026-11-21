@@ -1,0 +1,1228 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: lt_LT\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && (n%100<11 || n%100>19)) ? 0 : (n%10>=2 && n%10<=9 && (n%100<11 || n%100>19)) ? 1 : 2;\n"
+
+#: assets/js/editor.js:159 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "Prijunkite savo puslapius, kad galėtumėte bendrinti šį turinį."
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "Atidaryti „SmokyPost“"
+
+#: assets/js/editor.js:178 includes/Admin/Page.php:75
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "Siunčiama dar vyksta. Po kelių minučių patikrinkite skirtuką „Istorija“."
+
+#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:106
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "Nepavyko susisiekti su „SmokyPost“. Bandykite dar kartą po kelių minučių."
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "Bendrinti dabar:"
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "Bendrinti paskelbus:"
+
+#: assets/js/editor.js:300
+msgid "reconnect needed"
+msgstr "reikia prijungti iš naujo"
+
+#: assets/js/editor.js:313 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "Sava žinutė (neprivaloma)"
+
+#: assets/js/editor.js:314
+msgid "Leave empty to use your template."
+msgstr "Palikite tuščią, jei norite naudoti savo šabloną."
+
+#: assets/js/editor.js:333
+msgid "Shared to the ticked platforms when you publish."
+msgstr "Paskelbus bus bendrinama pažymėtose platformose."
+
+#: assets/js/editor.js:336
+msgid "Shared automatically when it was published."
+msgstr "Paskelbus bendrinta automatiškai."
+
+#: assets/js/editor.js:339 includes/Editor.php:232
+msgid "Share now"
+msgstr "Bendrinti dabar"
+
+#: includes/Admin/Page.php:42 includes/Admin/Page.php:121
+msgid "Settings"
+msgstr "Nustatymai"
+
+#: includes/Admin/Page.php:73 includes/Status.php:87
+msgid "Sending…"
+msgstr "Siunčiama…"
+
+#: includes/Admin/Page.php:74 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "Trinama…"
+
+#: includes/Admin/Page.php:112
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "Reikia naujesnės „SmokyPost“ versijos. Atnaujinkite papildinį."
+
+#: includes/Admin/Page.php:120
+msgid "Platforms"
+msgstr "Platformos"
+
+#: includes/Admin/Page.php:122
+msgid "History"
+msgstr "Istorija"
+
+#: includes/Admin/Page.php:123 includes/Admin/Page.php:496
+msgid "Account"
+msgstr "Paskyra"
+
+#: includes/Admin/Page.php:151
+msgid "Terms of Service"
+msgstr "Naudojimo sąlygos"
+
+#: includes/Admin/Page.php:152
+msgid "Privacy Policy"
+msgstr "Privatumo politika"
+
+#: includes/Admin/Page.php:153
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "Automatiškai bendrinkite savo įrašus ir puslapius socialiniuose tinkluose. Susikurkite nemokamą paskyrą arba prisijunkite, kad prijungtumėte šią svetainę."
+
+#: includes/Admin/Page.php:154
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "Prijungiant ši svetainė „SmokyPost“ paslaugai (www.smokypost.com) nusiunčia savo adresą, „WordPress“ ir PHP versijas, kalbą bei laiko juostą. Kiekvieno bendrinamo elemento turinys nusiunčiamas bendrinimo metu."
+
+#: includes/Admin/Page.php:158
+msgid "Create a free account"
+msgstr "Sukurti nemokamą paskyrą"
+
+#: includes/Admin/Page.php:160 includes/Admin/Page.php:169 includes/Admin/Page.php:182
+msgid "E-mail"
+msgstr "El. paštas"
+
+#: includes/Admin/Page.php:161
+msgid "Password (at least 8 characters)"
+msgstr "Slaptažodis (bent 8 simboliai)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:163
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "Sutinku su šiais dokumentais: %1$s ir %2$s."
+
+#: includes/Admin/Page.php:164
+msgid "Create account and connect"
+msgstr "Sukurti paskyrą ir prijungti"
+
+#: includes/Admin/Page.php:167
+msgid "I already have an account"
+msgstr "Jau turiu paskyrą"
+
+#: includes/Admin/Page.php:170
+msgid "Password"
+msgstr "Slaptažodis"
+
+#: includes/Admin/Page.php:171
+msgid "Sign in and connect"
+msgstr "Prisijungti ir prijungti"
+
+#: includes/Admin/Page.php:174
+msgid "Use a license key instead"
+msgstr "Vietoj to naudoti licencijos raktą"
+
+#: includes/Admin/Page.php:177
+msgid "Connect with license key"
+msgstr "Prijungti licencijos raktu"
+
+#: includes/Admin/Page.php:180
+msgid "Forgot your password?"
+msgstr "Pamiršote slaptažodį?"
+
+#: includes/Admin/Page.php:183
+msgid "Send reset link"
+msgstr "Siųsti atstatymo nuorodą"
+
+#: includes/Admin/Page.php:202
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "Prijunkite kiekvieną platformą ir pasirinkite puslapį ar paskyrą, kurioje ši svetainė bendrins."
+
+#: includes/Admin/Page.php:217
+msgid "Not included in your plan."
+msgstr "Neįtraukta į jūsų planą."
+
+#: includes/Admin/Page.php:221
+msgid "Temporarily unavailable. Please try again later."
+msgstr "Laikinai nepasiekiama. Bandykite vėliau."
+
+#: includes/Admin/Page.php:232
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "Ryšys nebegalioja. Prisijunkite iš naujo, kad galėtumėte toliau bendrinti."
+
+#: includes/Admin/Page.php:233
+msgid "Connect again"
+msgstr "Prijungti iš naujo"
+
+#: includes/Admin/Page.php:236
+msgid "Change"
+msgstr "Keisti"
+
+#: includes/Admin/Page.php:238
+msgid "Remove"
+msgstr "Pašalinti"
+
+#: includes/Admin/Page.php:242
+msgid "Not connected."
+msgstr "Neprijungta."
+
+#: includes/Admin/Page.php:244 includes/Admin/Page.php:336
+msgid "Connect"
+msgstr "Prijungti"
+
+#: includes/Admin/Page.php:248
+msgid "Choose from your Facebook login"
+msgstr "Pasirinkite iš savo „Facebook“ prisijungimo"
+
+#: includes/Admin/Page.php:272
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "Paskelbia jūsų tekstą ir nuorodą viename iš jūsų „Facebook“ puslapių. Prisijungiate per „Facebook“."
+
+#: includes/Admin/Page.php:274
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Reikalinga profesionali „Instagram“ paskyra, susieta su „Facebook“ puslapiu. Prisijungiate per „Facebook“."
+
+#: includes/Admin/Page.php:276
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "Paskelbia jūsų tekstą ir nuorodą viename iš jūsų „LinkedIn“ įmonės puslapių. Prisijungiate per „LinkedIn“."
+
+#: includes/Admin/Page.php:278
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "Paskelbia jūsų tekstą, žymes ir nuorodos kortelę su paveikslėliu jūsų „Bluesky“ paskyroje. Prisijungiate naudotojo vardu ir programos slaptažodžiu."
+
+#: includes/Admin/Page.php:280
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "Paskelbia jūsų tekstą, žymes ir nuorodą jūsų „Mastodon“ paskyroje bet kuriame „Mastodon“ serveryje. „SmokyPost“ patvirtinate savo serveryje."
+
+#: includes/Admin/Page.php:282
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "Paskelbia jūsų tekstą ir nuorodos kortelę jūsų „Threads“ profilyje. Prisijungiate per „Threads“."
+
+#: includes/Admin/Page.php:284
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "Paskelbia jūsų tekstą, žymas ir nuorodos kortelę su paveikslėliu viename iš jūsų „Tumblr“ tinklaraščių. Prisijungiate per „Tumblr“."
+
+#: includes/Admin/Page.php:299
+msgid "Automatic sharing:"
+msgstr "Automatinis bendrinimas:"
+
+#: includes/Admin/Page.php:299
+msgid "On"
+msgstr "Įjungta"
+
+#: includes/Admin/Page.php:299
+msgid "Off"
+msgstr "Išjungta"
+
+#: includes/Admin/Page.php:300
+msgid "Turn off"
+msgstr "Išjungti"
+
+#: includes/Admin/Page.php:300
+msgid "Turn on"
+msgstr "Įjungti"
+
+#: includes/Admin/Page.php:301
+msgid "New items are shared here when they are published."
+msgstr "Nauji elementai čia bendrinami paskelbus."
+
+#: includes/Admin/Page.php:301
+msgid "Only shared when you click \"Share now\"."
+msgstr "Bendrinama tik spustelėjus „Bendrinti dabar“."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:317
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "Esate prisijungę, tačiau nepavyko parodyti jūsų paskyrų: %s"
+
+#: includes/Admin/Page.php:318
+msgid "Try again"
+msgstr "Bandyti dar kartą"
+
+#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:514 includes/Admin/Page.php:654 includes/Admin/Page.php:710 includes/Editor.php:149 includes/Editor.php:481
+msgid "Cancel"
+msgstr "Atšaukti"
+
+#: includes/Admin/Page.php:323
+msgid "Connect your account first."
+msgstr "Pirmiausia prijunkite savo paskyrą."
+
+#: includes/Admin/Page.php:323
+msgid "Sign in first to see your pages."
+msgstr "Pirmiausia prisijunkite, kad matytumėte savo puslapius."
+
+#: includes/Admin/Page.php:324
+msgid "No page or account with posting rights was found for this login."
+msgstr "Šiam prisijungimui nerasta puslapio ar paskyros, kurioje galite skelbti."
+
+#: includes/Admin/Page.php:326
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "Įsitikinkite, kad jūsų „Instagram“ paskyra yra profesionali ir susieta su vienu iš jūsų „Facebook“ puslapių."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:350
+#, php-format
+msgid "(via %s)"
+msgstr "(per %s)"
+
+#: includes/Admin/Page.php:355
+msgid "Use this account"
+msgstr "Naudoti šią paskyrą"
+
+#: includes/Admin/Page.php:358
+msgid "Missing a page?"
+msgstr "Nematote reikiamo puslapio?"
+
+#: includes/Admin/Page.php:359
+msgid "Sign in with another account"
+msgstr "Prisijungti kita paskyra"
+
+#: includes/Admin/Page.php:372
+msgid "Content types"
+msgstr "Turinio tipai"
+
+#: includes/Admin/Page.php:376
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "Automatiškai bendrinami tik šie tipai, ir tik jiems redaktoriuje rodomas „SmokyPost“ laukas."
+
+#: includes/Admin/Page.php:378
+msgid "Automatic sharing"
+msgstr "Automatinis bendrinimas"
+
+#: includes/Admin/Page.php:379
+msgid "Share new items automatically when they are published to:"
+msgstr "Automatiškai bendrinti naujus elementus paskelbus:"
+
+#: includes/Admin/Page.php:381
+msgid "not connected"
+msgstr "neprijungta"
+
+#: includes/Admin/Page.php:384
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "Nuimkite platformos žymėjimą, kad joje nebebūtų bendrinama automatiškai. Nuimkite visus žymėjimus, kad išjungtumėte automatinį bendrinimą. Bet kurį elementą visada galite bendrinti patys mygtuku „Bendrinti dabar“ redaktoriuje ar įrašų sąraše, o redaktoriuje galite nuimti platformos žymėjimą atskiram elementui."
+
+#: includes/Admin/Page.php:386
+msgid "Automatically created items"
+msgstr "Automatiškai sukurti elementai"
+
+#: includes/Admin/Page.php:386
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "Bendrinti ir elementus, kuriuos paskelbia kiti papildiniai, importavimo įrankiai, REST API ar WP-CLI"
+
+#: includes/Admin/Page.php:387
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "Pagal numatytuosius nustatymus įjungta. Kodo sukurti elementai (pavyzdžiui, automatinis tinklaraštis ar srautų importuotojas) bendrinami pirmiau nurodytose platformose. Išjunkite, jei norite bendrinti tik tai, ką skelbiate redaktoriuje."
+
+#: includes/Admin/Page.php:388
+msgid "Skip imported items older than"
+msgstr "Praleisti importuotus elementus, senesnius nei"
+
+#: includes/Admin/Page.php:388
+msgid "hours"
+msgstr "val."
+
+#: includes/Admin/Page.php:390
+msgid "Deleting items"
+msgstr "Elementų trynimas"
+
+#: includes/Admin/Page.php:390
+msgid "Delete the shared posts when the item is deleted"
+msgstr "Trinti bendrintus įrašus, kai ištrinamas elementas"
+
+#: includes/Admin/Page.php:391
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "Pagal numatytuosius nustatymus išjungta. Kai elementą perkeliate į šiukšlinę arba ištrinate, „SmokyPost“ ištrina ir jo įrašus „Facebook“, „LinkedIn“, „Bluesky“, „Mastodon“, „Threads“ ir „Tumblr“. „Instagram“ neleidžia kitoms programoms trinti įrašų, todėl juos reikia ištrinti „Instagram“ programoje. Atkūrus elementą iš šiukšlinės socialinių tinklų įrašai neatkuriami."
+
+#: includes/Admin/Page.php:393
+msgid "Message template"
+msgstr "Žinutės šablonas"
+
+#: includes/Admin/Page.php:395
+msgid "Placeholders:"
+msgstr "Vietos žymekliai:"
+
+#: includes/Admin/Page.php:395
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "Nuorodą kiekviena platforma prideda kaip peržiūros kortelę; „Instagram“ ji pridedama teksto pabaigoje."
+
+#: includes/Admin/Page.php:396
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "Paversti įrašo žymas grotažymėmis platformoms {hashtags}"
+
+#: includes/Admin/Page.php:398
+msgid "Default image"
+msgstr "Numatytasis paveikslėlis"
+
+#: includes/Admin/Page.php:399
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "Naudojamas, kai elementas neturi pagrindinio paveikslėlio ir paveikslėlio turinyje. „Instagram“ visada reikalauja paveikslėlio."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:417
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "Bendrinimai per paskutinę %d dieną."
+msgstr[1] "Bendrinimai per paskutines %d dienas."
+msgstr[2] "Bendrinimai per paskutines %d dienų."
+
+#: includes/Admin/Page.php:429
+msgid "Date"
+msgstr "Data"
+
+#: includes/Admin/Page.php:429
+msgid "Item"
+msgstr "Elementas"
+
+#: includes/Admin/Page.php:429
+msgid "Result"
+msgstr "Rezultatas"
+
+#: includes/Admin/Page.php:445
+msgid "Nothing shared yet."
+msgstr "Kol kas nieko nebendrinta."
+
+#: includes/Admin/Page.php:454
+msgid "Clear history"
+msgstr "Išvalyti istoriją"
+
+#: includes/Admin/Page.php:454
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "Išvalyti istoriją tam tikroms datoms ar visą? Tai, kas jau bendrinta, lieka jūsų socialiniuose tinkluose. Išvalyti įrašai šiame sąraše nebebus rodomi."
+
+#: includes/Admin/Page.php:456
+msgid "From"
+msgstr "Nuo"
+
+#: includes/Admin/Page.php:458
+msgid "To"
+msgstr "Iki"
+
+#: includes/Admin/Page.php:461
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "Palikite datą tuščią, jei norite pradėti nuo pirmo įrašo arba baigti šiandiena."
+
+#: includes/Admin/Page.php:462
+msgid "Clear these dates"
+msgstr "Išvalyti šias datas"
+
+#: includes/Admin/Page.php:462
+msgid "Clear all history"
+msgstr "Išvalyti visą istoriją"
+
+#: includes/Admin/Page.php:472 includes/Admin/Page.php:472
+msgid "Day"
+msgstr "Diena"
+
+#: includes/Admin/Page.php:476 includes/Admin/Page.php:476
+msgid "Month"
+msgstr "Mėnuo"
+
+#: includes/Admin/Page.php:480 includes/Admin/Page.php:480
+msgid "Year"
+msgstr "Metai"
+
+#: includes/Admin/Page.php:497 includes/Admin/Page.php:608
+msgid "Plan"
+msgstr "Planas"
+
+#: includes/Admin/Page.php:498
+msgid "License key"
+msgstr "Licencijos raktas"
+
+#: includes/Admin/Page.php:499
+msgid "Shared today"
+msgstr "Šiandien bendrinta"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:502 includes/Admin/Page.php:504
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%1$d iš %2$d elementų"
+
+#: includes/Admin/Page.php:507
+msgid "This site"
+msgstr "Ši svetainė"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site"
+msgstr "Atjungti šią svetainę"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "Atjungti šią svetainę nuo „SmokyPost“? Bendrinimas sustos, kol vėl prisijungsite."
+
+#: includes/Admin/Page.php:514
+msgid "Yes, disconnect"
+msgstr "Taip, atjungti"
+
+#: includes/Admin/Page.php:523
+msgid "How Pro works"
+msgstr "Kaip veikia „Pro“"
+
+#: includes/Admin/Page.php:524
+msgid "Pay securely through Paddle."
+msgstr "Saugiai sumokėkite per „Paddle“."
+
+#: includes/Admin/Page.php:525
+msgid "Download SmokyPost Pro with the button below."
+msgstr "Atsisiųskite „SmokyPost Pro“ mygtuku žemiau."
+
+#: includes/Admin/Page.php:525
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "Grįžkite į šį puslapį. Pasirodys mygtukas „Atsisiųsti SmokyPost Pro“, o tą pačią nuorodą atsiųsime ir el. paštu."
+
+#: includes/Admin/Page.php:526
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "Įdiekite jį skiltyje Papildiniai > Pridėti naują > Įkelti papildinį ir aktyvinkite. Jūsų licencija aptinkama automatiškai, rakto įvesti nereikia."
+
+#: includes/Admin/Page.php:527
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "„SmokyPost Pro“ yra antrasis papildinys, veikiantis kartu su „SmokyPost“: palikite aktyvius abu. Tai užtrunka maždaug minutę. Visiškas pinigų grąžinimas per 14 dienų nuo pirmojo mokėjimo."
+
+#: includes/Admin/Page.php:541
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "Jūsų mokėjimas čia rodomas ilgiau nei įprastai. Po kelių minučių perkraukite puslapį. Jei po valandos jūsų planas vis dar „Free“, rašykite adresu info@smokypost.com."
+
+#: includes/Admin/Page.php:545
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "Mokėjimas gautas. Jūsų planas netrukus taps aktyvus, šis puslapis tai patikrins pats."
+
+#: includes/Admin/Page.php:557
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:560
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "„SmokyPost Pro“ %s įdiegtas ir aktyvus."
+
+#: includes/Admin/Page.php:561
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "Jo nustatymai yra skiltyje SmokyPost > Pro, o kalendorius – SmokyPost > Kalendorius. Jis atnaujinamas pats."
+
+#: includes/Admin/Page.php:568
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "„SmokyPost Pro“ įdiegtas, bet neaktyvus. Aktyvinkite jį puslapyje Papildiniai."
+
+#: includes/Admin/Page.php:568
+msgid "Open Plugins"
+msgstr "Atidaryti Papildinius"
+
+#: includes/Admin/Page.php:573
+msgid "Download SmokyPost Pro"
+msgstr "Atsisiųsti „SmokyPost Pro“"
+
+#: includes/Admin/Page.php:574
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "Nuoroda galioja vieną valandą. Visada galite grįžti čia naujos."
+
+#: includes/Admin/Page.php:584 includes/Admin/Page.php:1204 includes/Api.php:127
+msgid "Something went wrong. Please try again."
+msgstr "Kažkas nepavyko. Bandykite dar kartą."
+
+#: includes/Admin/Page.php:603
+msgid "Plans"
+msgstr "Planai"
+
+#: includes/Admin/Page.php:608
+msgid "Sites"
+msgstr "Svetainės"
+
+#: includes/Admin/Page.php:608
+msgid "Items per day"
+msgstr "Elementų per dieną"
+
+#: includes/Admin/Page.php:608
+msgid "Price"
+msgstr "Kaina"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:616
+#, php-format
+msgid "%s per year"
+msgstr "%s per metus"
+
+#: includes/Admin/Page.php:618
+msgid "Current plan"
+msgstr "Dabartinis planas"
+
+#: includes/Admin/Page.php:621
+msgid "Switch to this plan"
+msgstr "Pereiti prie šio plano"
+
+#: includes/Admin/Page.php:621
+msgid "Upgrade"
+msgstr "Pereiti prie aukštesnio plano"
+
+#: includes/Admin/Page.php:626
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "Mokėjimus saugiai apdoroja „Paddle“. Kainos nurodytos JAV doleriais, o mokesčiai pridedami atsiskaitant ten, kur taikomi."
+
+#: includes/Admin/Page.php:628
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "Plano keitimas įsigalioja iškart. Tikslią sumą pamatysite ir patvirtinsite prieš nuskaitant bet kokias lėšas."
+
+#: includes/Admin/Page.php:630 includes/Admin/Page.php:714
+msgid "Manage subscription"
+msgstr "Tvarkyti prenumeratą"
+
+#: includes/Admin/Page.php:641
+msgid "Cancel and refund"
+msgstr "Atšaukti ir susigrąžinti pinigus"
+
+#: includes/Admin/Page.php:643
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "Pinigus galima susigrąžinti per 14 dienų nuo pirmojo mokėjimo. Pratęsimą bet kada galite sustabdyti skiltyje „Tvarkyti prenumeratą“."
+
+#: includes/Admin/Page.php:644 includes/Admin/Page.php:655
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "Klausimų dėl mokėjimo? Rašykite adresu info@smokypost.com."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:650
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "Galite atšaukti prenumeratą ir gauti visą pinigų grąžinimą iki %s."
+
+#: includes/Admin/Page.php:652
+msgid "Cancel and get a refund"
+msgstr "Atšaukti ir gauti pinigus atgal"
+
+#: includes/Admin/Page.php:652
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "Atšaukti prenumeratą ir gauti visą pinigų grąžinimą? Viskas, ką sumokėjote, bus grąžinta į kortelę, kuria mokėjote. Už panaudotas dienas niekas nepasilieka. Jūsų planas baigiasi iškart, o ši svetainė grįžta prie „Free“."
+
+#: includes/Admin/Page.php:654
+msgid "Yes, cancel and refund"
+msgstr "Taip, atšaukti ir grąžinti pinigus"
+
+#: includes/Admin/Page.php:668 includes/Admin/Page.php:752
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/Admin/Page.php:669 includes/Admin/Page.php:753
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:670 includes/Admin/Page.php:754
+msgid "Agency"
+msgstr "Agency"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:679
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "Pereiti prie %s"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:685
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "Šiandien iš kortelės, kuria mokėjote, bus nuskaityta %1$s (%2$s)."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:688
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "Šiandien iš kortelės, kuria mokėjote, bus nuskaityta %s."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:693
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "Kitas pratęsimas lieka %s."
+
+#: includes/Admin/Page.php:696
+msgid "Nothing is charged today."
+msgstr "Šiandien nieko nenuskaitoma."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:700
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "Kainos skirtumas bus įskaitytas kito pratęsimo metu, %s."
+
+#: includes/Admin/Page.php:702
+msgid "The price difference is credited at your next renewal."
+msgstr "Kainos skirtumas bus įskaitytas kito pratęsimo metu."
+
+#: includes/Admin/Page.php:705
+msgid "Shall we continue?"
+msgstr "Tęsti?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:708
+#, php-format
+msgid "Yes, charge %s"
+msgstr "Taip, nuskaityti %s"
+
+#: includes/Admin/Page.php:708
+msgid "Yes, switch plan"
+msgstr "Taip, pakeisti planą"
+
+#: includes/Admin/Page.php:712
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "Norite mokėti kita kortele? Atidarykite „Tvarkyti prenumeratą“, atnaujinkite mokėjimo būdą ir dar kartą pakeiskite planą."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:740
+#, php-format
+msgid "ending in %s"
+msgstr "kuri baigiasi %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:743
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s, kuri baigiasi %2$s"
+
+#: includes/Admin/Page.php:751
+msgid "Free"
+msgstr "Free"
+
+#: includes/Admin/Page.php:769
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "Bendrinimas sustabdytas, kol nepatvirtinsite savo el. pašto adreso."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:771
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "Patvirtinkite savo el. pašto adresą. Jei to nepadarysite, bendrinimas bus sustabdytas po %d dienos."
+msgstr[1] "Patvirtinkite savo el. pašto adresą. Jei to nepadarysite, bendrinimas bus sustabdytas po %d dienų."
+msgstr[2] "Patvirtinkite savo el. pašto adresą. Jei to nepadarysite, bendrinimas bus sustabdytas po %d dienų."
+
+#: includes/Admin/Page.php:774
+msgid "Send the link again"
+msgstr "Siųsti nuorodą dar kartą"
+
+#: includes/Admin/Page.php:807
+msgid "Bluesky handle"
+msgstr "„Bluesky“ naudotojo vardas"
+
+#: includes/Admin/Page.php:808
+msgid "App password"
+msgstr "Programos slaptažodis"
+
+#: includes/Admin/Page.php:809
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "Naudokite programos slaptažodį, o ne pagrindinį „Bluesky“ slaptažodį. Jį gali naudoti tik tokios programos kaip ši, o „Bluesky“ jį bet kada galite ištrinti."
+
+#: includes/Admin/Page.php:810
+msgid "How do I get an app password?"
+msgstr "Kaip gauti programos slaptažodį?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:811
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "Atidarykite %s (arba „Bluesky“: Nustatymai > Privatumas ir sauga > Programų slaptažodžiai)."
+
+#: includes/Admin/Page.php:812
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "Spustelėkite „Add App Password“ ir pavadinkite jį SmokyPost."
+
+#: includes/Admin/Page.php:813
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Nukopijuokite „Bluesky“ parodytą slaptažodį ir įklijuokite jį čia."
+
+#: includes/Admin/Page.php:819
+msgid "Your Mastodon server"
+msgstr "Jūsų „Mastodon“ serveris"
+
+#: includes/Admin/Page.php:820
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "Serverio, kuriame yra jūsų paskyra, adresas, pavyzdžiui, mastodon.social, arba jūsų pilnas vardas formatu @vardas@mastodon.social. „SmokyPost“ patvirtinsite tame serveryje."
+
+#: includes/Admin/Page.php:859
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "Prisijungta. Dabar pasirinkite paskyrą, kurioje ši svetainė bendrins."
+
+#: includes/Admin/Page.php:861
+msgid "The sign-in was cancelled."
+msgstr "Prisijungimas atšauktas."
+
+#: includes/Admin/Page.php:862
+msgid "The sign-in did not work. Please try again."
+msgstr "Prisijungti nepavyko. Bandykite dar kartą."
+
+#: includes/Admin/Page.php:878
+msgid "Good to know:"
+msgstr "Verta žinoti:"
+
+#: includes/Admin/Page.php:878
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "„SmokyPost“ automatiškai bendrina naujus įrašus paskelbus, įskaitant kitų papildinių, importavimo įrankių ar REST API sukurtus įrašus. Automatinį bendrinimą kiekvienai platformai galite įjungti arba išjungti jos kortelėje žemiau arba Nustatymuose."
+
+#: includes/Admin/Page.php:880
+msgid "Got it"
+msgstr "Supratau"
+
+#: includes/Admin/Page.php:880
+msgid "Open settings"
+msgstr "Atidaryti nustatymus"
+
+#: includes/Admin/Page.php:892
+msgid "SmokyPost is almost ready."
+msgstr "„SmokyPost“ beveik paruoštas."
+
+#: includes/Admin/Page.php:892
+msgid "Connect this site"
+msgstr "Prijungti šią svetainę"
+
+#: includes/Admin/Page.php:905
+msgid "You are not allowed to do this."
+msgstr "Neturite teisės to daryti."
+
+#: includes/Admin/Page.php:951 includes/Admin/Page.php:1019
+msgid "Please enter a valid e-mail address."
+msgstr "Įveskite tinkamą el. pašto adresą."
+
+#: includes/Admin/Page.php:953
+msgid "Please enter your password."
+msgstr "Įveskite slaptažodį."
+
+#: includes/Admin/Page.php:955
+msgid "Please use a password with at least 8 characters."
+msgstr "Naudokite bent 8 simbolių slaptažodį."
+
+#: includes/Admin/Page.php:957
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "Sutikite su Naudojimo sąlygomis ir Privatumo politika."
+
+#: includes/Admin/Page.php:980
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "Jūsų paskyra paruošta, o ši svetainė prijungta. Išsiuntėme jums el. laišką adresui patvirtinti."
+
+#: includes/Admin/Page.php:996
+msgid "Signed in. This site is connected."
+msgstr "Prisijungta. Ši svetainė prijungta."
+
+#: includes/Admin/Page.php:1002
+msgid "Please enter your license key."
+msgstr "Įveskite licencijos raktą."
+
+#: includes/Admin/Page.php:1013
+msgid "License activated. This site is connected."
+msgstr "Licencija aktyvinta. Ši svetainė prijungta."
+
+#: includes/Admin/Page.php:1022
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "Jei šiam adresui yra paskyra, išsiuntėme slaptažodžio atstatymo nuorodą."
+
+#: includes/Admin/Page.php:1030
+msgid "This site is disconnected from SmokyPost."
+msgstr "Ši svetainė atjungta nuo „SmokyPost“."
+
+#: includes/Admin/Page.php:1055
+msgid "Please choose valid dates."
+msgstr "Pasirinkite tinkamas datas."
+
+#: includes/Admin/Page.php:1059
+msgid "The first date must be before the last date."
+msgstr "Pirmoji data turi būti ankstesnė už paskutinę."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1073
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "Iš istorijos išvalytas %d elementas."
+msgstr[1] "Iš istorijos išvalyti %d elementai."
+msgstr[2] "Iš istorijos išvalyta %d elementų."
+
+#: includes/Admin/Page.php:1073
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "Nebuvo ką valyti. Įrašai, kurie dar siunčiami, lieka sąraše."
+
+#: includes/Admin/Page.php:1081
+msgid "We sent the confirmation link again."
+msgstr "Patvirtinimo nuorodą išsiuntėme dar kartą."
+
+#: includes/Admin/Page.php:1131
+msgid "Connected. Now choose the account this site shares to."
+msgstr "Prijungta. Dabar pasirinkite paskyrą, kurioje ši svetainė bendrins."
+
+#: includes/Admin/Page.php:1166
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "Šis plano keitimas nebegalioja. Pasirinkite planą iš naujo."
+
+#: includes/Admin/Page.php:1178
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "Jūsų planas keičiamas. Gali užtrukti minutę, kol tai pasirodys čia."
+
+#: includes/Admin/Page.php:1195
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "Pinigų grąžinimas užsakytas, prenumerata atšaukta. „Paddle“ grąžina pinigus į kortelę, kuria mokėjote; tai gali užtrukti kelias dienas."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1217
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s dabar prijungta prie %2$s."
+
+#: includes/Admin/Page.php:1233
+msgid "Settings saved."
+msgstr "Nustatymai išsaugoti."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1246
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "Automatinis bendrinimas platformoje %s įjungtas."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1248
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "Automatinis bendrinimas platformoje %s išjungtas."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "Nebendrinta"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "Bendrinti per „SmokyPost“"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d elementas įtrauktas į bendrinimo eilę."
+msgstr[1] "%d elementai įtraukti į bendrinimo eilę."
+msgstr[2] "%d elementų įtraukta į bendrinimo eilę."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d elemento nepavyko bendrinti; žr. „SmokyPost“ stulpelį."
+msgstr[1] "%d elementų nepavyko bendrinti; žr. „SmokyPost“ stulpelį."
+msgstr[2] "%d elementų nepavyko bendrinti; žr. „SmokyPost“ stulpelį."
+
+#: includes/Api.php:85
+msgid "This site is not connected to SmokyPost yet."
+msgstr "Ši svetainė dar neprijungta prie „SmokyPost“."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "Bendrinamas paveikslėlis"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "Pasirinkta bendrinti"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "Pasirinkti kitą paveikslėlį"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "Pasirinkti paveikslėlį"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "Naudoti automatinį pasirinkimą"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "Šio elemento paveikslėliai:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "Naudoti šį paveikslėlį"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "Atnaujinus elementą jis nebendrinamas iš naujo. Spustelėkite „Bendrinti dabar“, kad jį bendrintumėte."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "Įrašo pagrindinis paveikslėlis"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "Pirmasis paveikslėlis turinyje (šis elementas neturi pagrindinio paveikslėlio)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "Numatytasis paveikslėlis iš „SmokyPost“ nustatymų (šis elementas neturi paveikslėlio)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "„Instagram“ reikalauja paveikslėlio, o šis elementas jo neturi. Pridėkite pagrindinį paveikslėlį arba paveikslėlį turinyje, kitaip jis nebus bendrinamas „Instagram“."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "Bendrinti (neprivaloma)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "Formatas: %1$s, pagal jūsų svetainės laiką (%2$s). Palikite tuščią, jei norite bendrinti iškart."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "Tai nepanašu į datą ir laiką. Naudokite formatą MMMM-MM-DD VV:MM, pavyzdžiui, 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "Suplanuoti"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "Atšaukti suplanuotą bendrinimą"
+
+#: includes/Editor.php:147 includes/Editor.php:478
+msgid "Delete shared posts"
+msgstr "Ištrinti bendrintus įrašus"
+
+#: includes/Editor.php:148 includes/Editor.php:480
+msgid "Yes, delete"
+msgstr "Taip, ištrinti"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "Išsaugokite elementą, kad pakeitimas įsigaliotų."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
+msgid "You are not allowed to share this item."
+msgstr "Neturite teisės bendrinti šio elemento."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "Nėra ką bendrinti: pasirinkite bent vieną prijungtą platformą."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "Siunčiama… Galite išeiti iš šio puslapio, bendrinimas tęsiamas fone."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "Suplanuota %s. Galite išeiti iš šio puslapio."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "Šiam elementui nieko nesuplanuota."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "Suplanuotas bendrinimas atšauktas."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "Nėra ko atšaukti: jau išsiųsta."
+
+#. translators: %s: platform names, for example "Facebook, Bluesky"
+#: includes/Editor.php:456
+#, php-format
+msgid "Delete the shared posts from %s? The item itself stays on your site."
+msgstr "Ištrinti bendrintus įrašus iš %s? Pats elementas lieka jūsų svetainėje."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:459 includes/Editor.php:511
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "Įrašų platformoje %s iš čia ištrinti negalima. Ištrinkite juos patys programoje."
+
+#: includes/Editor.php:493
+msgid "You are not allowed to change this item."
+msgstr "Neturite teisės keisti šio elemento."
+
+#: includes/Editor.php:499
+msgid "There is nothing to delete for this item."
+msgstr "Šiam elementui nėra ką trinti."
+
+#: includes/Editor.php:508
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "Trinama… Galite išeiti iš šio puslapio, trynimas tęsiamas fone."
+
+#: includes/Editor.php:550
+msgid "Finished, but something failed. See below."
+msgstr "Baigta, bet kažkas nepavyko. Žr. žemiau."
+
+#: includes/Editor.php:550
+msgid "Done."
+msgstr "Atlikta."
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "Kas 5 minutes („SmokyPost“)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Nebendrinta „Instagram“: „Instagram“ reikalauja paveikslėlio, o šis elementas jo neturi. Pridėkite pagrindinį paveikslėlį arba paveikslėlį turinyje."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "Nebendrinta: reikia paveikslėlio"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "Bendrinta (ištrinkite patys programoje)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "Bendrinta"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "Klaida: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "Klaida"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "Atšaukta"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "Trinama…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "Ištrinta"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "Ištrinti nepavyko: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "Ištrinti nepavyko"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "Laukiama: pasiektas dienos limitas, bus bendrinama po vidurnakčio"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "Laukiama: patvirtinkite savo el. pašto adresą"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "Suplanuota %s"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "Netrukus bus bandoma dar kartą"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "Eilėje"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "Ryšys nebegalioja. Prisijunkite iš naujo „SmokyPost“."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "Šiai platformai nepasirinktas puslapis ar paskyra."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "Ši svetainė nebeprijungta prie „SmokyPost“."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "Jūsų „SmokyPost“ paskyra ar licencija neaktyvi."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "Ši platforma neįtraukta į jūsų planą."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "Platforma neleido paskelbti. Įsitikinkite, kad vis dar esate puslapio administratorius, ir prisijunkite iš naujo."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "Platforma užblokavo šį įrašą."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "Platforma atmetė šį įrašą kaip dublikatą."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "„Instagram“ reikalauja paveikslėlio. Pridėkite įrašui pagrindinį paveikslėlį."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "Platforma negalėjo naudoti paveikslėlio. Išbandykite JPEG arba PNG paveikslėlį, kurio plotis bent 600 pikselių."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "Paveikslėlio nepavyko nuskaityti. Naudokite JPEG, PNG arba WebP."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "Paveikslėlis per mažas. Naudokite paveikslėlį, kurio plotis bent 600 pikselių."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "„SmokyPost“ nepavyko atsisiųsti paveikslėlio iš jūsų svetainės."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "Paveikslėlio nepavyko paruošti."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "Platforma buvo nepasiekiama. „SmokyPost“ bandė kelis kartus."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "Nepavyko susisiekti su platforma. „SmokyPost“ bandė kelis kartus."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "„Instagram“ laiku nepriėmė paveikslėlio."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "Platforma atmetė įrašą."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "Paskyra, paskelbusi šį įrašą, nebeprijungta. Ištrinkite įrašą patys platformoje."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "Šio įrašo negalima ištrinti automatiškai. Ištrinkite jį patys platformoje."

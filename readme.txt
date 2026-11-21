@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, linkedin
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.7
+Stable tag: 0.2.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -135,6 +135,10 @@ Nothing. Posts already shared stay on your social pages. Deactivating or uninsta
 
 See the External service section above for exactly what is sent and when.
 
+= Which languages does it support? =
+
+The plugin is translated into 63 languages and shows itself in your WordPress site language. Support is in English only: please write to us in English.
+
 == Screenshots ==
 
 1. The Platforms tab: connect Facebook, Instagram, LinkedIn, Bluesky, Mastodon, Threads and Tumblr and switch automatic sharing on or off for each platform.
@@ -144,6 +148,9 @@ See the External service section above for exactly what is sent and when.
 5. Settings: content types, message template, hashtags, default image and rules for automatically created items.
 
 == Upgrade Notice ==
+
+= 0.2.8 =
+Now in 63 languages, including right-to-left layouts.
 
 = 0.2.7 =
 The Account tab explains how Pro works before you pay and shows the download after.
@@ -227,6 +234,9 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.2.8 =
+* The plugin now ships in 63 languages and shows in your WordPress site language. Right-to-left languages (Arabic, Hebrew) lay out correctly.
 
 = 0.2.7 =
 * Account tab: a short explanation of how Pro works before you pay, a download button for the Pro add-on afterwards, and the page checks by itself while the plan is being activated.

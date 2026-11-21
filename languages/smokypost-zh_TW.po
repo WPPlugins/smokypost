@@ -1,0 +1,1218 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: assets/js/editor.js:159 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "請連結您的粉絲專頁，以分享此內容。"
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "開啟 SmokyPost"
+
+#: assets/js/editor.js:178 includes/Admin/Page.php:75
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "仍在傳送中。請幾分鐘後查看「記錄」分頁。"
+
+#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:106
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "無法連線至 SmokyPost。請幾分鐘後再試一次。"
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "立即分享至："
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "發佈時分享至："
+
+#: assets/js/editor.js:300
+msgid "reconnect needed"
+msgstr "需要重新連結"
+
+#: assets/js/editor.js:313 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "自訂訊息（選填）"
+
+#: assets/js/editor.js:314
+msgid "Leave empty to use your template."
+msgstr "留空即使用您的範本。"
+
+#: assets/js/editor.js:333
+msgid "Shared to the ticked platforms when you publish."
+msgstr "發佈時將分享至已勾選的平台。"
+
+#: assets/js/editor.js:336
+msgid "Shared automatically when it was published."
+msgstr "發佈時已自動分享。"
+
+#: assets/js/editor.js:339 includes/Editor.php:232
+msgid "Share now"
+msgstr "立即分享"
+
+#: includes/Admin/Page.php:42 includes/Admin/Page.php:121
+msgid "Settings"
+msgstr "設定"
+
+#: includes/Admin/Page.php:73 includes/Status.php:87
+msgid "Sending…"
+msgstr "傳送中…"
+
+#: includes/Admin/Page.php:74 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "刪除中…"
+
+#: includes/Admin/Page.php:112
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "需要較新版本的 SmokyPost。請更新外掛。"
+
+#: includes/Admin/Page.php:120
+msgid "Platforms"
+msgstr "平台"
+
+#: includes/Admin/Page.php:122
+msgid "History"
+msgstr "記錄"
+
+#: includes/Admin/Page.php:123 includes/Admin/Page.php:496
+msgid "Account"
+msgstr "帳號"
+
+#: includes/Admin/Page.php:151
+msgid "Terms of Service"
+msgstr "服務條款"
+
+#: includes/Admin/Page.php:152
+msgid "Privacy Policy"
+msgstr "隱私權政策"
+
+#: includes/Admin/Page.php:153
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "自動將您的文章和頁面分享到社群媒體。建立免費帳號或登入，即可連結此網站。"
+
+#: includes/Admin/Page.php:154
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "連結時，此網站會將其網址、WordPress 與 PHP 版本、語言及時區傳送給 SmokyPost 服務（www.smokypost.com）。您分享的每項內容的正文會在分享時傳送。"
+
+#: includes/Admin/Page.php:158
+msgid "Create a free account"
+msgstr "建立免費帳號"
+
+#: includes/Admin/Page.php:160 includes/Admin/Page.php:169 includes/Admin/Page.php:182
+msgid "E-mail"
+msgstr "電子郵件"
+
+#: includes/Admin/Page.php:161
+msgid "Password (at least 8 characters)"
+msgstr "密碼（至少 8 個字元）"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:163
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "我同意%1$s與%2$s。"
+
+#: includes/Admin/Page.php:164
+msgid "Create account and connect"
+msgstr "建立帳號並連結"
+
+#: includes/Admin/Page.php:167
+msgid "I already have an account"
+msgstr "我已有帳號"
+
+#: includes/Admin/Page.php:170
+msgid "Password"
+msgstr "密碼"
+
+#: includes/Admin/Page.php:171
+msgid "Sign in and connect"
+msgstr "登入並連結"
+
+#: includes/Admin/Page.php:174
+msgid "Use a license key instead"
+msgstr "改用授權金鑰"
+
+#: includes/Admin/Page.php:177
+msgid "Connect with license key"
+msgstr "使用授權金鑰連結"
+
+#: includes/Admin/Page.php:180
+msgid "Forgot your password?"
+msgstr "忘記密碼？"
+
+#: includes/Admin/Page.php:183
+msgid "Send reset link"
+msgstr "傳送重設連結"
+
+#: includes/Admin/Page.php:202
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "連結各個平台，並選擇此網站要分享到的專頁或帳號。"
+
+#: includes/Admin/Page.php:217
+msgid "Not included in your plan."
+msgstr "您的方案不包含此項目。"
+
+#: includes/Admin/Page.php:221
+msgid "Temporarily unavailable. Please try again later."
+msgstr "暫時無法使用。請稍後再試。"
+
+#: includes/Admin/Page.php:232
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "連結已過期。請重新連結以繼續分享。"
+
+#: includes/Admin/Page.php:233
+msgid "Connect again"
+msgstr "重新連結"
+
+#: includes/Admin/Page.php:236
+msgid "Change"
+msgstr "變更"
+
+#: includes/Admin/Page.php:238
+msgid "Remove"
+msgstr "移除"
+
+#: includes/Admin/Page.php:242
+msgid "Not connected."
+msgstr "尚未連結。"
+
+#: includes/Admin/Page.php:244 includes/Admin/Page.php:336
+msgid "Connect"
+msgstr "連結"
+
+#: includes/Admin/Page.php:248
+msgid "Choose from your Facebook login"
+msgstr "從您的 Facebook 登入中選擇"
+
+#: includes/Admin/Page.php:272
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "將您的文字與連結發佈到您的其中一個 Facebook 粉絲專頁。您透過 Facebook 登入。"
+
+#: includes/Admin/Page.php:274
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "需要與 Facebook 粉絲專頁連結的 Instagram 專業帳號。您透過 Facebook 登入。"
+
+#: includes/Admin/Page.php:276
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "將您的文字與連結發佈到您的其中一個 LinkedIn 公司專頁。您透過 LinkedIn 登入。"
+
+#: includes/Admin/Page.php:278
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "將您的文字、主題標籤與附圖片的連結卡片發佈到您的 Bluesky 帳號。您使用使用者名稱與應用程式密碼連結。"
+
+#: includes/Admin/Page.php:280
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "將您的文字、主題標籤與連結發佈到您在任一 Mastodon 伺服器上的 Mastodon 帳號。您在自己的伺服器上授權 SmokyPost。"
+
+#: includes/Admin/Page.php:282
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "將您的文字與連結卡片發佈到您的 Threads 個人檔案。您透過 Threads 登入。"
+
+#: includes/Admin/Page.php:284
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "將您的文字、標籤與附圖片的連結卡片發佈到您的其中一個 Tumblr 部落格。您透過 Tumblr 登入。"
+
+#: includes/Admin/Page.php:299
+msgid "Automatic sharing:"
+msgstr "自動分享："
+
+#: includes/Admin/Page.php:299
+msgid "On"
+msgstr "開"
+
+#: includes/Admin/Page.php:299
+msgid "Off"
+msgstr "關"
+
+#: includes/Admin/Page.php:300
+msgid "Turn off"
+msgstr "關閉"
+
+#: includes/Admin/Page.php:300
+msgid "Turn on"
+msgstr "開啟"
+
+#: includes/Admin/Page.php:301
+msgid "New items are shared here when they are published."
+msgstr "新內容將在發佈時分享到此處。"
+
+#: includes/Admin/Page.php:301
+msgid "Only shared when you click \"Share now\"."
+msgstr "僅在您點擊「立即分享」時才會分享。"
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:317
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "您已登入，但無法列出您的帳號：%s"
+
+#: includes/Admin/Page.php:318
+msgid "Try again"
+msgstr "重試"
+
+#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:514 includes/Admin/Page.php:654 includes/Admin/Page.php:710 includes/Editor.php:149 includes/Editor.php:481
+msgid "Cancel"
+msgstr "取消"
+
+#: includes/Admin/Page.php:323
+msgid "Connect your account first."
+msgstr "請先連結您的帳號。"
+
+#: includes/Admin/Page.php:323
+msgid "Sign in first to see your pages."
+msgstr "請先登入，以查看您的專頁。"
+
+#: includes/Admin/Page.php:324
+msgid "No page or account with posting rights was found for this login."
+msgstr "此登入下找不到您可以發佈內容的專頁或帳號。"
+
+#: includes/Admin/Page.php:326
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "請確認您的 Instagram 帳號為專業帳號，並已連結到您的其中一個 Facebook 粉絲專頁。"
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:350
+#, php-format
+msgid "(via %s)"
+msgstr "（透過 %s）"
+
+#: includes/Admin/Page.php:355
+msgid "Use this account"
+msgstr "使用此帳號"
+
+#: includes/Admin/Page.php:358
+msgid "Missing a page?"
+msgstr "沒有看到正確的專頁？"
+
+#: includes/Admin/Page.php:359
+msgid "Sign in with another account"
+msgstr "使用其他帳號登入"
+
+#: includes/Admin/Page.php:372
+msgid "Content types"
+msgstr "內容類型"
+
+#: includes/Admin/Page.php:376
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "只有這些類型會自動分享，也只有它們會在編輯器中顯示 SmokyPost 面板。"
+
+#: includes/Admin/Page.php:378
+msgid "Automatic sharing"
+msgstr "自動分享"
+
+#: includes/Admin/Page.php:379
+msgid "Share new items automatically when they are published to:"
+msgstr "新內容發佈時自動分享至："
+
+#: includes/Admin/Page.php:381
+msgid "not connected"
+msgstr "尚未連結"
+
+#: includes/Admin/Page.php:384
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "取消勾選某個平台即可停止向其自動分享。取消全部勾選將關閉自動分享。您隨時可以透過編輯器或文章列表中的「立即分享」按鈕手動分享任何內容，也可以在編輯器中為單一內容取消勾選某個平台。"
+
+#: includes/Admin/Page.php:386
+msgid "Automatically created items"
+msgstr "自動建立的內容"
+
+#: includes/Admin/Page.php:386
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "同時分享由其他外掛、匯入工具、REST API 或 WP-CLI 發佈的內容"
+
+#: includes/Admin/Page.php:387
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "預設為開啟。由程式碼建立的內容（例如自動部落格或訂閱來源匯入工具）會分享到上述平台。如果您只想分享在編輯器中發佈的內容，請關閉此項。"
+
+#: includes/Admin/Page.php:388
+msgid "Skip imported items older than"
+msgstr "略過早於以下時間的匯入內容："
+
+#: includes/Admin/Page.php:388
+msgid "hours"
+msgstr "小時"
+
+#: includes/Admin/Page.php:390
+msgid "Deleting items"
+msgstr "內容刪除"
+
+#: includes/Admin/Page.php:390
+msgid "Delete the shared posts when the item is deleted"
+msgstr "刪除內容時一併刪除已分享的貼文"
+
+#: includes/Admin/Page.php:391
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "預設為關閉。當您將內容移至垃圾桶或刪除時，SmokyPost 也會刪除其在 Facebook、LinkedIn、Bluesky、Mastodon、Threads 和 Tumblr 上的貼文。Instagram 不允許其他應用程式刪除貼文，因此需要您在 Instagram 應用程式中自行刪除。從垃圾桶還原內容不會恢復社群媒體上的貼文。"
+
+#: includes/Admin/Page.php:393
+msgid "Message template"
+msgstr "訊息範本"
+
+#: includes/Admin/Page.php:395
+msgid "Placeholders:"
+msgstr "預留位置："
+
+#: includes/Admin/Page.php:395
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "連結由各平台以預覽卡片形式加入；在 Instagram 上則加在文字結尾。"
+
+#: includes/Admin/Page.php:396
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "將文章標籤轉換為 {hashtags} 的主題標籤"
+
+#: includes/Admin/Page.php:398
+msgid "Default image"
+msgstr "預設圖片"
+
+#: includes/Admin/Page.php:399
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "當內容沒有精選圖片，內容中也沒有圖片時使用。Instagram 一律需要圖片。"
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:417
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "最近 %d 天的分享。"
+
+#: includes/Admin/Page.php:429
+msgid "Date"
+msgstr "日期"
+
+#: includes/Admin/Page.php:429
+msgid "Item"
+msgstr "內容"
+
+#: includes/Admin/Page.php:429
+msgid "Result"
+msgstr "結果"
+
+#: includes/Admin/Page.php:445
+msgid "Nothing shared yet."
+msgstr "尚未分享任何內容。"
+
+#: includes/Admin/Page.php:454
+msgid "Clear history"
+msgstr "清除記錄"
+
+#: includes/Admin/Page.php:454
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "要清除特定日期的記錄，還是全部清除？已分享的內容會保留在您的社群媒體上。清除的記錄將不再顯示於此清單。"
+
+#: includes/Admin/Page.php:456
+msgid "From"
+msgstr "起始"
+
+#: includes/Admin/Page.php:458
+msgid "To"
+msgstr "截止"
+
+#: includes/Admin/Page.php:461
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "日期留空表示從第一筆記錄開始，或截止到今天。"
+
+#: includes/Admin/Page.php:462
+msgid "Clear these dates"
+msgstr "清除這些日期"
+
+#: includes/Admin/Page.php:462
+msgid "Clear all history"
+msgstr "清除所有記錄"
+
+#: includes/Admin/Page.php:472 includes/Admin/Page.php:472
+msgid "Day"
+msgstr "日"
+
+#: includes/Admin/Page.php:476 includes/Admin/Page.php:476
+msgid "Month"
+msgstr "月"
+
+#: includes/Admin/Page.php:480 includes/Admin/Page.php:480
+msgid "Year"
+msgstr "年"
+
+#: includes/Admin/Page.php:497 includes/Admin/Page.php:608
+msgid "Plan"
+msgstr "方案"
+
+#: includes/Admin/Page.php:498
+msgid "License key"
+msgstr "授權金鑰"
+
+#: includes/Admin/Page.php:499
+msgid "Shared today"
+msgstr "今日已分享"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:502 includes/Admin/Page.php:504
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%1$d／%2$d 項內容"
+
+#: includes/Admin/Page.php:507
+msgid "This site"
+msgstr "此網站"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site"
+msgstr "中斷此網站的連結"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "要中斷此網站與 SmokyPost 的連結嗎？在您重新登入之前，分享將會停止。"
+
+#: includes/Admin/Page.php:514
+msgid "Yes, disconnect"
+msgstr "是，中斷連結"
+
+#: includes/Admin/Page.php:523
+msgid "How Pro works"
+msgstr "Pro 的使用方式"
+
+#: includes/Admin/Page.php:524
+msgid "Pay securely through Paddle."
+msgstr "透過 Paddle 安全付款。"
+
+#: includes/Admin/Page.php:525
+msgid "Download SmokyPost Pro with the button below."
+msgstr "點擊下方按鈕下載 SmokyPost Pro。"
+
+#: includes/Admin/Page.php:525
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "回到此頁面，將會出現「下載 SmokyPost Pro」按鈕，我們也會透過電子郵件寄給您相同的連結。"
+
+#: includes/Admin/Page.php:526
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "在「外掛」>「安裝外掛」>「上傳外掛」中安裝並啟用。您的授權會自動偵測，不需要輸入金鑰。"
+
+#: includes/Admin/Page.php:527
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro 是與 SmokyPost 搭配運作的第二個外掛：請讓兩者都保持啟用。大約只需一分鐘。首次付款後 14 天內可全額退款。"
+
+#: includes/Admin/Page.php:541
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "您的付款顯示在此處的時間比平常更久。請幾分鐘後重新整理頁面。如果一小時後您的方案仍為 Free，請寫信至 info@smokypost.com。"
+
+#: includes/Admin/Page.php:545
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "已收到付款。您的方案即將生效，此頁面會自行檢查。"
+
+#: includes/Admin/Page.php:557
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:560
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s 已安裝並啟用。"
+
+#: includes/Admin/Page.php:561
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "其設定位於「SmokyPost」>「Pro」，行事曆位於「SmokyPost」>「行事曆」。它會自動更新。"
+
+#: includes/Admin/Page.php:568
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro 已安裝，但尚未啟用。請在「外掛」頁面啟用。"
+
+#: includes/Admin/Page.php:568
+msgid "Open Plugins"
+msgstr "開啟「外掛」"
+
+#: includes/Admin/Page.php:573
+msgid "Download SmokyPost Pro"
+msgstr "下載 SmokyPost Pro"
+
+#: includes/Admin/Page.php:574
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "連結有效期限為一小時。您隨時可以回到這裡取得新連結。"
+
+#: includes/Admin/Page.php:584 includes/Admin/Page.php:1204 includes/Api.php:127
+msgid "Something went wrong. Please try again."
+msgstr "發生錯誤。請再試一次。"
+
+#: includes/Admin/Page.php:603
+msgid "Plans"
+msgstr "方案"
+
+#: includes/Admin/Page.php:608
+msgid "Sites"
+msgstr "網站數"
+
+#: includes/Admin/Page.php:608
+msgid "Items per day"
+msgstr "每日內容數"
+
+#: includes/Admin/Page.php:608
+msgid "Price"
+msgstr "價格"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:616
+#, php-format
+msgid "%s per year"
+msgstr "每年 %s"
+
+#: includes/Admin/Page.php:618
+msgid "Current plan"
+msgstr "目前方案"
+
+#: includes/Admin/Page.php:621
+msgid "Switch to this plan"
+msgstr "切換至此方案"
+
+#: includes/Admin/Page.php:621
+msgid "Upgrade"
+msgstr "升級"
+
+#: includes/Admin/Page.php:626
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "付款由 Paddle 安全處理。價格以美元計，適用地區的稅金將在結帳時加收。"
+
+#: includes/Admin/Page.php:628
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "方案變更立即生效。在扣款前，您會看到確切金額並需確認。"
+
+#: includes/Admin/Page.php:630 includes/Admin/Page.php:714
+msgid "Manage subscription"
+msgstr "管理訂閱"
+
+#: includes/Admin/Page.php:641
+msgid "Cancel and refund"
+msgstr "取消並退款"
+
+#: includes/Admin/Page.php:643
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "首次付款後 14 天內可申請退款。您隨時可以在「管理訂閱」中停止續訂。"
+
+#: includes/Admin/Page.php:644 includes/Admin/Page.php:655
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "對付款有疑問？請寫信至 info@smokypost.com。"
+
+#. translators: %s: date
+#: includes/Admin/Page.php:650
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "您可以在 %s 之前取消並獲得全額退款。"
+
+#: includes/Admin/Page.php:652
+msgid "Cancel and get a refund"
+msgstr "取消並獲得退款"
+
+#: includes/Admin/Page.php:652
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "要取消訂閱並獲得全額退款嗎？您支付的全部款項將退回至您付款所用的信用卡。已使用的天數不會扣除任何費用。您的方案將立即結束，此網站將恢復為 Free。"
+
+#: includes/Admin/Page.php:654
+msgid "Yes, cancel and refund"
+msgstr "是，取消並退款"
+
+#: includes/Admin/Page.php:668 includes/Admin/Page.php:752
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/Admin/Page.php:669 includes/Admin/Page.php:753
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:670 includes/Admin/Page.php:754
+msgid "Agency"
+msgstr "Agency"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:679
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "切換至 %s"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:685
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "今天將從您付款所用的信用卡扣款 %1$s（%2$s）。"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:688
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "今天將從您付款所用的信用卡扣款 %s。"
+
+#. translators: %s: date
+#: includes/Admin/Page.php:693
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "下次續訂日期維持為 %s。"
+
+#: includes/Admin/Page.php:696
+msgid "Nothing is charged today."
+msgstr "今天不會扣款。"
+
+#. translators: %s: date
+#: includes/Admin/Page.php:700
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "差價將在下次續訂（%s）時折抵。"
+
+#: includes/Admin/Page.php:702
+msgid "The price difference is credited at your next renewal."
+msgstr "差價將在下次續訂時折抵。"
+
+#: includes/Admin/Page.php:705
+msgid "Shall we continue?"
+msgstr "是否繼續？"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:708
+#, php-format
+msgid "Yes, charge %s"
+msgstr "是，扣款 %s"
+
+#: includes/Admin/Page.php:708
+msgid "Yes, switch plan"
+msgstr "是，變更方案"
+
+#: includes/Admin/Page.php:712
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "想使用其他信用卡付款？請開啟「管理訂閱」，更新付款方式，然後再次變更方案。"
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:740
+#, php-format
+msgid "ending in %s"
+msgstr "末碼 %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:743
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s，末碼 %2$s"
+
+#: includes/Admin/Page.php:751
+msgid "Free"
+msgstr "Free"
+
+#: includes/Admin/Page.php:769
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "在您確認電子郵件之前，分享已暫停。"
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:771
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "請確認您的電子郵件。如果不確認，分享將在 %d 天後暫停。"
+
+#: includes/Admin/Page.php:774
+msgid "Send the link again"
+msgstr "重新傳送連結"
+
+#: includes/Admin/Page.php:807
+msgid "Bluesky handle"
+msgstr "Bluesky 使用者名稱"
+
+#: includes/Admin/Page.php:808
+msgid "App password"
+msgstr "應用程式密碼"
+
+#: includes/Admin/Page.php:809
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "請使用應用程式密碼，而不是您的 Bluesky 主要密碼。只有這類應用程式可以使用它，您也可以隨時在 Bluesky 中刪除。"
+
+#: includes/Admin/Page.php:810
+msgid "How do I get an app password?"
+msgstr "如何取得應用程式密碼？"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:811
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "開啟 %s（或在 Bluesky 中：設定 > 隱私與安全 > 應用程式密碼）。"
+
+#: includes/Admin/Page.php:812
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "點擊「Add App Password」，並將其命名為 SmokyPost。"
+
+#: includes/Admin/Page.php:813
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "複製 Bluesky 顯示的密碼，並貼到此處。"
+
+#: includes/Admin/Page.php:819
+msgid "Your Mastodon server"
+msgstr "您的 Mastodon 伺服器"
+
+#: includes/Admin/Page.php:820
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "您帳號所在伺服器的位址，例如 mastodon.social，或形如 @名稱@mastodon.social 的完整名稱。您將在該伺服器上授權 SmokyPost。"
+
+#: includes/Admin/Page.php:859
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "已登入。現在請選擇此網站要分享到的帳號。"
+
+#: includes/Admin/Page.php:861
+msgid "The sign-in was cancelled."
+msgstr "登入已取消。"
+
+#: includes/Admin/Page.php:862
+msgid "The sign-in did not work. Please try again."
+msgstr "登入失敗。請再試一次。"
+
+#: includes/Admin/Page.php:878
+msgid "Good to know:"
+msgstr "小提醒："
+
+#: includes/Admin/Page.php:878
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost 會在新文章發佈時自動分享，包括由其他外掛、匯入工具或 REST API 建立的文章。您可以在下方各平台的卡片上或「設定」中，為每個平台開啟或關閉自動分享。"
+
+#: includes/Admin/Page.php:880
+msgid "Got it"
+msgstr "知道了"
+
+#: includes/Admin/Page.php:880
+msgid "Open settings"
+msgstr "開啟設定"
+
+#: includes/Admin/Page.php:892
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost 即將就緒。"
+
+#: includes/Admin/Page.php:892
+msgid "Connect this site"
+msgstr "連結此網站"
+
+#: includes/Admin/Page.php:905
+msgid "You are not allowed to do this."
+msgstr "您沒有執行此操作的權限。"
+
+#: includes/Admin/Page.php:951 includes/Admin/Page.php:1019
+msgid "Please enter a valid e-mail address."
+msgstr "請輸入有效的電子郵件地址。"
+
+#: includes/Admin/Page.php:953
+msgid "Please enter your password."
+msgstr "請輸入密碼。"
+
+#: includes/Admin/Page.php:955
+msgid "Please use a password with at least 8 characters."
+msgstr "請使用至少 8 個字元的密碼。"
+
+#: includes/Admin/Page.php:957
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "請接受服務條款與隱私權政策。"
+
+#: includes/Admin/Page.php:980
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "您的帳號已建立，此網站已連結。我們已寄信給您，用於確認您的電子郵件地址。"
+
+#: includes/Admin/Page.php:996
+msgid "Signed in. This site is connected."
+msgstr "已登入。此網站已連結。"
+
+#: includes/Admin/Page.php:1002
+msgid "Please enter your license key."
+msgstr "請輸入授權金鑰。"
+
+#: includes/Admin/Page.php:1013
+msgid "License activated. This site is connected."
+msgstr "授權已啟用。此網站已連結。"
+
+#: includes/Admin/Page.php:1022
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "如果此地址存在帳號，我們已寄出密碼重設連結。"
+
+#: includes/Admin/Page.php:1030
+msgid "This site is disconnected from SmokyPost."
+msgstr "此網站已與 SmokyPost 中斷連結。"
+
+#: includes/Admin/Page.php:1055
+msgid "Please choose valid dates."
+msgstr "請選擇有效的日期。"
+
+#: includes/Admin/Page.php:1059
+msgid "The first date must be before the last date."
+msgstr "起始日期必須早於截止日期。"
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1073
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "已從記錄中清除 %d 項。"
+
+#: includes/Admin/Page.php:1073
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "沒有可清除的內容。仍在傳送的記錄會保留在清單中。"
+
+#: includes/Admin/Page.php:1081
+msgid "We sent the confirmation link again."
+msgstr "我們已重新寄出確認連結。"
+
+#: includes/Admin/Page.php:1131
+msgid "Connected. Now choose the account this site shares to."
+msgstr "已連結。現在請選擇此網站要分享到的帳號。"
+
+#: includes/Admin/Page.php:1166
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "此次方案變更已過期。請重新選擇方案。"
+
+#: includes/Admin/Page.php:1178
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "您的方案正在變更。此處可能需要一分鐘才會顯示。"
+
+#: includes/Admin/Page.php:1195
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "已申請退款，訂閱已取消。Paddle 會將款項退回至您付款所用的信用卡，可能需要幾天時間。"
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1217
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s 現已連結至 %2$s。"
+
+#: includes/Admin/Page.php:1233
+msgid "Settings saved."
+msgstr "設定已儲存。"
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1246
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "已開啟向 %s 的自動分享。"
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1248
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "已關閉向 %s 的自動分享。"
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "未分享"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "透過 SmokyPost 分享"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "已將 %d 項內容加入分享佇列。"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "有 %d 項內容分享失敗；請查看 SmokyPost 欄。"
+
+#: includes/Api.php:85
+msgid "This site is not connected to SmokyPost yet."
+msgstr "此網站尚未連結至 SmokyPost。"
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "要分享的圖片"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "已選擇用於分享"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "選擇其他圖片"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "選擇圖片"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "使用自動選擇"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "此內容中的圖片："
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "使用此圖片"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "更新內容不會重新分享。請點擊「立即分享」進行分享。"
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "文章精選圖片"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "內容中的第一張圖片（此內容沒有精選圖片）"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "SmokyPost 設定中的預設圖片（此內容沒有圖片）"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram 需要圖片，而此內容沒有圖片。請新增精選圖片或在內容中加入圖片，否則不會分享到 Instagram。"
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "分享時間（選填）"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "格式：%1$s，依您網站的時間（%2$s）。留空則立即分享。"
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "這看起來不像日期和時間。請使用 YYYY-MM-DD HH:MM 格式，例如 2026-12-31 18:30。"
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "排程"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "取消排程分享"
+
+#: includes/Editor.php:147 includes/Editor.php:478
+msgid "Delete shared posts"
+msgstr "刪除已分享的貼文"
+
+#: includes/Editor.php:148 includes/Editor.php:480
+msgid "Yes, delete"
+msgstr "是，刪除"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "請儲存內容以套用變更。"
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
+msgid "You are not allowed to share this item."
+msgstr "您沒有分享此內容的權限。"
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "沒有可分享的內容：請至少選擇一個已連結的平台。"
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "傳送中… 您可以離開此頁面，分享將在背景繼續。"
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "已排程於 %s 分享。您可以離開此頁面。"
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "此內容沒有任何排程分享。"
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "已取消排程分享。"
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "沒有可取消的內容：已經傳送。"
+
+#. translators: %s: platform names, for example "Facebook, Bluesky"
+#: includes/Editor.php:456
+#, php-format
+msgid "Delete the shared posts from %s? The item itself stays on your site."
+msgstr "要從 %s 刪除已分享的貼文嗎？內容本身會保留在您的網站上。"
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:459 includes/Editor.php:511
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "無法從此處刪除 %s 上的貼文。請自行在應用程式中刪除。"
+
+#: includes/Editor.php:493
+msgid "You are not allowed to change this item."
+msgstr "您沒有變更此內容的權限。"
+
+#: includes/Editor.php:499
+msgid "There is nothing to delete for this item."
+msgstr "此內容沒有可刪除的項目。"
+
+#: includes/Editor.php:508
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "刪除中… 您可以離開此頁面，刪除將在背景繼續。"
+
+#: includes/Editor.php:550
+msgid "Finished, but something failed. See below."
+msgstr "已完成，但部分操作失敗。請見下方。"
+
+#: includes/Editor.php:550
+msgid "Done."
+msgstr "完成。"
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "每 5 分鐘（SmokyPost）"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "未分享到 Instagram：Instagram 需要圖片，而此內容沒有圖片。請新增精選圖片或在內容中加入圖片。"
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "未分享：需要圖片"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "已分享（請自行在應用程式中刪除）"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "已分享"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "錯誤：%s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "錯誤"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "已取消"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "刪除中…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "已刪除"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "刪除失敗：%s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "刪除失敗"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "等待中：已達每日上限，將在午夜後分享"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "等待中：請確認您的電子郵件"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "已排程於 %s"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "即將重試"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "排隊中"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "連結已過期。請在 SmokyPost 中重新連結。"
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "尚未為此平台選擇專頁或帳號。"
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "此網站已不再連結至 SmokyPost。"
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "您的 SmokyPost 帳號或授權未處於啟用狀態。"
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "此平台不在您的方案範圍內。"
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "平台未允許發佈。請確認您仍是該專頁的管理員，然後重新連結。"
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "平台已封鎖此貼文。"
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "平台因重複而拒絕了此貼文。"
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram 需要圖片。請為文章新增精選圖片。"
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "平台無法使用該圖片。請嘗試寬度至少 600 像素的 JPEG 或 PNG 圖片。"
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "無法讀取該圖片。請使用 JPEG、PNG 或 WebP。"
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "圖片太小。請使用寬度至少 600 像素的圖片。"
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost 無法從您的網站下載該圖片。"
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "無法處理該圖片。"
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "平台當時無法使用。SmokyPost 已多次重試。"
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "無法連線至平台。SmokyPost 已多次重試。"
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram 未能及時接收該圖片。"
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "平台拒絕了該貼文。"
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "發佈此貼文的帳號已不再連結。請自行在平台上刪除該貼文。"
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "此貼文無法自動刪除。請自行在平台上刪除。"

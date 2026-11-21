@@ -1,0 +1,1223 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: bg_BG\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/editor.js:159 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "Свържете страниците си, за да споделите това съдържание."
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "Отваряне на SmokyPost"
+
+#: assets/js/editor.js:178 includes/Admin/Page.php:75
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "Изпращането още продължава. Проверете раздела „История“ след няколко минути."
+
+#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:106
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "Не можа да се осъществи връзка със SmokyPost. Опитайте отново след няколко минути."
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "Споделяне сега в:"
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "Споделяне при публикуване в:"
+
+#: assets/js/editor.js:300
+msgid "reconnect needed"
+msgstr "изисква повторно свързване"
+
+#: assets/js/editor.js:313 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "Собствено съобщение (по избор)"
+
+#: assets/js/editor.js:314
+msgid "Leave empty to use your template."
+msgstr "Оставете празно, за да се използва вашият шаблон."
+
+#: assets/js/editor.js:333
+msgid "Shared to the ticked platforms when you publish."
+msgstr "Ще бъде споделено в отметнатите платформи при публикуване."
+
+#: assets/js/editor.js:336
+msgid "Shared automatically when it was published."
+msgstr "Споделено автоматично при публикуване."
+
+#: assets/js/editor.js:339 includes/Editor.php:232
+msgid "Share now"
+msgstr "Сподели сега"
+
+#: includes/Admin/Page.php:42 includes/Admin/Page.php:121
+msgid "Settings"
+msgstr "Настройки"
+
+#: includes/Admin/Page.php:73 includes/Status.php:87
+msgid "Sending…"
+msgstr "Изпращане…"
+
+#: includes/Admin/Page.php:74 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "Изтриване…"
+
+#: includes/Admin/Page.php:112
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "Необходима е по-нова версия на SmokyPost. Актуализирайте добавката."
+
+#: includes/Admin/Page.php:120
+msgid "Platforms"
+msgstr "Платформи"
+
+#: includes/Admin/Page.php:122
+msgid "History"
+msgstr "История"
+
+#: includes/Admin/Page.php:123 includes/Admin/Page.php:496
+msgid "Account"
+msgstr "Акаунт"
+
+#: includes/Admin/Page.php:151
+msgid "Terms of Service"
+msgstr "Условия за ползване"
+
+#: includes/Admin/Page.php:152
+msgid "Privacy Policy"
+msgstr "Политика за поверителност"
+
+#: includes/Admin/Page.php:153
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "Споделяйте автоматично публикациите и страниците си в социалните мрежи. Създайте безплатен акаунт или влезте, за да свържете този сайт."
+
+#: includes/Admin/Page.php:154
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "При свързване този сайт изпраща на услугата SmokyPost (www.smokypost.com) своя адрес, версиите на WordPress и PHP, езика и часовата зона. Съдържанието на всеки елемент, който споделяте, се изпраща в момента на споделянето."
+
+#: includes/Admin/Page.php:158
+msgid "Create a free account"
+msgstr "Създаване на безплатен акаунт"
+
+#: includes/Admin/Page.php:160 includes/Admin/Page.php:169 includes/Admin/Page.php:182
+msgid "E-mail"
+msgstr "Имейл"
+
+#: includes/Admin/Page.php:161
+msgid "Password (at least 8 characters)"
+msgstr "Парола (поне 8 знака)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:163
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "Приемам следните документи: %1$s и %2$s."
+
+#: includes/Admin/Page.php:164
+msgid "Create account and connect"
+msgstr "Създай акаунт и свържи"
+
+#: includes/Admin/Page.php:167
+msgid "I already have an account"
+msgstr "Вече имам акаунт"
+
+#: includes/Admin/Page.php:170
+msgid "Password"
+msgstr "Парола"
+
+#: includes/Admin/Page.php:171
+msgid "Sign in and connect"
+msgstr "Влез и свържи"
+
+#: includes/Admin/Page.php:174
+msgid "Use a license key instead"
+msgstr "Използвай лицензен ключ вместо това"
+
+#: includes/Admin/Page.php:177
+msgid "Connect with license key"
+msgstr "Свързване с лицензен ключ"
+
+#: includes/Admin/Page.php:180
+msgid "Forgot your password?"
+msgstr "Забравена парола?"
+
+#: includes/Admin/Page.php:183
+msgid "Send reset link"
+msgstr "Изпрати връзка за възстановяване"
+
+#: includes/Admin/Page.php:202
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "Свържете всяка платформа и изберете страницата или акаунта, в който този сайт ще споделя."
+
+#: includes/Admin/Page.php:217
+msgid "Not included in your plan."
+msgstr "Не е включено във вашия план."
+
+#: includes/Admin/Page.php:221
+msgid "Temporarily unavailable. Please try again later."
+msgstr "Временно недостъпно. Опитайте отново по-късно."
+
+#: includes/Admin/Page.php:232
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "Връзката е изтекла. Свържете се отново, за да продължите споделянето."
+
+#: includes/Admin/Page.php:233
+msgid "Connect again"
+msgstr "Свържи отново"
+
+#: includes/Admin/Page.php:236
+msgid "Change"
+msgstr "Промяна"
+
+#: includes/Admin/Page.php:238
+msgid "Remove"
+msgstr "Премахване"
+
+#: includes/Admin/Page.php:242
+msgid "Not connected."
+msgstr "Не е свързано."
+
+#: includes/Admin/Page.php:244 includes/Admin/Page.php:336
+msgid "Connect"
+msgstr "Свържи"
+
+#: includes/Admin/Page.php:248
+msgid "Choose from your Facebook login"
+msgstr "Избор от вашия вход във Facebook"
+
+#: includes/Admin/Page.php:272
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "Публикува вашия текст и връзка на една от вашите страници във Facebook. Влизате през Facebook."
+
+#: includes/Admin/Page.php:274
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Изисква професионален акаунт в Instagram, свързан със страница във Facebook. Влизате през Facebook."
+
+#: includes/Admin/Page.php:276
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "Публикува вашия текст и връзка на една от вашите фирмени страници в LinkedIn. Влизате през LinkedIn."
+
+#: includes/Admin/Page.php:278
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "Публикува вашия текст, хаштагове и картичка с връзка и изображение във вашия акаунт в Bluesky. Свързвате се с потребителско име и парола за приложение."
+
+#: includes/Admin/Page.php:280
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "Публикува вашия текст, хаштагове и връзка във вашия акаунт в Mastodon на всеки сървър на Mastodon. Одобрявате SmokyPost на собствения си сървър."
+
+#: includes/Admin/Page.php:282
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "Публикува вашия текст и картичка с връзка във вашия профил в Threads. Влизате през Threads."
+
+#: includes/Admin/Page.php:284
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "Публикува вашия текст, тагове и картичка с връзка и изображение в един от вашите блогове в Tumblr. Влизате през Tumblr."
+
+#: includes/Admin/Page.php:299
+msgid "Automatic sharing:"
+msgstr "Автоматично споделяне:"
+
+#: includes/Admin/Page.php:299
+msgid "On"
+msgstr "Вкл."
+
+#: includes/Admin/Page.php:299
+msgid "Off"
+msgstr "Изкл."
+
+#: includes/Admin/Page.php:300
+msgid "Turn off"
+msgstr "Изключване"
+
+#: includes/Admin/Page.php:300
+msgid "Turn on"
+msgstr "Включване"
+
+#: includes/Admin/Page.php:301
+msgid "New items are shared here when they are published."
+msgstr "Новите елементи се споделят тук при публикуване."
+
+#: includes/Admin/Page.php:301
+msgid "Only shared when you click \"Share now\"."
+msgstr "Споделя се само когато натиснете „Сподели сега“."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:317
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "Влезли сте, но списъкът с вашите акаунти не можа да бъде зареден: %s"
+
+#: includes/Admin/Page.php:318
+msgid "Try again"
+msgstr "Опитай отново"
+
+#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:514 includes/Admin/Page.php:654 includes/Admin/Page.php:710 includes/Editor.php:149 includes/Editor.php:481
+msgid "Cancel"
+msgstr "Отказ"
+
+#: includes/Admin/Page.php:323
+msgid "Connect your account first."
+msgstr "Първо свържете акаунта си."
+
+#: includes/Admin/Page.php:323
+msgid "Sign in first to see your pages."
+msgstr "Първо влезте, за да видите страниците си."
+
+#: includes/Admin/Page.php:324
+msgid "No page or account with posting rights was found for this login."
+msgstr "За този вход не е намерена страница или акаунт, в който можете да публикувате."
+
+#: includes/Admin/Page.php:326
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "Уверете се, че акаунтът ви в Instagram е професионален и е свързан с една от вашите страници във Facebook."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:350
+#, php-format
+msgid "(via %s)"
+msgstr "(чрез %s)"
+
+#: includes/Admin/Page.php:355
+msgid "Use this account"
+msgstr "Използвай този акаунт"
+
+#: includes/Admin/Page.php:358
+msgid "Missing a page?"
+msgstr "Не виждате правилната страница?"
+
+#: includes/Admin/Page.php:359
+msgid "Sign in with another account"
+msgstr "Влизане с друг акаунт"
+
+#: includes/Admin/Page.php:372
+msgid "Content types"
+msgstr "Типове съдържание"
+
+#: includes/Admin/Page.php:376
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "Само тези типове се споделят автоматично и само при тях редакторът показва полето на SmokyPost."
+
+#: includes/Admin/Page.php:378
+msgid "Automatic sharing"
+msgstr "Автоматично споделяне"
+
+#: includes/Admin/Page.php:379
+msgid "Share new items automatically when they are published to:"
+msgstr "Автоматично споделяй новите елементи при публикуване в:"
+
+#: includes/Admin/Page.php:381
+msgid "not connected"
+msgstr "не е свързано"
+
+#: includes/Admin/Page.php:384
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "Махнете отметката на платформа, за да спре автоматичното споделяне в нея. Махнете всички отметки, за да изключите автоматичното споделяне. Винаги можете сами да споделите всеки елемент с бутона „Сподели сега“ в редактора или в списъка с публикации, а в редактора можете да махнете отметката на платформа за отделен елемент."
+
+#: includes/Admin/Page.php:386
+msgid "Automatically created items"
+msgstr "Автоматично създадени елементи"
+
+#: includes/Admin/Page.php:386
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "Споделяй и елементи, публикувани от други добавки, импортиращи инструменти, REST API или WP-CLI"
+
+#: includes/Admin/Page.php:387
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "Включено по подразбиране. Елементите, създадени от код (например автоблог или импортер на емисии), се споделят в платформите по-горе. Изключете, ако искате да споделяте само това, което публикувате в редактора."
+
+#: includes/Admin/Page.php:388
+msgid "Skip imported items older than"
+msgstr "Пропускай импортираните елементи, по-стари от"
+
+#: includes/Admin/Page.php:388
+msgid "hours"
+msgstr "ч"
+
+#: includes/Admin/Page.php:390
+msgid "Deleting items"
+msgstr "Изтриване на елементи"
+
+#: includes/Admin/Page.php:390
+msgid "Delete the shared posts when the item is deleted"
+msgstr "Изтривай споделените публикации, когато елементът бъде изтрит"
+
+#: includes/Admin/Page.php:391
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "Изключено по подразбиране. Когато преместите елемент в кошчето или го изтриете, SmokyPost изтрива и публикациите му във Facebook, LinkedIn, Bluesky, Mastodon, Threads и Tumblr. Instagram не позволява на други приложения да изтриват публикации, затова те трябва да се изтрият в приложението на Instagram. Възстановяването на елемент от кошчето не връща публикациите в социалните мрежи."
+
+#: includes/Admin/Page.php:393
+msgid "Message template"
+msgstr "Шаблон на съобщението"
+
+#: includes/Admin/Page.php:395
+msgid "Placeholders:"
+msgstr "Заместители:"
+
+#: includes/Admin/Page.php:395
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "Връзката се добавя от всяка платформа като картичка за преглед; в Instagram се добавя в края на текста."
+
+#: includes/Admin/Page.php:396
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "Превръщай таговете на публикацията в хаштагове за {hashtags}"
+
+#: includes/Admin/Page.php:398
+msgid "Default image"
+msgstr "Изображение по подразбиране"
+
+#: includes/Admin/Page.php:399
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "Използва се, когато елементът няма основно изображение и няма изображение в съдържанието. Instagram винаги изисква изображение."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:417
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "Споделяния през последния %d ден."
+msgstr[1] "Споделяния през последните %d дни."
+
+#: includes/Admin/Page.php:429
+msgid "Date"
+msgstr "Дата"
+
+#: includes/Admin/Page.php:429
+msgid "Item"
+msgstr "Елемент"
+
+#: includes/Admin/Page.php:429
+msgid "Result"
+msgstr "Резултат"
+
+#: includes/Admin/Page.php:445
+msgid "Nothing shared yet."
+msgstr "Все още нищо не е споделено."
+
+#: includes/Admin/Page.php:454
+msgid "Clear history"
+msgstr "Изчистване на историята"
+
+#: includes/Admin/Page.php:454
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "Да се изчисти ли историята за определени дати или цялата? Това, което вече е споделено, остава във вашите социални мрежи. Изчистените записи вече не се показват в този списък."
+
+#: includes/Admin/Page.php:456
+msgid "From"
+msgstr "От"
+
+#: includes/Admin/Page.php:458
+msgid "To"
+msgstr "До"
+
+#: includes/Admin/Page.php:461
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "Оставете датата празна, за да започнете от първия запис или да завършите с днешния ден."
+
+#: includes/Admin/Page.php:462
+msgid "Clear these dates"
+msgstr "Изчисти тези дати"
+
+#: includes/Admin/Page.php:462
+msgid "Clear all history"
+msgstr "Изчисти цялата история"
+
+#: includes/Admin/Page.php:472 includes/Admin/Page.php:472
+msgid "Day"
+msgstr "Ден"
+
+#: includes/Admin/Page.php:476 includes/Admin/Page.php:476
+msgid "Month"
+msgstr "Месец"
+
+#: includes/Admin/Page.php:480 includes/Admin/Page.php:480
+msgid "Year"
+msgstr "Година"
+
+#: includes/Admin/Page.php:497 includes/Admin/Page.php:608
+msgid "Plan"
+msgstr "План"
+
+#: includes/Admin/Page.php:498
+msgid "License key"
+msgstr "Лицензен ключ"
+
+#: includes/Admin/Page.php:499
+msgid "Shared today"
+msgstr "Споделени днес"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:502 includes/Admin/Page.php:504
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%1$d от %2$d елемента"
+
+#: includes/Admin/Page.php:507
+msgid "This site"
+msgstr "Този сайт"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site"
+msgstr "Прекъсване на връзката на този сайт"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "Да се прекъсне ли връзката на този сайт със SmokyPost? Споделянето спира, докато не влезете отново."
+
+#: includes/Admin/Page.php:514
+msgid "Yes, disconnect"
+msgstr "Да, прекъсни връзката"
+
+#: includes/Admin/Page.php:523
+msgid "How Pro works"
+msgstr "Как работи Pro"
+
+#: includes/Admin/Page.php:524
+msgid "Pay securely through Paddle."
+msgstr "Платете сигурно чрез Paddle."
+
+#: includes/Admin/Page.php:525
+msgid "Download SmokyPost Pro with the button below."
+msgstr "Изтеглете SmokyPost Pro с бутона по-долу."
+
+#: includes/Admin/Page.php:525
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "Върнете се на тази страница. Ще се появи бутонът „Изтегляне на SmokyPost Pro“, а същата връзка ще ви изпратим и по имейл."
+
+#: includes/Admin/Page.php:526
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "Инсталирайте го от „Добавки“ > „Добавяне“ > „Качване на добавка“ и го активирайте. Лицензът ви се открива автоматично, не е нужно да въвеждате ключ."
+
+#: includes/Admin/Page.php:527
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro е втора добавка, която работи заедно със SmokyPost: оставете и двете активни. Отнема около минута. Пълно възстановяване на сумата до 14 дни след първото плащане."
+
+#: includes/Admin/Page.php:541
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "Плащането ви се появява тук по-бавно от обикновено. Презаредете страницата след няколко минути. Ако след час планът ви все още е Free, пишете на info@smokypost.com."
+
+#: includes/Admin/Page.php:545
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "Плащането е получено. Планът ви скоро ще бъде активен, а тази страница сама ще го провери."
+
+#: includes/Admin/Page.php:557
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:560
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s е инсталиран и активен."
+
+#: includes/Admin/Page.php:561
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "Настройките му са в SmokyPost > Pro, а календарът е в SmokyPost > Календар. Обновява се сам."
+
+#: includes/Admin/Page.php:568
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro е инсталиран, но не е активен. Активирайте го на страницата „Добавки“."
+
+#: includes/Admin/Page.php:568
+msgid "Open Plugins"
+msgstr "Отваряне на „Добавки“"
+
+#: includes/Admin/Page.php:573
+msgid "Download SmokyPost Pro"
+msgstr "Изтегляне на SmokyPost Pro"
+
+#: includes/Admin/Page.php:574
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "Връзката е валидна един час. Винаги можете да се върнете тук за нова."
+
+#: includes/Admin/Page.php:584 includes/Admin/Page.php:1204 includes/Api.php:127
+msgid "Something went wrong. Please try again."
+msgstr "Нещо се обърка. Опитайте отново."
+
+#: includes/Admin/Page.php:603
+msgid "Plans"
+msgstr "Планове"
+
+#: includes/Admin/Page.php:608
+msgid "Sites"
+msgstr "Сайтове"
+
+#: includes/Admin/Page.php:608
+msgid "Items per day"
+msgstr "Елемента на ден"
+
+#: includes/Admin/Page.php:608
+msgid "Price"
+msgstr "Цена"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:616
+#, php-format
+msgid "%s per year"
+msgstr "%s на година"
+
+#: includes/Admin/Page.php:618
+msgid "Current plan"
+msgstr "Текущ план"
+
+#: includes/Admin/Page.php:621
+msgid "Switch to this plan"
+msgstr "Преминаване към този план"
+
+#: includes/Admin/Page.php:621
+msgid "Upgrade"
+msgstr "Надграждане"
+
+#: includes/Admin/Page.php:626
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "Плащанията се обработват сигурно от Paddle. Цените са в щатски долари, а данъците се добавят при плащането, където е приложимо."
+
+#: includes/Admin/Page.php:628
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "Смяната на плана важи веднага. Ще видите точната сума и ще я потвърдите, преди да бъде удържано нещо."
+
+#: includes/Admin/Page.php:630 includes/Admin/Page.php:714
+msgid "Manage subscription"
+msgstr "Управление на абонамента"
+
+#: includes/Admin/Page.php:641
+msgid "Cancel and refund"
+msgstr "Отказ и възстановяване на сумата"
+
+#: includes/Admin/Page.php:643
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "Възстановяване на сумата е възможно до 14 дни след първото плащане. Винаги можете да спрете подновяването от „Управление на абонамента“."
+
+#: includes/Admin/Page.php:644 includes/Admin/Page.php:655
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "Въпроси за плащането? Пишете на info@smokypost.com."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:650
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "Можете да откажете абонамента и да получите пълно възстановяване на сумата до %s."
+
+#: includes/Admin/Page.php:652
+msgid "Cancel and get a refund"
+msgstr "Откажи и получи възстановяване"
+
+#: includes/Admin/Page.php:652
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "Да се откаже ли абонаментът и да се получи ли пълно възстановяване? Всичко, което сте платили, ще бъде върнато по картата, с която сте платили. За използваните дни не се удържа нищо. Планът ви приключва веднага, а този сайт се връща на Free."
+
+#: includes/Admin/Page.php:654
+msgid "Yes, cancel and refund"
+msgstr "Да, откажи и възстанови сумата"
+
+#: includes/Admin/Page.php:668 includes/Admin/Page.php:752
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/Admin/Page.php:669 includes/Admin/Page.php:753
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:670 includes/Admin/Page.php:754
+msgid "Agency"
+msgstr "Agency"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:679
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "Преминаване към %s"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:685
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "Днес ще бъдат удържани %1$s (%2$s) от картата, с която сте платили."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:688
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "Днес ще бъдат удържани %s от картата, с която сте платили."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:693
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "Следващото подновяване остава на %s."
+
+#: includes/Admin/Page.php:696
+msgid "Nothing is charged today."
+msgstr "Днес не се удържа нищо."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:700
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "Разликата в цената ще бъде приспадната при следващото подновяване на %s."
+
+#: includes/Admin/Page.php:702
+msgid "The price difference is credited at your next renewal."
+msgstr "Разликата в цената ще бъде приспадната при следващото подновяване."
+
+#: includes/Admin/Page.php:705
+msgid "Shall we continue?"
+msgstr "Продължаване?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:708
+#, php-format
+msgid "Yes, charge %s"
+msgstr "Да, удържи %s"
+
+#: includes/Admin/Page.php:708
+msgid "Yes, switch plan"
+msgstr "Да, смени плана"
+
+#: includes/Admin/Page.php:712
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "Искате да платите с друга карта? Отворете „Управление на абонамента“, обновете начина на плащане и сменете плана отново."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:740
+#, php-format
+msgid "ending in %s"
+msgstr "завършваща на %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:743
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s, завършваща на %2$s"
+
+#: includes/Admin/Page.php:751
+msgid "Free"
+msgstr "Free"
+
+#: includes/Admin/Page.php:769
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "Споделянето е спряно, докато не потвърдите имейл адреса си."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:771
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "Потвърдете имейл адреса си. Споделянето ще бъде спряно след %d ден, ако не го направите."
+msgstr[1] "Потвърдете имейл адреса си. Споделянето ще бъде спряно след %d дни, ако не го направите."
+
+#: includes/Admin/Page.php:774
+msgid "Send the link again"
+msgstr "Изпрати връзката отново"
+
+#: includes/Admin/Page.php:807
+msgid "Bluesky handle"
+msgstr "Потребителско име в Bluesky"
+
+#: includes/Admin/Page.php:808
+msgid "App password"
+msgstr "Парола за приложение"
+
+#: includes/Admin/Page.php:809
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "Използвайте парола за приложение, а не основната си парола за Bluesky. Може да се използва само от приложения като това и можете да я изтриете в Bluesky по всяко време."
+
+#: includes/Admin/Page.php:810
+msgid "How do I get an app password?"
+msgstr "Как да получа парола за приложение?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:811
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "Отворете %s (или в Bluesky: Настройки > Поверителност и сигурност > Пароли за приложения)."
+
+#: includes/Admin/Page.php:812
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "Натиснете „Add App Password“ и го наименувайте SmokyPost."
+
+#: includes/Admin/Page.php:813
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Копирайте паролата, която Bluesky показва, и я поставете тук."
+
+#: includes/Admin/Page.php:819
+msgid "Your Mastodon server"
+msgstr "Вашият сървър на Mastodon"
+
+#: includes/Admin/Page.php:820
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "Адресът на сървъра, на който е акаунтът ви, например mastodon.social, или пълното ви име във вида @име@mastodon.social. Ще одобрите SmokyPost на този сървър."
+
+#: includes/Admin/Page.php:859
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "Влязохте. Сега изберете акаунта, в който този сайт ще споделя."
+
+#: includes/Admin/Page.php:861
+msgid "The sign-in was cancelled."
+msgstr "Входът беше отменен."
+
+#: includes/Admin/Page.php:862
+msgid "The sign-in did not work. Please try again."
+msgstr "Входът не беше успешен. Опитайте отново."
+
+#: includes/Admin/Page.php:878
+msgid "Good to know:"
+msgstr "Полезно е да знаете:"
+
+#: includes/Admin/Page.php:878
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost споделя автоматично новите публикации при публикуване, включително тези, създадени от други добавки, импортиращи инструменти или REST API. Можете да включите или изключите автоматичното споделяне за всяка платформа на нейната карта по-долу или в „Настройки“."
+
+#: includes/Admin/Page.php:880
+msgid "Got it"
+msgstr "Разбрах"
+
+#: includes/Admin/Page.php:880
+msgid "Open settings"
+msgstr "Отваряне на настройките"
+
+#: includes/Admin/Page.php:892
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost е почти готов."
+
+#: includes/Admin/Page.php:892
+msgid "Connect this site"
+msgstr "Свързване на този сайт"
+
+#: includes/Admin/Page.php:905
+msgid "You are not allowed to do this."
+msgstr "Нямате право да извършите това действие."
+
+#: includes/Admin/Page.php:951 includes/Admin/Page.php:1019
+msgid "Please enter a valid e-mail address."
+msgstr "Въведете валиден имейл адрес."
+
+#: includes/Admin/Page.php:953
+msgid "Please enter your password."
+msgstr "Въведете парола."
+
+#: includes/Admin/Page.php:955
+msgid "Please use a password with at least 8 characters."
+msgstr "Използвайте парола от поне 8 знака."
+
+#: includes/Admin/Page.php:957
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "Приемете Условията за ползване и Политиката за поверителност."
+
+#: includes/Admin/Page.php:980
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "Акаунтът ви е готов и този сайт е свързан. Изпратихме ви имейл за потвърждаване на адреса."
+
+#: includes/Admin/Page.php:996
+msgid "Signed in. This site is connected."
+msgstr "Влязохте. Този сайт е свързан."
+
+#: includes/Admin/Page.php:1002
+msgid "Please enter your license key."
+msgstr "Въведете лицензен ключ."
+
+#: includes/Admin/Page.php:1013
+msgid "License activated. This site is connected."
+msgstr "Лицензът е активиран. Този сайт е свързан."
+
+#: includes/Admin/Page.php:1022
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "Ако за този адрес съществува акаунт, изпратихме връзка за възстановяване на паролата."
+
+#: includes/Admin/Page.php:1030
+msgid "This site is disconnected from SmokyPost."
+msgstr "Връзката на този сайт със SmokyPost е прекъсната."
+
+#: includes/Admin/Page.php:1055
+msgid "Please choose valid dates."
+msgstr "Изберете валидни дати."
+
+#: includes/Admin/Page.php:1059
+msgid "The first date must be before the last date."
+msgstr "Първата дата трябва да е преди последната."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1073
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "От историята е изчистен %d елемент."
+msgstr[1] "От историята са изчистени %d елемента."
+
+#: includes/Admin/Page.php:1073
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "Нямаше какво да се изчисти. Записите, които още се изпращат, остават в списъка."
+
+#: includes/Admin/Page.php:1081
+msgid "We sent the confirmation link again."
+msgstr "Изпратихме връзката за потвърждение отново."
+
+#: includes/Admin/Page.php:1131
+msgid "Connected. Now choose the account this site shares to."
+msgstr "Свързано. Сега изберете акаунта, в който този сайт ще споделя."
+
+#: includes/Admin/Page.php:1166
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "Тази смяна на плана е изтекла. Изберете план отново."
+
+#: includes/Admin/Page.php:1178
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "Планът ви се променя. Може да отнеме минута, докато се покаже тук."
+
+#: includes/Admin/Page.php:1195
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "Възстановяването на сумата е поискано и абонаментът е отказан. Paddle връща парите по картата, с която сте платили; може да отнеме няколко дни."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1217
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s вече е свързан с %2$s."
+
+#: includes/Admin/Page.php:1233
+msgid "Settings saved."
+msgstr "Настройките са запазени."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1246
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "Автоматичното споделяне в %s е включено."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1248
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "Автоматичното споделяне в %s е изключено."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "Не е споделено"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "Споделяне чрез SmokyPost"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d елемент е поставен на опашка за споделяне."
+msgstr[1] "%d елемента са поставени на опашка за споделяне."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d елемент не можа да бъде споделен; вижте колоната SmokyPost."
+msgstr[1] "%d елемента не можаха да бъдат споделени; вижте колоната SmokyPost."
+
+#: includes/Api.php:85
+msgid "This site is not connected to SmokyPost yet."
+msgstr "Този сайт все още не е свързан със SmokyPost."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "Изображение за споделяне"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "Избрано за споделяне"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "Избор на друго изображение"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "Избор на изображение"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "Използвай автоматичния избор"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "Изображения в този елемент:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "Използвай това изображение"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "Обновяването на елемент не го споделя отново. Натиснете „Сподели сега“, за да го споделите."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "Основно изображение на публикацията"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "Първото изображение в съдържанието (този елемент няма основно изображение)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "Изображението по подразбиране от настройките на SmokyPost (този елемент няма изображение)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram изисква изображение, а този елемент няма. Добавете основно изображение или изображение в съдържанието, иначе няма да бъде споделен в Instagram."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "Сподели в (по избор)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "Формат: %1$s, по времето на вашия сайт (%2$s). Оставете празно, за да споделите веднага."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "Това не прилича на дата и час. Използвайте формата ГГГГ-ММ-ДД ЧЧ:ММ, например 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "Планиране"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "Отмяна на планираното споделяне"
+
+#: includes/Editor.php:147 includes/Editor.php:478
+msgid "Delete shared posts"
+msgstr "Изтриване на споделените публикации"
+
+#: includes/Editor.php:148 includes/Editor.php:480
+msgid "Yes, delete"
+msgstr "Да, изтрий"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "Запазете елемента, за да се приложи промяната."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
+msgid "You are not allowed to share this item."
+msgstr "Нямате право да споделяте този елемент."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "Няма какво да се споделя: изберете поне една свързана платформа."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "Изпращане… Можете да напуснете тази страница, споделянето продължава във фонов режим."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "Планирано за %s. Можете да напуснете тази страница."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "За този елемент няма нищо планирано."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "Планираното споделяне беше отменено."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "Няма какво да се отмени: вече е изпратено."
+
+#. translators: %s: platform names, for example "Facebook, Bluesky"
+#: includes/Editor.php:456
+#, php-format
+msgid "Delete the shared posts from %s? The item itself stays on your site."
+msgstr "Да се изтрият ли споделените публикации от %s? Самият елемент остава във вашия сайт."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:459 includes/Editor.php:511
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "Публикациите в %s не могат да се изтрият оттук. Изтрийте ги сами в приложението."
+
+#: includes/Editor.php:493
+msgid "You are not allowed to change this item."
+msgstr "Нямате право да променяте този елемент."
+
+#: includes/Editor.php:499
+msgid "There is nothing to delete for this item."
+msgstr "За този елемент няма нищо за изтриване."
+
+#: includes/Editor.php:508
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "Изтриване… Можете да напуснете тази страница, изтриването продължава във фонов режим."
+
+#: includes/Editor.php:550
+msgid "Finished, but something failed. See below."
+msgstr "Приключи, но нещо не успя. Вижте по-долу."
+
+#: includes/Editor.php:550
+msgid "Done."
+msgstr "Готово."
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "На всеки 5 минути (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Не е споделено в Instagram: Instagram изисква изображение, а този елемент няма. Добавете основно изображение или изображение в съдържанието."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "Не е споделено: нужно е изображение"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "Споделено (изтрийте сами в приложението)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "Споделено"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "Грешка: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "Грешка"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "Отменено"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "Изтриване…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "Изтрито"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "Изтриването не успя: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "Изтриването не успя"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "Изчаква: достигнат е дневният лимит, ще се сподели след полунощ"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "Изчаква: потвърдете имейл адреса си"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "Планирано за %s"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "Скоро нов опит"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "На опашка"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "Връзката е изтекла. Свържете се отново в SmokyPost."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "За тази платформа не е избрана страница или акаунт."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "Този сайт вече не е свързан със SmokyPost."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "Вашият акаунт или лиценз за SmokyPost не е активен."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "Тази платформа не е включена във вашия план."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "Платформата не разреши публикуването. Уверете се, че все още сте администратор на страницата, и се свържете отново."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "Платформата блокира тази публикация."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "Платформата отхвърли тази публикация като дубликат."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram изисква изображение. Добавете основно изображение към публикацията."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "Платформата не можа да използва изображението. Опитайте с JPEG или PNG изображение с ширина поне 600 пиксела."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "Изображението не можа да бъде прочетено. Използвайте JPEG, PNG или WebP."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "Изображението е твърде малко. Използвайте изображение с ширина поне 600 пиксела."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost не можа да изтегли изображението от вашия сайт."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "Изображението не можа да бъде подготвено."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "Платформата беше недостъпна. SmokyPost опита няколко пъти."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "Не можа да се осъществи връзка с платформата. SmokyPost опита няколко пъти."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram не прие изображението навреме."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "Платформата отхвърли публикацията."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "Акаунтът, който е публикувал тази публикация, вече не е свързан. Изтрийте публикацията сами в платформата."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "Тази публикация не може да се изтрие автоматично. Изтрийте я сами в платформата."

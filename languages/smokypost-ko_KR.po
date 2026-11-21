@@ -1,0 +1,1218 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: ko_KR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: assets/js/editor.js:159 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "이 게시물을 공유하려면 페이지를 연결하세요."
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "SmokyPost 열기"
+
+#: assets/js/editor.js:178 includes/Admin/Page.php:75
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "아직 전송 중입니다. 몇 분 후 '기록' 탭을 확인하세요."
+
+#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:106
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "SmokyPost에 연결할 수 없습니다. 몇 분 후 다시 시도하세요."
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "지금 공유할 곳:"
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "게시할 때 공유할 곳:"
+
+#: assets/js/editor.js:300
+msgid "reconnect needed"
+msgstr "다시 연결 필요"
+
+#: assets/js/editor.js:313 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "사용자 지정 메시지(선택 사항)"
+
+#: assets/js/editor.js:314
+msgid "Leave empty to use your template."
+msgstr "비워 두면 설정한 템플릿이 사용됩니다."
+
+#: assets/js/editor.js:333
+msgid "Shared to the ticked platforms when you publish."
+msgstr "게시할 때 선택한 플랫폼에 공유됩니다."
+
+#: assets/js/editor.js:336
+msgid "Shared automatically when it was published."
+msgstr "게시할 때 자동으로 공유되었습니다."
+
+#: assets/js/editor.js:339 includes/Editor.php:232
+msgid "Share now"
+msgstr "지금 공유"
+
+#: includes/Admin/Page.php:42 includes/Admin/Page.php:121
+msgid "Settings"
+msgstr "설정"
+
+#: includes/Admin/Page.php:73 includes/Status.php:87
+msgid "Sending…"
+msgstr "전송 중…"
+
+#: includes/Admin/Page.php:74 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "삭제 중…"
+
+#: includes/Admin/Page.php:112
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "SmokyPost의 최신 버전이 필요합니다. 플러그인을 업데이트하세요."
+
+#: includes/Admin/Page.php:120
+msgid "Platforms"
+msgstr "플랫폼"
+
+#: includes/Admin/Page.php:122
+msgid "History"
+msgstr "기록"
+
+#: includes/Admin/Page.php:123 includes/Admin/Page.php:496
+msgid "Account"
+msgstr "계정"
+
+#: includes/Admin/Page.php:151
+msgid "Terms of Service"
+msgstr "이용 약관"
+
+#: includes/Admin/Page.php:152
+msgid "Privacy Policy"
+msgstr "개인정보 처리방침"
+
+#: includes/Admin/Page.php:153
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "게시물과 페이지를 소셜 미디어에 자동으로 공유하세요. 무료 계정을 만들거나 로그인하여 이 사이트를 연결하세요."
+
+#: includes/Admin/Page.php:154
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "연결할 때 이 사이트는 SmokyPost 서비스(www.smokypost.com)로 사이트 주소, WordPress 및 PHP 버전, 언어, 시간대를 전송합니다. 공유하는 각 항목의 내용은 공유 시점에 전송됩니다."
+
+#: includes/Admin/Page.php:158
+msgid "Create a free account"
+msgstr "무료 계정 만들기"
+
+#: includes/Admin/Page.php:160 includes/Admin/Page.php:169 includes/Admin/Page.php:182
+msgid "E-mail"
+msgstr "이메일"
+
+#: includes/Admin/Page.php:161
+msgid "Password (at least 8 characters)"
+msgstr "비밀번호(8자 이상)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:163
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "%1$s 및 %2$s에 동의합니다."
+
+#: includes/Admin/Page.php:164
+msgid "Create account and connect"
+msgstr "계정 만들고 연결"
+
+#: includes/Admin/Page.php:167
+msgid "I already have an account"
+msgstr "이미 계정이 있습니다"
+
+#: includes/Admin/Page.php:170
+msgid "Password"
+msgstr "비밀번호"
+
+#: includes/Admin/Page.php:171
+msgid "Sign in and connect"
+msgstr "로그인하고 연결"
+
+#: includes/Admin/Page.php:174
+msgid "Use a license key instead"
+msgstr "라이선스 키 사용"
+
+#: includes/Admin/Page.php:177
+msgid "Connect with license key"
+msgstr "라이선스 키로 연결"
+
+#: includes/Admin/Page.php:180
+msgid "Forgot your password?"
+msgstr "비밀번호를 잊으셨나요?"
+
+#: includes/Admin/Page.php:183
+msgid "Send reset link"
+msgstr "재설정 링크 보내기"
+
+#: includes/Admin/Page.php:202
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "각 플랫폼을 연결하고 이 사이트가 공유할 페이지 또는 계정을 선택하세요."
+
+#: includes/Admin/Page.php:217
+msgid "Not included in your plan."
+msgstr "사용 중인 요금제에 포함되어 있지 않습니다."
+
+#: includes/Admin/Page.php:221
+msgid "Temporarily unavailable. Please try again later."
+msgstr "일시적으로 사용할 수 없습니다. 나중에 다시 시도하세요."
+
+#: includes/Admin/Page.php:232
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "연결이 만료되었습니다. 계속 공유하려면 다시 연결하세요."
+
+#: includes/Admin/Page.php:233
+msgid "Connect again"
+msgstr "다시 연결"
+
+#: includes/Admin/Page.php:236
+msgid "Change"
+msgstr "변경"
+
+#: includes/Admin/Page.php:238
+msgid "Remove"
+msgstr "제거"
+
+#: includes/Admin/Page.php:242
+msgid "Not connected."
+msgstr "연결되지 않음."
+
+#: includes/Admin/Page.php:244 includes/Admin/Page.php:336
+msgid "Connect"
+msgstr "연결"
+
+#: includes/Admin/Page.php:248
+msgid "Choose from your Facebook login"
+msgstr "Facebook 로그인에서 선택"
+
+#: includes/Admin/Page.php:272
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "텍스트와 링크를 회원님의 Facebook 페이지 중 하나에 게시합니다. Facebook으로 로그인합니다."
+
+#: includes/Admin/Page.php:274
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Facebook 페이지에 연결된 Instagram 프로페셔널 계정이 필요합니다. Facebook으로 로그인합니다."
+
+#: includes/Admin/Page.php:276
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "텍스트와 링크를 회원님의 LinkedIn 회사 페이지 중 하나에 게시합니다. LinkedIn으로 로그인합니다."
+
+#: includes/Admin/Page.php:278
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "텍스트, 해시태그, 이미지가 있는 링크 카드를 회원님의 Bluesky 계정에 게시합니다. 사용자 이름과 앱 비밀번호로 연결합니다."
+
+#: includes/Admin/Page.php:280
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "텍스트, 해시태그, 링크를 모든 Mastodon 서버에 있는 회원님의 Mastodon 계정에 게시합니다. 회원님의 서버에서 SmokyPost를 승인합니다."
+
+#: includes/Admin/Page.php:282
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "텍스트와 링크 카드를 회원님의 Threads 프로필에 게시합니다. Threads로 로그인합니다."
+
+#: includes/Admin/Page.php:284
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "텍스트, 태그, 이미지가 있는 링크 카드를 회원님의 Tumblr 블로그 중 하나에 게시합니다. Tumblr로 로그인합니다."
+
+#: includes/Admin/Page.php:299
+msgid "Automatic sharing:"
+msgstr "자동 공유:"
+
+#: includes/Admin/Page.php:299
+msgid "On"
+msgstr "켜짐"
+
+#: includes/Admin/Page.php:299
+msgid "Off"
+msgstr "꺼짐"
+
+#: includes/Admin/Page.php:300
+msgid "Turn off"
+msgstr "끄기"
+
+#: includes/Admin/Page.php:300
+msgid "Turn on"
+msgstr "켜기"
+
+#: includes/Admin/Page.php:301
+msgid "New items are shared here when they are published."
+msgstr "새 항목이 게시될 때 여기에 공유됩니다."
+
+#: includes/Admin/Page.php:301
+msgid "Only shared when you click \"Share now\"."
+msgstr "'지금 공유'를 클릭할 때만 공유됩니다."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:317
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "로그인했지만 계정 목록을 불러오지 못했습니다: %s"
+
+#: includes/Admin/Page.php:318
+msgid "Try again"
+msgstr "다시 시도"
+
+#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:514 includes/Admin/Page.php:654 includes/Admin/Page.php:710 includes/Editor.php:149 includes/Editor.php:481
+msgid "Cancel"
+msgstr "취소"
+
+#: includes/Admin/Page.php:323
+msgid "Connect your account first."
+msgstr "먼저 계정을 연결하세요."
+
+#: includes/Admin/Page.php:323
+msgid "Sign in first to see your pages."
+msgstr "페이지를 보려면 먼저 로그인하세요."
+
+#: includes/Admin/Page.php:324
+msgid "No page or account with posting rights was found for this login."
+msgstr "이 로그인으로 게시할 수 있는 페이지나 계정을 찾을 수 없습니다."
+
+#: includes/Admin/Page.php:326
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "Instagram 계정이 프로페셔널 계정이고 Facebook 페이지 중 하나에 연결되어 있는지 확인하세요."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:350
+#, php-format
+msgid "(via %s)"
+msgstr "(%s 경유)"
+
+#: includes/Admin/Page.php:355
+msgid "Use this account"
+msgstr "이 계정 사용"
+
+#: includes/Admin/Page.php:358
+msgid "Missing a page?"
+msgstr "원하는 페이지가 보이지 않나요?"
+
+#: includes/Admin/Page.php:359
+msgid "Sign in with another account"
+msgstr "다른 계정으로 로그인"
+
+#: includes/Admin/Page.php:372
+msgid "Content types"
+msgstr "콘텐츠 유형"
+
+#: includes/Admin/Page.php:376
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "이 유형만 자동으로 공유되며, 편집기에 SmokyPost 상자도 이 유형에만 표시됩니다."
+
+#: includes/Admin/Page.php:378
+msgid "Automatic sharing"
+msgstr "자동 공유"
+
+#: includes/Admin/Page.php:379
+msgid "Share new items automatically when they are published to:"
+msgstr "새 항목을 게시할 때 자동으로 공유할 곳:"
+
+#: includes/Admin/Page.php:381
+msgid "not connected"
+msgstr "연결되지 않음"
+
+#: includes/Admin/Page.php:384
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "플랫폼의 선택을 해제하면 해당 플랫폼으로의 자동 공유가 중지됩니다. 모두 해제하면 자동 공유가 꺼집니다. 편집기나 게시물 목록의 '지금 공유' 버튼으로 언제든지 직접 공유할 수 있으며, 편집기에서 개별 항목에 대해 플랫폼의 선택을 해제할 수도 있습니다."
+
+#: includes/Admin/Page.php:386
+msgid "Automatically created items"
+msgstr "자동으로 생성된 항목"
+
+#: includes/Admin/Page.php:386
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "다른 플러그인, 가져오기 도구, REST API 또는 WP-CLI로 게시된 항목도 공유"
+
+#: includes/Admin/Page.php:387
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "기본적으로 켜져 있습니다. 코드로 생성된 항목(예: 자동 블로그나 피드 가져오기 도구)도 위의 플랫폼에 공유됩니다. 편집기에서 게시한 항목만 공유하려면 끄세요."
+
+#: includes/Admin/Page.php:388
+msgid "Skip imported items older than"
+msgstr "다음 시간보다 오래된 가져온 항목 건너뛰기:"
+
+#: includes/Admin/Page.php:388
+msgid "hours"
+msgstr "시간"
+
+#: includes/Admin/Page.php:390
+msgid "Deleting items"
+msgstr "항목 삭제"
+
+#: includes/Admin/Page.php:390
+msgid "Delete the shared posts when the item is deleted"
+msgstr "항목이 삭제되면 공유한 게시물도 삭제"
+
+#: includes/Admin/Page.php:391
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "기본적으로 꺼져 있습니다. 항목을 휴지통으로 옮기거나 삭제하면 SmokyPost가 Facebook, LinkedIn, Bluesky, Mastodon, Threads, Tumblr에 있는 해당 게시물도 삭제합니다. Instagram은 다른 앱이 게시물을 삭제하는 것을 허용하지 않으므로 Instagram 앱에서 직접 삭제해야 합니다. 휴지통에서 항목을 복원해도 소셜 미디어의 게시물은 복원되지 않습니다."
+
+#: includes/Admin/Page.php:393
+msgid "Message template"
+msgstr "메시지 템플릿"
+
+#: includes/Admin/Page.php:395
+msgid "Placeholders:"
+msgstr "자리 표시자:"
+
+#: includes/Admin/Page.php:395
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "링크는 각 플랫폼에서 미리보기 카드로 추가되며, Instagram에서는 텍스트 끝에 추가됩니다."
+
+#: includes/Admin/Page.php:396
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "게시물 태그를 {hashtags}용 해시태그로 변환"
+
+#: includes/Admin/Page.php:398
+msgid "Default image"
+msgstr "기본 이미지"
+
+#: includes/Admin/Page.php:399
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "항목에 대표 이미지도 콘텐츠 내 이미지도 없을 때 사용됩니다. Instagram에는 항상 이미지가 필요합니다."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:417
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "최근 %d일간의 공유입니다."
+
+#: includes/Admin/Page.php:429
+msgid "Date"
+msgstr "날짜"
+
+#: includes/Admin/Page.php:429
+msgid "Item"
+msgstr "항목"
+
+#: includes/Admin/Page.php:429
+msgid "Result"
+msgstr "결과"
+
+#: includes/Admin/Page.php:445
+msgid "Nothing shared yet."
+msgstr "아직 공유된 항목이 없습니다."
+
+#: includes/Admin/Page.php:454
+msgid "Clear history"
+msgstr "기록 지우기"
+
+#: includes/Admin/Page.php:454
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "특정 날짜의 기록을 지울까요, 아니면 전체를 지울까요? 이미 공유된 항목은 소셜 미디어에 그대로 남습니다. 지운 기록은 더 이상 이 목록에 표시되지 않습니다."
+
+#: includes/Admin/Page.php:456
+msgid "From"
+msgstr "시작"
+
+#: includes/Admin/Page.php:458
+msgid "To"
+msgstr "종료"
+
+#: includes/Admin/Page.php:461
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "날짜를 비워 두면 첫 기록부터 시작하거나 오늘까지로 설정됩니다."
+
+#: includes/Admin/Page.php:462
+msgid "Clear these dates"
+msgstr "이 날짜 지우기"
+
+#: includes/Admin/Page.php:462
+msgid "Clear all history"
+msgstr "전체 기록 지우기"
+
+#: includes/Admin/Page.php:472 includes/Admin/Page.php:472
+msgid "Day"
+msgstr "일"
+
+#: includes/Admin/Page.php:476 includes/Admin/Page.php:476
+msgid "Month"
+msgstr "월"
+
+#: includes/Admin/Page.php:480 includes/Admin/Page.php:480
+msgid "Year"
+msgstr "년"
+
+#: includes/Admin/Page.php:497 includes/Admin/Page.php:608
+msgid "Plan"
+msgstr "요금제"
+
+#: includes/Admin/Page.php:498
+msgid "License key"
+msgstr "라이선스 키"
+
+#: includes/Admin/Page.php:499
+msgid "Shared today"
+msgstr "오늘 공유됨"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:502 includes/Admin/Page.php:504
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%1$d / %2$d개 항목"
+
+#: includes/Admin/Page.php:507
+msgid "This site"
+msgstr "이 사이트"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site"
+msgstr "이 사이트 연결 해제"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "이 사이트와 SmokyPost의 연결을 해제할까요? 다시 로그인할 때까지 공유가 중지됩니다."
+
+#: includes/Admin/Page.php:514
+msgid "Yes, disconnect"
+msgstr "예, 연결 해제"
+
+#: includes/Admin/Page.php:523
+msgid "How Pro works"
+msgstr "Pro 사용 방법"
+
+#: includes/Admin/Page.php:524
+msgid "Pay securely through Paddle."
+msgstr "Paddle로 안전하게 결제하세요."
+
+#: includes/Admin/Page.php:525
+msgid "Download SmokyPost Pro with the button below."
+msgstr "아래 버튼으로 SmokyPost Pro를 다운로드하세요."
+
+#: includes/Admin/Page.php:525
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "이 페이지로 돌아오세요. 'SmokyPost Pro 다운로드' 버튼이 나타나며, 같은 링크를 이메일로도 보내드립니다."
+
+#: includes/Admin/Page.php:526
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "'플러그인' > '새로 추가' > '플러그인 업로드'에서 설치하고 활성화하세요. 라이선스가 자동으로 인식되므로 키를 입력할 필요가 없습니다."
+
+#: includes/Admin/Page.php:527
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro는 SmokyPost와 함께 작동하는 두 번째 플러그인입니다. 두 플러그인 모두 활성화해 두세요. 약 1분이 걸립니다. 첫 결제 후 14일 이내에 전액 환불됩니다."
+
+#: includes/Admin/Page.php:541
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "결제 내역이 여기에 표시되는 데 평소보다 오래 걸리고 있습니다. 몇 분 후 페이지를 새로 고치세요. 한 시간이 지나도 요금제가 Free이면 info@smokypost.com으로 문의하세요."
+
+#: includes/Admin/Page.php:545
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "결제가 접수되었습니다. 요금제가 곧 활성화되며, 이 페이지가 자동으로 확인합니다."
+
+#: includes/Admin/Page.php:557
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:560
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s이(가) 설치되어 활성화되었습니다."
+
+#: includes/Admin/Page.php:561
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "설정은 SmokyPost > Pro에, 캘린더는 SmokyPost > 캘린더에 있습니다. 자동으로 업데이트됩니다."
+
+#: includes/Admin/Page.php:568
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro가 설치되었지만 활성화되지 않았습니다. '플러그인' 페이지에서 활성화하세요."
+
+#: includes/Admin/Page.php:568
+msgid "Open Plugins"
+msgstr "'플러그인' 열기"
+
+#: includes/Admin/Page.php:573
+msgid "Download SmokyPost Pro"
+msgstr "SmokyPost Pro 다운로드"
+
+#: includes/Admin/Page.php:574
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "링크는 한 시간 동안 유효합니다. 언제든지 여기로 돌아와 새 링크를 받을 수 있습니다."
+
+#: includes/Admin/Page.php:584 includes/Admin/Page.php:1204 includes/Api.php:127
+msgid "Something went wrong. Please try again."
+msgstr "문제가 발생했습니다. 다시 시도하세요."
+
+#: includes/Admin/Page.php:603
+msgid "Plans"
+msgstr "요금제"
+
+#: includes/Admin/Page.php:608
+msgid "Sites"
+msgstr "사이트 수"
+
+#: includes/Admin/Page.php:608
+msgid "Items per day"
+msgstr "일일 항목 수"
+
+#: includes/Admin/Page.php:608
+msgid "Price"
+msgstr "가격"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:616
+#, php-format
+msgid "%s per year"
+msgstr "연 %s"
+
+#: includes/Admin/Page.php:618
+msgid "Current plan"
+msgstr "현재 요금제"
+
+#: includes/Admin/Page.php:621
+msgid "Switch to this plan"
+msgstr "이 요금제로 전환"
+
+#: includes/Admin/Page.php:621
+msgid "Upgrade"
+msgstr "업그레이드"
+
+#: includes/Admin/Page.php:626
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "결제는 Paddle이 안전하게 처리합니다. 가격은 미국 달러 기준이며, 해당 지역에서는 결제 시 세금이 추가됩니다."
+
+#: includes/Admin/Page.php:628
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "요금제 변경은 즉시 적용됩니다. 청구되기 전에 정확한 금액을 확인하고 승인하게 됩니다."
+
+#: includes/Admin/Page.php:630 includes/Admin/Page.php:714
+msgid "Manage subscription"
+msgstr "구독 관리"
+
+#: includes/Admin/Page.php:641
+msgid "Cancel and refund"
+msgstr "취소하고 환불받기"
+
+#: includes/Admin/Page.php:643
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "첫 결제 후 14일 이내에 환불받을 수 있습니다. '구독 관리'에서 언제든지 갱신을 중지할 수 있습니다."
+
+#: includes/Admin/Page.php:644 includes/Admin/Page.php:655
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "결제 관련 문의는 info@smokypost.com으로 보내주세요."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:650
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "%s까지 취소하면 전액 환불받을 수 있습니다."
+
+#: includes/Admin/Page.php:652
+msgid "Cancel and get a refund"
+msgstr "취소하고 환불받기"
+
+#: includes/Admin/Page.php:652
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "구독을 취소하고 전액 환불받으시겠습니까? 결제하신 금액 전체가 결제에 사용한 카드로 환불됩니다. 사용한 기간에 대한 공제는 없습니다. 요금제는 즉시 종료되며, 이 사이트는 Free로 돌아갑니다."
+
+#: includes/Admin/Page.php:654
+msgid "Yes, cancel and refund"
+msgstr "예, 취소하고 환불받기"
+
+#: includes/Admin/Page.php:668 includes/Admin/Page.php:752
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/Admin/Page.php:669 includes/Admin/Page.php:753
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:670 includes/Admin/Page.php:754
+msgid "Agency"
+msgstr "Agency"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:679
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "%s(으)로 전환"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:685
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "오늘 결제에 사용한 카드로 %1$s(%2$s)이(가) 청구됩니다."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:688
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "오늘 결제에 사용한 카드로 %s이(가) 청구됩니다."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:693
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "다음 갱신일은 %s로 유지됩니다."
+
+#: includes/Admin/Page.php:696
+msgid "Nothing is charged today."
+msgstr "오늘은 청구되는 금액이 없습니다."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:700
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "가격 차이는 다음 갱신일(%s)에 반영됩니다."
+
+#: includes/Admin/Page.php:702
+msgid "The price difference is credited at your next renewal."
+msgstr "가격 차이는 다음 갱신 시 반영됩니다."
+
+#: includes/Admin/Page.php:705
+msgid "Shall we continue?"
+msgstr "계속하시겠습니까?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:708
+#, php-format
+msgid "Yes, charge %s"
+msgstr "예, %s 청구"
+
+#: includes/Admin/Page.php:708
+msgid "Yes, switch plan"
+msgstr "예, 요금제 변경"
+
+#: includes/Admin/Page.php:712
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "다른 카드로 결제하시겠습니까? '구독 관리'를 열어 결제 수단을 업데이트한 후 요금제를 다시 변경하세요."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:740
+#, php-format
+msgid "ending in %s"
+msgstr "끝자리 %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:743
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s, 끝자리 %2$s"
+
+#: includes/Admin/Page.php:751
+msgid "Free"
+msgstr "Free"
+
+#: includes/Admin/Page.php:769
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "이메일 주소를 확인할 때까지 공유가 일시 중지됩니다."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:771
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "이메일 주소를 확인하세요. 확인하지 않으면 %d일 후 공유가 일시 중지됩니다."
+
+#: includes/Admin/Page.php:774
+msgid "Send the link again"
+msgstr "링크 다시 보내기"
+
+#: includes/Admin/Page.php:807
+msgid "Bluesky handle"
+msgstr "Bluesky 사용자 이름"
+
+#: includes/Admin/Page.php:808
+msgid "App password"
+msgstr "앱 비밀번호"
+
+#: includes/Admin/Page.php:809
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "Bluesky 기본 비밀번호가 아닌 앱 비밀번호를 사용하세요. 이와 같은 앱에서만 사용할 수 있으며, Bluesky에서 언제든지 삭제할 수 있습니다."
+
+#: includes/Admin/Page.php:810
+msgid "How do I get an app password?"
+msgstr "앱 비밀번호는 어떻게 받나요?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:811
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "%s을(를) 엽니다(또는 Bluesky에서: 설정 > 개인정보 및 보안 > 앱 비밀번호)."
+
+#: includes/Admin/Page.php:812
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "'Add App Password'를 클릭하고 이름을 SmokyPost로 지정하세요."
+
+#: includes/Admin/Page.php:813
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Bluesky에 표시된 비밀번호를 복사하여 여기에 붙여 넣으세요."
+
+#: includes/Admin/Page.php:819
+msgid "Your Mastodon server"
+msgstr "Mastodon 서버"
+
+#: includes/Admin/Page.php:820
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "계정이 있는 서버의 주소(예: mastodon.social) 또는 @이름@mastodon.social 형식의 전체 이름을 입력하세요. 해당 서버에서 SmokyPost를 승인하게 됩니다."
+
+#: includes/Admin/Page.php:859
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "로그인했습니다. 이제 이 사이트가 공유할 계정을 선택하세요."
+
+#: includes/Admin/Page.php:861
+msgid "The sign-in was cancelled."
+msgstr "로그인이 취소되었습니다."
+
+#: includes/Admin/Page.php:862
+msgid "The sign-in did not work. Please try again."
+msgstr "로그인에 실패했습니다. 다시 시도하세요."
+
+#: includes/Admin/Page.php:878
+msgid "Good to know:"
+msgstr "알아 두세요:"
+
+#: includes/Admin/Page.php:878
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost는 다른 플러그인, 가져오기 도구 또는 REST API로 생성된 게시물을 포함해 새 게시물을 게시할 때 자동으로 공유합니다. 아래 각 플랫폼 카드 또는 '설정'에서 플랫폼별로 자동 공유를 켜거나 끌 수 있습니다."
+
+#: includes/Admin/Page.php:880
+msgid "Got it"
+msgstr "알겠습니다"
+
+#: includes/Admin/Page.php:880
+msgid "Open settings"
+msgstr "설정 열기"
+
+#: includes/Admin/Page.php:892
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost 준비가 거의 끝났습니다."
+
+#: includes/Admin/Page.php:892
+msgid "Connect this site"
+msgstr "이 사이트 연결"
+
+#: includes/Admin/Page.php:905
+msgid "You are not allowed to do this."
+msgstr "이 작업을 수행할 권한이 없습니다."
+
+#: includes/Admin/Page.php:951 includes/Admin/Page.php:1019
+msgid "Please enter a valid e-mail address."
+msgstr "올바른 이메일 주소를 입력하세요."
+
+#: includes/Admin/Page.php:953
+msgid "Please enter your password."
+msgstr "비밀번호를 입력하세요."
+
+#: includes/Admin/Page.php:955
+msgid "Please use a password with at least 8 characters."
+msgstr "8자 이상의 비밀번호를 사용하세요."
+
+#: includes/Admin/Page.php:957
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "이용 약관과 개인정보 처리방침에 동의하세요."
+
+#: includes/Admin/Page.php:980
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "계정이 준비되었고 이 사이트가 연결되었습니다. 이메일 주소를 확인할 수 있도록 메일을 보냈습니다."
+
+#: includes/Admin/Page.php:996
+msgid "Signed in. This site is connected."
+msgstr "로그인했습니다. 이 사이트가 연결되었습니다."
+
+#: includes/Admin/Page.php:1002
+msgid "Please enter your license key."
+msgstr "라이선스 키를 입력하세요."
+
+#: includes/Admin/Page.php:1013
+msgid "License activated. This site is connected."
+msgstr "라이선스가 활성화되었습니다. 이 사이트가 연결되었습니다."
+
+#: includes/Admin/Page.php:1022
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "이 주소로 가입된 계정이 있으면 비밀번호 재설정 링크를 보냈습니다."
+
+#: includes/Admin/Page.php:1030
+msgid "This site is disconnected from SmokyPost."
+msgstr "이 사이트와 SmokyPost의 연결이 해제되었습니다."
+
+#: includes/Admin/Page.php:1055
+msgid "Please choose valid dates."
+msgstr "올바른 날짜를 선택하세요."
+
+#: includes/Admin/Page.php:1059
+msgid "The first date must be before the last date."
+msgstr "시작 날짜는 종료 날짜보다 앞서야 합니다."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1073
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "기록에서 %d개 항목을 지웠습니다."
+
+#: includes/Admin/Page.php:1073
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "지울 항목이 없습니다. 아직 전송 중인 기록은 목록에 남아 있습니다."
+
+#: includes/Admin/Page.php:1081
+msgid "We sent the confirmation link again."
+msgstr "확인 링크를 다시 보냈습니다."
+
+#: includes/Admin/Page.php:1131
+msgid "Connected. Now choose the account this site shares to."
+msgstr "연결되었습니다. 이제 이 사이트가 공유할 계정을 선택하세요."
+
+#: includes/Admin/Page.php:1166
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "이 요금제 변경이 만료되었습니다. 요금제를 다시 선택하세요."
+
+#: includes/Admin/Page.php:1178
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "요금제를 변경하는 중입니다. 여기에 표시되기까지 1분 정도 걸릴 수 있습니다."
+
+#: includes/Admin/Page.php:1195
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "환불이 요청되었고 구독이 취소되었습니다. Paddle이 결제에 사용한 카드로 환불하며, 며칠 걸릴 수 있습니다."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1217
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s이(가) 이제 %2$s에 연결되었습니다."
+
+#: includes/Admin/Page.php:1233
+msgid "Settings saved."
+msgstr "설정이 저장되었습니다."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1246
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "%s(으)로의 자동 공유가 켜졌습니다."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1248
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "%s(으)로의 자동 공유가 꺼졌습니다."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "공유되지 않음"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "SmokyPost로 공유"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d개 항목이 공유 대기열에 추가되었습니다."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d개 항목을 공유하지 못했습니다. SmokyPost 열을 확인하세요."
+
+#: includes/Api.php:85
+msgid "This site is not connected to SmokyPost yet."
+msgstr "이 사이트는 아직 SmokyPost에 연결되지 않았습니다."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "공유할 이미지"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "공유용으로 선택됨"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "다른 이미지 선택"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "이미지 선택"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "자동 선택 사용"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "이 항목의 이미지:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "이 이미지 사용"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "항목을 업데이트해도 다시 공유되지 않습니다. 공유하려면 '지금 공유'를 클릭하세요."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "게시물 대표 이미지"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "콘텐츠의 첫 번째 이미지(이 항목에는 대표 이미지가 없습니다)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "SmokyPost 설정의 기본 이미지(이 항목에는 이미지가 없습니다)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram에는 이미지가 필요하지만 이 항목에는 이미지가 없습니다. 대표 이미지를 추가하거나 콘텐츠에 이미지를 넣지 않으면 Instagram에 공유되지 않습니다."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "공유 시각(선택 사항)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "형식: %1$s, 사이트 시간(%2$s) 기준입니다. 비워 두면 즉시 공유됩니다."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "날짜와 시간 형식이 아닙니다. YYYY-MM-DD HH:MM 형식을 사용하세요(예: 2026-12-31 18:30)."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "예약"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "예약된 공유 취소"
+
+#: includes/Editor.php:147 includes/Editor.php:478
+msgid "Delete shared posts"
+msgstr "공유한 게시물 삭제"
+
+#: includes/Editor.php:148 includes/Editor.php:480
+msgid "Yes, delete"
+msgstr "예, 삭제"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "변경 사항을 적용하려면 항목을 저장하세요."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
+msgid "You are not allowed to share this item."
+msgstr "이 항목을 공유할 권한이 없습니다."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "공유할 항목이 없습니다. 연결된 플랫폼을 하나 이상 선택하세요."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "전송 중… 이 페이지를 떠나도 공유는 백그라운드에서 계속됩니다."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "%s에 예약되었습니다. 이 페이지를 떠나도 됩니다."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "이 항목에 예약된 공유가 없습니다."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "예약된 공유가 취소되었습니다."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "취소할 항목이 없습니다. 이미 전송되었습니다."
+
+#. translators: %s: platform names, for example "Facebook, Bluesky"
+#: includes/Editor.php:456
+#, php-format
+msgid "Delete the shared posts from %s? The item itself stays on your site."
+msgstr "%s에서 공유한 게시물을 삭제할까요? 항목 자체는 사이트에 그대로 남습니다."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:459 includes/Editor.php:511
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "%s의 게시물은 여기에서 삭제할 수 없습니다. 앱에서 직접 삭제하세요."
+
+#: includes/Editor.php:493
+msgid "You are not allowed to change this item."
+msgstr "이 항목을 변경할 권한이 없습니다."
+
+#: includes/Editor.php:499
+msgid "There is nothing to delete for this item."
+msgstr "이 항목에는 삭제할 항목이 없습니다."
+
+#: includes/Editor.php:508
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "삭제 중… 이 페이지를 떠나도 삭제는 백그라운드에서 계속됩니다."
+
+#: includes/Editor.php:550
+msgid "Finished, but something failed. See below."
+msgstr "완료되었지만 일부가 실패했습니다. 아래를 확인하세요."
+
+#: includes/Editor.php:550
+msgid "Done."
+msgstr "완료되었습니다."
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "5분마다(SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Instagram에 공유되지 않음: Instagram에는 이미지가 필요하지만 이 항목에는 이미지가 없습니다. 대표 이미지를 추가하거나 콘텐츠에 이미지를 넣으세요."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "공유되지 않음: 이미지 필요"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "공유됨(앱에서 직접 삭제하세요)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "공유됨"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "오류: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "오류"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "취소됨"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "삭제 중…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "삭제됨"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "삭제 실패: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "삭제 실패"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "대기 중: 일일 한도에 도달하여 자정 이후에 공유됩니다"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "대기 중: 이메일 주소를 확인하세요"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "%s에 예약됨"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "곧 다시 시도합니다"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "대기열에 있음"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "연결이 만료되었습니다. SmokyPost에서 다시 연결하세요."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "이 플랫폼에 선택된 페이지나 계정이 없습니다."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "이 사이트는 더 이상 SmokyPost에 연결되어 있지 않습니다."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "SmokyPost 계정 또는 라이선스가 활성 상태가 아닙니다."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "이 플랫폼은 사용 중인 요금제에 포함되어 있지 않습니다."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "플랫폼이 게시를 허용하지 않았습니다. 해당 페이지의 관리자인지 확인하고 다시 연결하세요."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "플랫폼이 이 게시물을 차단했습니다."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "플랫폼이 이 게시물을 중복으로 거부했습니다."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram에는 이미지가 필요합니다. 게시물에 대표 이미지를 추가하세요."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "플랫폼에서 이미지를 사용할 수 없었습니다. 너비가 600픽셀 이상인 JPEG 또는 PNG 이미지를 사용해 보세요."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "이미지를 읽을 수 없습니다. JPEG, PNG 또는 WebP를 사용하세요."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "이미지가 너무 작습니다. 너비가 600픽셀 이상인 이미지를 사용하세요."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost가 사이트에서 이미지를 다운로드할 수 없었습니다."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "이미지를 준비할 수 없었습니다."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "플랫폼을 사용할 수 없었습니다. SmokyPost가 여러 번 다시 시도했습니다."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "플랫폼에 연결할 수 없었습니다. SmokyPost가 여러 번 다시 시도했습니다."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram이 제때 이미지를 받지 못했습니다."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "플랫폼이 게시물을 거부했습니다."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "이 게시물을 게시한 계정이 더 이상 연결되어 있지 않습니다. 플랫폼에서 직접 게시물을 삭제하세요."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "이 게시물은 자동으로 삭제할 수 없습니다. 플랫폼에서 직접 삭제하세요."

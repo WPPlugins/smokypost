@@ -36,12 +36,12 @@
 .smokypost-confirm .notice { margin: 0; max-width: 640px; }
 
 /* Automatic sharing toggle on platform cards */
-.smokypost-auto { margin: 4px 0 14px; padding: 10px 12px; border-radius: 4px; background: #f6f7f7; border-left: 4px solid #8c8f94; }
-.smokypost-auto.is-on { background: #edfaef; border-left-color: #00a32a; }
+.smokypost-auto { margin: 4px 0 14px; padding: 10px 12px; border-radius: 4px; background: #f6f7f7; border-inline-start: 4px solid #8c8f94; }
+.smokypost-auto.is-on { background: #edfaef; border-inline-start-color: #00a32a; }
 .smokypost-auto .smokypost-auto-label { font-weight: 600; }
 .smokypost-pill { display: inline-block; padding: 0 8px; border-radius: 10px; font-size: 12px; font-weight: 600; line-height: 20px; background: #dcdcde; color: #3c434a; }
 .smokypost-auto.is-on .smokypost-pill { background: #00a32a; color: #fff; }
-.smokypost-auto .button-link { margin-left: 6px; }
+.smokypost-auto .button-link { margin-inline-start: 6px; }
 .smokypost-auto .description { margin: 4px 0 0; }
 .smokypost .smokypost-field-intro { margin: 0 0 8px; }
 

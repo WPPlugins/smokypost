@@ -1,0 +1,1223 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: fi\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/editor.js:159 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "Yhdistä sivusi jakaaksesi tämän sisällön."
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "Avaa SmokyPost"
+
+#: assets/js/editor.js:178 includes/Admin/Page.php:75
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "Lähetys on yhä käynnissä. Tarkista Historia-välilehti muutaman minuutin kuluttua."
+
+#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:106
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "SmokyPostiin ei saatu yhteyttä. Yritä uudelleen muutaman minuutin kuluttua."
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "Jaa nyt palveluun:"
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "Jaa julkaistaessa palveluun:"
+
+#: assets/js/editor.js:300
+msgid "reconnect needed"
+msgstr "vaatii uudelleenyhdistämisen"
+
+#: assets/js/editor.js:313 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "Oma viesti (valinnainen)"
+
+#: assets/js/editor.js:314
+msgid "Leave empty to use your template."
+msgstr "Jätä tyhjäksi, jos haluat käyttää omaa pohjaasi."
+
+#: assets/js/editor.js:333
+msgid "Shared to the ticked platforms when you publish."
+msgstr "Jaetaan valittuihin palveluihin julkaistaessa."
+
+#: assets/js/editor.js:336
+msgid "Shared automatically when it was published."
+msgstr "Jaettu automaattisesti julkaistaessa."
+
+#: assets/js/editor.js:339 includes/Editor.php:232
+msgid "Share now"
+msgstr "Jaa nyt"
+
+#: includes/Admin/Page.php:42 includes/Admin/Page.php:121
+msgid "Settings"
+msgstr "Asetukset"
+
+#: includes/Admin/Page.php:73 includes/Status.php:87
+msgid "Sending…"
+msgstr "Lähetetään…"
+
+#: includes/Admin/Page.php:74 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "Poistetaan…"
+
+#: includes/Admin/Page.php:112
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "SmokyPostista tarvitaan uudempi versio. Päivitä lisäosa."
+
+#: includes/Admin/Page.php:120
+msgid "Platforms"
+msgstr "Palvelut"
+
+#: includes/Admin/Page.php:122
+msgid "History"
+msgstr "Historia"
+
+#: includes/Admin/Page.php:123 includes/Admin/Page.php:496
+msgid "Account"
+msgstr "Tili"
+
+#: includes/Admin/Page.php:151
+msgid "Terms of Service"
+msgstr "Käyttöehdot"
+
+#: includes/Admin/Page.php:152
+msgid "Privacy Policy"
+msgstr "Tietosuojakäytäntö"
+
+#: includes/Admin/Page.php:153
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "Jaa kirjoituksesi ja sivusi automaattisesti sosiaalisiin verkostoihisi. Luo ilmainen tili tai kirjaudu sisään yhdistääksesi tämän sivuston."
+
+#: includes/Admin/Page.php:154
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "Yhdistettäessä tämä sivusto lähettää SmokyPost-palvelulle (www.smokypost.com) osoitteensa, WordPress- ja PHP-versionsa, kielensä ja aikavyöhykkeensä. Jokaisen jakamasi sisällön sisältö lähetetään jaettaessa."
+
+#: includes/Admin/Page.php:158
+msgid "Create a free account"
+msgstr "Luo ilmainen tili"
+
+#: includes/Admin/Page.php:160 includes/Admin/Page.php:169 includes/Admin/Page.php:182
+msgid "E-mail"
+msgstr "Sähköposti"
+
+#: includes/Admin/Page.php:161
+msgid "Password (at least 8 characters)"
+msgstr "Salasana (vähintään 8 merkkiä)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:163
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "Hyväksyn seuraavat: %1$s ja %2$s."
+
+#: includes/Admin/Page.php:164
+msgid "Create account and connect"
+msgstr "Luo tili ja yhdistä"
+
+#: includes/Admin/Page.php:167
+msgid "I already have an account"
+msgstr "Minulla on jo tili"
+
+#: includes/Admin/Page.php:170
+msgid "Password"
+msgstr "Salasana"
+
+#: includes/Admin/Page.php:171
+msgid "Sign in and connect"
+msgstr "Kirjaudu ja yhdistä"
+
+#: includes/Admin/Page.php:174
+msgid "Use a license key instead"
+msgstr "Käytä sen sijaan lisenssiavainta"
+
+#: includes/Admin/Page.php:177
+msgid "Connect with license key"
+msgstr "Yhdistä lisenssiavaimella"
+
+#: includes/Admin/Page.php:180
+msgid "Forgot your password?"
+msgstr "Unohditko salasanan?"
+
+#: includes/Admin/Page.php:183
+msgid "Send reset link"
+msgstr "Lähetä palautuslinkki"
+
+#: includes/Admin/Page.php:202
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "Yhdistä jokainen palvelu ja valitse sivu tai tili, jolle tämä sivusto jakaa."
+
+#: includes/Admin/Page.php:217
+msgid "Not included in your plan."
+msgstr "Ei sisälly tilaukseesi."
+
+#: includes/Admin/Page.php:221
+msgid "Temporarily unavailable. Please try again later."
+msgstr "Tilapäisesti poissa käytöstä. Yritä myöhemmin uudelleen."
+
+#: includes/Admin/Page.php:232
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "Yhteys on vanhentunut. Yhdistä uudelleen jatkaaksesi jakamista."
+
+#: includes/Admin/Page.php:233
+msgid "Connect again"
+msgstr "Yhdistä uudelleen"
+
+#: includes/Admin/Page.php:236
+msgid "Change"
+msgstr "Vaihda"
+
+#: includes/Admin/Page.php:238
+msgid "Remove"
+msgstr "Poista"
+
+#: includes/Admin/Page.php:242
+msgid "Not connected."
+msgstr "Ei yhdistetty."
+
+#: includes/Admin/Page.php:244 includes/Admin/Page.php:336
+msgid "Connect"
+msgstr "Yhdistä"
+
+#: includes/Admin/Page.php:248
+msgid "Choose from your Facebook login"
+msgstr "Valitse Facebook-kirjautumisestasi"
+
+#: includes/Admin/Page.php:272
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "Julkaisee tekstisi ja linkkisi yhdelle Facebook-sivuistasi. Kirjaudut Facebookin kautta."
+
+#: includes/Admin/Page.php:274
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Vaatii ammattilaisen Instagram-tilin, joka on liitetty Facebook-sivuun. Kirjaudut Facebookin kautta."
+
+#: includes/Admin/Page.php:276
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "Julkaisee tekstisi ja linkkisi yhdelle LinkedIn-yrityssivuistasi. Kirjaudut LinkedInin kautta."
+
+#: includes/Admin/Page.php:278
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "Julkaisee tekstisi, aihetunnisteesi ja kuvallisen linkkikortin Bluesky-tilillesi. Yhdistät käyttäjätunnuksella ja sovellussalasanalla."
+
+#: includes/Admin/Page.php:280
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "Julkaisee tekstisi, aihetunnisteesi ja linkkisi Mastodon-tilillesi miltä tahansa Mastodon-palvelimelta. Hyväksyt SmokyPostin omalla palvelimellasi."
+
+#: includes/Admin/Page.php:282
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "Julkaisee tekstisi ja linkkikortin Threads-profiiliisi. Kirjaudut Threadsin kautta."
+
+#: includes/Admin/Page.php:284
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "Julkaisee tekstisi, tunnisteesi ja kuvallisen linkkikortin yhteen Tumblr-blogeistasi. Kirjaudut Tumblrin kautta."
+
+#: includes/Admin/Page.php:299
+msgid "Automatic sharing:"
+msgstr "Automaattinen jakaminen:"
+
+#: includes/Admin/Page.php:299
+msgid "On"
+msgstr "Päällä"
+
+#: includes/Admin/Page.php:299
+msgid "Off"
+msgstr "Pois"
+
+#: includes/Admin/Page.php:300
+msgid "Turn off"
+msgstr "Poista käytöstä"
+
+#: includes/Admin/Page.php:300
+msgid "Turn on"
+msgstr "Ota käyttöön"
+
+#: includes/Admin/Page.php:301
+msgid "New items are shared here when they are published."
+msgstr "Uudet sisällöt jaetaan tänne julkaistaessa."
+
+#: includes/Admin/Page.php:301
+msgid "Only shared when you click \"Share now\"."
+msgstr "Jaetaan vain, kun napsautat ”Jaa nyt”."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:317
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "Olet kirjautunut sisään, mutta tilejäsi ei voitu listata: %s"
+
+#: includes/Admin/Page.php:318
+msgid "Try again"
+msgstr "Yritä uudelleen"
+
+#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:514 includes/Admin/Page.php:654 includes/Admin/Page.php:710 includes/Editor.php:149 includes/Editor.php:481
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: includes/Admin/Page.php:323
+msgid "Connect your account first."
+msgstr "Yhdistä ensin tilisi."
+
+#: includes/Admin/Page.php:323
+msgid "Sign in first to see your pages."
+msgstr "Kirjaudu ensin sisään nähdäksesi sivusi."
+
+#: includes/Admin/Page.php:324
+msgid "No page or account with posting rights was found for this login."
+msgstr "Tälle kirjautumiselle ei löytynyt sivua tai tiliä, jolle voisit julkaista."
+
+#: includes/Admin/Page.php:326
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "Varmista, että Instagram-tilisi on ammattilaistili ja liitetty johonkin Facebook-sivuistasi."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:350
+#, php-format
+msgid "(via %s)"
+msgstr "(%s kautta)"
+
+#: includes/Admin/Page.php:355
+msgid "Use this account"
+msgstr "Käytä tätä tiliä"
+
+#: includes/Admin/Page.php:358
+msgid "Missing a page?"
+msgstr "Etkö näe oikeaa sivua?"
+
+#: includes/Admin/Page.php:359
+msgid "Sign in with another account"
+msgstr "Kirjaudu toisella tilillä"
+
+#: includes/Admin/Page.php:372
+msgid "Content types"
+msgstr "Sisältötyypit"
+
+#: includes/Admin/Page.php:376
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "Vain nämä tyypit jaetaan automaattisesti, ja vain niille tulee SmokyPost-ruutu editoriin."
+
+#: includes/Admin/Page.php:378
+msgid "Automatic sharing"
+msgstr "Automaattinen jakaminen"
+
+#: includes/Admin/Page.php:379
+msgid "Share new items automatically when they are published to:"
+msgstr "Jaa uudet sisällöt automaattisesti julkaistaessa palveluun:"
+
+#: includes/Admin/Page.php:381
+msgid "not connected"
+msgstr "ei yhdistetty"
+
+#: includes/Admin/Page.php:384
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "Poista valinta palvelusta lopettaaksesi automaattisen jakamisen siihen. Poista kaikki valinnat poistaaksesi automaattisen jakamisen käytöstä. Voit aina jakaa sisällön itse editorin tai kirjoituslistan ”Jaa nyt” -painikkeella ja poistaa palvelun valinnan yksittäiseltä sisällöltä editorissa."
+
+#: includes/Admin/Page.php:386
+msgid "Automatically created items"
+msgstr "Automaattisesti luodut sisällöt"
+
+#: includes/Admin/Page.php:386
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "Jaa myös muiden lisäosien, tuontityökalujen, REST API:n tai WP-CLI:n julkaisemat sisällöt"
+
+#: includes/Admin/Page.php:387
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "Oletuksena päällä. Koodin luomat sisällöt (esimerkiksi automaattiblogi tai syötteiden tuoja) jaetaan yllä oleviin palveluihin. Poista käytöstä, jos haluat jakaa vain sen, minkä julkaiset editorissa."
+
+#: includes/Admin/Page.php:388
+msgid "Skip imported items older than"
+msgstr "Ohita tuodut sisällöt, jotka ovat vanhempia kuin"
+
+#: includes/Admin/Page.php:388
+msgid "hours"
+msgstr "t"
+
+#: includes/Admin/Page.php:390
+msgid "Deleting items"
+msgstr "Sisältöjen poistaminen"
+
+#: includes/Admin/Page.php:390
+msgid "Delete the shared posts when the item is deleted"
+msgstr "Poista jaetut julkaisut, kun sisältö poistetaan"
+
+#: includes/Admin/Page.php:391
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "Oletuksena pois päältä. Kun siirrät sisällön roskakoriin tai poistat sen, SmokyPost poistaa myös sen julkaisut Facebookista, LinkedInistä, Blueskystä, Mastodonista, Threadsista ja Tumblrista. Instagram ei salli muiden sovellusten poistaa julkaisuja, joten ne täytyy poistaa Instagram-sovelluksessa. Sisällön palauttaminen roskakorista ei palauta julkaisuja sosiaaliseen mediaan."
+
+#: includes/Admin/Page.php:393
+msgid "Message template"
+msgstr "Viestipohja"
+
+#: includes/Admin/Page.php:395
+msgid "Placeholders:"
+msgstr "Paikkamerkit:"
+
+#: includes/Admin/Page.php:395
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "Jokainen palvelu lisää linkin esikatselukorttina; Instagramissa se lisätään tekstin loppuun."
+
+#: includes/Admin/Page.php:396
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "Muuta kirjoituksen avainsanat aihetunnisteiksi palveluille {hashtags}"
+
+#: includes/Admin/Page.php:398
+msgid "Default image"
+msgstr "Oletuskuva"
+
+#: includes/Admin/Page.php:399
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "Käytetään, kun sisällöllä ei ole artikkelikuvaa eikä kuvaa sisällössä. Instagram vaatii aina kuvan."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:417
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "Jaot viimeisen %d päivän ajalta."
+msgstr[1] "Jaot viimeisten %d päivän ajalta."
+
+#: includes/Admin/Page.php:429
+msgid "Date"
+msgstr "Päivämäärä"
+
+#: includes/Admin/Page.php:429
+msgid "Item"
+msgstr "Sisältö"
+
+#: includes/Admin/Page.php:429
+msgid "Result"
+msgstr "Tulos"
+
+#: includes/Admin/Page.php:445
+msgid "Nothing shared yet."
+msgstr "Mitään ei ole vielä jaettu."
+
+#: includes/Admin/Page.php:454
+msgid "Clear history"
+msgstr "Tyhjennä historia"
+
+#: includes/Admin/Page.php:454
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "Tyhjennetäänkö historia tietyiltä päiviltä vai kokonaan? Se, mikä on jo jaettu, jää sosiaalisiin verkostoihisi. Tyhjennetyt merkinnät eivät enää näy tässä luettelossa."
+
+#: includes/Admin/Page.php:456
+msgid "From"
+msgstr "Alkaen"
+
+#: includes/Admin/Page.php:458
+msgid "To"
+msgstr "Päättyen"
+
+#: includes/Admin/Page.php:461
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "Jätä päivämäärä tyhjäksi, jos haluat alkaa ensimmäisestä merkinnästä tai päättyä tähän päivään."
+
+#: includes/Admin/Page.php:462
+msgid "Clear these dates"
+msgstr "Tyhjennä nämä päivät"
+
+#: includes/Admin/Page.php:462
+msgid "Clear all history"
+msgstr "Tyhjennä koko historia"
+
+#: includes/Admin/Page.php:472 includes/Admin/Page.php:472
+msgid "Day"
+msgstr "Päivä"
+
+#: includes/Admin/Page.php:476 includes/Admin/Page.php:476
+msgid "Month"
+msgstr "Kuukausi"
+
+#: includes/Admin/Page.php:480 includes/Admin/Page.php:480
+msgid "Year"
+msgstr "Vuosi"
+
+#: includes/Admin/Page.php:497 includes/Admin/Page.php:608
+msgid "Plan"
+msgstr "Tilaus"
+
+#: includes/Admin/Page.php:498
+msgid "License key"
+msgstr "Lisenssiavain"
+
+#: includes/Admin/Page.php:499
+msgid "Shared today"
+msgstr "Jaettu tänään"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:502 includes/Admin/Page.php:504
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%1$d / %2$d sisältöä"
+
+#: includes/Admin/Page.php:507
+msgid "This site"
+msgstr "Tämä sivusto"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site"
+msgstr "Katkaise tämän sivuston yhteys"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "Katkaistaanko tämän sivuston yhteys SmokyPostiin? Jakaminen loppuu, kunnes kirjaudut uudelleen."
+
+#: includes/Admin/Page.php:514
+msgid "Yes, disconnect"
+msgstr "Kyllä, katkaise yhteys"
+
+#: includes/Admin/Page.php:523
+msgid "How Pro works"
+msgstr "Näin Pro toimii"
+
+#: includes/Admin/Page.php:524
+msgid "Pay securely through Paddle."
+msgstr "Maksa turvallisesti Paddlen kautta."
+
+#: includes/Admin/Page.php:525
+msgid "Download SmokyPost Pro with the button below."
+msgstr "Lataa SmokyPost Pro alla olevalla painikkeella."
+
+#: includes/Admin/Page.php:525
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "Palaa tälle sivulle. Näkyviin tulee ”Lataa SmokyPost Pro” -painike, ja lähetämme saman linkin sinulle sähköpostitse."
+
+#: includes/Admin/Page.php:526
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "Asenna se kohdassa Lisäosat > Lisää uusi > Lähetä lisäosa ja ota se käyttöön. Lisenssisi tunnistetaan automaattisesti, avainta ei tarvitse syöttää."
+
+#: includes/Admin/Page.php:527
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro on toinen lisäosa, joka toimii SmokyPostin rinnalla: pidä molemmat käytössä. Se vie noin minuutin. Täysi hyvitys 14 päivän kuluessa ensimmäisestä maksusta."
+
+#: includes/Admin/Page.php:541
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "Maksusi näkyminen tässä kestää tavallista pidempään. Lataa sivu uudelleen muutaman minuutin kuluttua. Jos tilauksesi on tunnin kuluttua yhä Free, kirjoita osoitteeseen info@smokypost.com."
+
+#: includes/Admin/Page.php:545
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "Maksu on vastaanotettu. Tilauksesi aktivoituu pian, ja tämä sivu tarkistaa sen itse."
+
+#: includes/Admin/Page.php:557
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:560
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s on asennettu ja käytössä."
+
+#: includes/Admin/Page.php:561
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "Sen asetukset löytyvät kohdasta SmokyPost > Pro ja kalenteri kohdasta SmokyPost > Kalenteri. Se päivittyy itse."
+
+#: includes/Admin/Page.php:568
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro on asennettu mutta ei käytössä. Ota se käyttöön Lisäosat-sivulla."
+
+#: includes/Admin/Page.php:568
+msgid "Open Plugins"
+msgstr "Avaa Lisäosat"
+
+#: includes/Admin/Page.php:573
+msgid "Download SmokyPost Pro"
+msgstr "Lataa SmokyPost Pro"
+
+#: includes/Admin/Page.php:574
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "Linkki toimii tunnin. Voit aina palata tänne hakemaan uuden."
+
+#: includes/Admin/Page.php:584 includes/Admin/Page.php:1204 includes/Api.php:127
+msgid "Something went wrong. Please try again."
+msgstr "Jokin meni pieleen. Yritä uudelleen."
+
+#: includes/Admin/Page.php:603
+msgid "Plans"
+msgstr "Tilaukset"
+
+#: includes/Admin/Page.php:608
+msgid "Sites"
+msgstr "Sivustot"
+
+#: includes/Admin/Page.php:608
+msgid "Items per day"
+msgstr "Sisältöjä päivässä"
+
+#: includes/Admin/Page.php:608
+msgid "Price"
+msgstr "Hinta"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:616
+#, php-format
+msgid "%s per year"
+msgstr "%s vuodessa"
+
+#: includes/Admin/Page.php:618
+msgid "Current plan"
+msgstr "Nykyinen tilaus"
+
+#: includes/Admin/Page.php:621
+msgid "Switch to this plan"
+msgstr "Vaihda tähän tilaukseen"
+
+#: includes/Admin/Page.php:621
+msgid "Upgrade"
+msgstr "Päivitä"
+
+#: includes/Admin/Page.php:626
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "Paddle käsittelee maksut turvallisesti. Hinnat ovat Yhdysvaltain dollareina, ja verot lisätään kassalla siellä, missä niitä sovelletaan."
+
+#: includes/Admin/Page.php:628
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "Tilauksen vaihto tulee voimaan heti. Näet tarkan summan ja vahvistat sen, ennen kuin mitään veloitetaan."
+
+#: includes/Admin/Page.php:630 includes/Admin/Page.php:714
+msgid "Manage subscription"
+msgstr "Hallinnoi tilausta"
+
+#: includes/Admin/Page.php:641
+msgid "Cancel and refund"
+msgstr "Peruuta ja palauta rahat"
+
+#: includes/Admin/Page.php:643
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "Hyvitys on mahdollinen 14 päivän kuluessa ensimmäisestä maksusta. Voit milloin tahansa lopettaa uusiutumisen kohdassa ”Hallinnoi tilausta”."
+
+#: includes/Admin/Page.php:644 includes/Admin/Page.php:655
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "Kysyttävää maksusta? Kirjoita osoitteeseen info@smokypost.com."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:650
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "Voit peruuttaa ja saada täyden hyvityksen %s asti."
+
+#: includes/Admin/Page.php:652
+msgid "Cancel and get a refund"
+msgstr "Peruuta ja hanki hyvitys"
+
+#: includes/Admin/Page.php:652
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "Peruutetaanko tilaus ja saadaanko täysi hyvitys? Kaikki maksamasi palautetaan kortille, jolla maksoit. Käytetyistä päivistä ei pidätetä mitään. Tilauksesi päättyy heti, ja tämä sivusto palaa Free-tilaukseen."
+
+#: includes/Admin/Page.php:654
+msgid "Yes, cancel and refund"
+msgstr "Kyllä, peruuta ja hyvitä"
+
+#: includes/Admin/Page.php:668 includes/Admin/Page.php:752
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/Admin/Page.php:669 includes/Admin/Page.php:753
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:670 includes/Admin/Page.php:754
+msgid "Agency"
+msgstr "Agency"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:679
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "Vaihda tilaukseen %s"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:685
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "Tänään kortiltasi, jolla maksoit, veloitetaan %1$s (%2$s)."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:688
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "Tänään kortiltasi, jolla maksoit, veloitetaan %s."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:693
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "Seuraava uusiutuminen pysyy ajankohdassa %s."
+
+#: includes/Admin/Page.php:696
+msgid "Nothing is charged today."
+msgstr "Tänään ei veloiteta mitään."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:700
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "Hintaero hyvitetään seuraavassa uusiutumisessa, %s."
+
+#: includes/Admin/Page.php:702
+msgid "The price difference is credited at your next renewal."
+msgstr "Hintaero hyvitetään seuraavassa uusiutumisessa."
+
+#: includes/Admin/Page.php:705
+msgid "Shall we continue?"
+msgstr "Jatketaanko?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:708
+#, php-format
+msgid "Yes, charge %s"
+msgstr "Kyllä, veloita %s"
+
+#: includes/Admin/Page.php:708
+msgid "Yes, switch plan"
+msgstr "Kyllä, vaihda tilaus"
+
+#: includes/Admin/Page.php:712
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "Haluatko maksaa toisella kortilla? Avaa ”Hallinnoi tilausta”, päivitä maksutapa ja vaihda sitten tilaus uudelleen."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:740
+#, php-format
+msgid "ending in %s"
+msgstr "päättyy numeroihin %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:743
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s, päättyy numeroihin %2$s"
+
+#: includes/Admin/Page.php:751
+msgid "Free"
+msgstr "Free"
+
+#: includes/Admin/Page.php:769
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "Jakaminen on keskeytetty, kunnes vahvistat sähköpostiosoitteesi."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:771
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "Vahvista sähköpostiosoitteesi. Jakaminen keskeytetään %d päivän kuluttua, jos et tee sitä."
+msgstr[1] "Vahvista sähköpostiosoitteesi. Jakaminen keskeytetään %d päivän kuluttua, jos et tee sitä."
+
+#: includes/Admin/Page.php:774
+msgid "Send the link again"
+msgstr "Lähetä linkki uudelleen"
+
+#: includes/Admin/Page.php:807
+msgid "Bluesky handle"
+msgstr "Bluesky-käyttäjätunnus"
+
+#: includes/Admin/Page.php:808
+msgid "App password"
+msgstr "Sovellussalasana"
+
+#: includes/Admin/Page.php:809
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "Käytä sovellussalasanaa, älä Bluesky-pääsalasanaasi. Sitä voivat käyttää vain tämänkaltaiset sovellukset, ja voit poistaa sen Blueskyssä milloin tahansa."
+
+#: includes/Admin/Page.php:810
+msgid "How do I get an app password?"
+msgstr "Miten saan sovellussalasanan?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:811
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "Avaa %s (tai Blueskyssä: Asetukset > Yksityisyys ja turvallisuus > Sovellussalasanat)."
+
+#: includes/Admin/Page.php:812
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "Napsauta ”Add App Password” ja nimeä se SmokyPostiksi."
+
+#: includes/Admin/Page.php:813
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Kopioi Blueskyn näyttämä salasana ja liitä se tähän."
+
+#: includes/Admin/Page.php:819
+msgid "Your Mastodon server"
+msgstr "Mastodon-palvelimesi"
+
+#: includes/Admin/Page.php:820
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "Palvelimen osoite, jolla tilisi on, esimerkiksi mastodon.social, tai koko nimesi muodossa @nimi@mastodon.social. Hyväksyt SmokyPostin kyseisellä palvelimella."
+
+#: includes/Admin/Page.php:859
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "Kirjautunut sisään. Valitse nyt tili, jolle tämä sivusto jakaa."
+
+#: includes/Admin/Page.php:861
+msgid "The sign-in was cancelled."
+msgstr "Kirjautuminen peruutettiin."
+
+#: includes/Admin/Page.php:862
+msgid "The sign-in did not work. Please try again."
+msgstr "Kirjautuminen epäonnistui. Yritä uudelleen."
+
+#: includes/Admin/Page.php:878
+msgid "Good to know:"
+msgstr "Hyvä tietää:"
+
+#: includes/Admin/Page.php:878
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost jakaa uudet kirjoitukset automaattisesti julkaistaessa, myös muiden lisäosien, tuontityökalujen tai REST API:n luomat. Voit ottaa automaattisen jakamisen käyttöön tai poistaa sen käytöstä kullekin palvelulle sen kortissa alla tai Asetuksissa."
+
+#: includes/Admin/Page.php:880
+msgid "Got it"
+msgstr "Selvä"
+
+#: includes/Admin/Page.php:880
+msgid "Open settings"
+msgstr "Avaa asetukset"
+
+#: includes/Admin/Page.php:892
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost on melkein valmis."
+
+#: includes/Admin/Page.php:892
+msgid "Connect this site"
+msgstr "Yhdistä tämä sivusto"
+
+#: includes/Admin/Page.php:905
+msgid "You are not allowed to do this."
+msgstr "Sinulla ei ole oikeutta tähän."
+
+#: includes/Admin/Page.php:951 includes/Admin/Page.php:1019
+msgid "Please enter a valid e-mail address."
+msgstr "Anna kelvollinen sähköpostiosoite."
+
+#: includes/Admin/Page.php:953
+msgid "Please enter your password."
+msgstr "Anna salasana."
+
+#: includes/Admin/Page.php:955
+msgid "Please use a password with at least 8 characters."
+msgstr "Käytä vähintään 8 merkin salasanaa."
+
+#: includes/Admin/Page.php:957
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "Hyväksy käyttöehdot ja tietosuojakäytäntö."
+
+#: includes/Admin/Page.php:980
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "Tilisi on valmis ja tämä sivusto on yhdistetty. Lähetimme sinulle sähköpostin osoitteesi vahvistamiseksi."
+
+#: includes/Admin/Page.php:996
+msgid "Signed in. This site is connected."
+msgstr "Kirjautunut sisään. Tämä sivusto on yhdistetty."
+
+#: includes/Admin/Page.php:1002
+msgid "Please enter your license key."
+msgstr "Anna lisenssiavain."
+
+#: includes/Admin/Page.php:1013
+msgid "License activated. This site is connected."
+msgstr "Lisenssi on aktivoitu. Tämä sivusto on yhdistetty."
+
+#: includes/Admin/Page.php:1022
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "Jos tälle osoitteelle on tili, lähetimme salasanan palautuslinkin."
+
+#: includes/Admin/Page.php:1030
+msgid "This site is disconnected from SmokyPost."
+msgstr "Tämän sivuston yhteys SmokyPostiin on katkaistu."
+
+#: includes/Admin/Page.php:1055
+msgid "Please choose valid dates."
+msgstr "Valitse kelvolliset päivämäärät."
+
+#: includes/Admin/Page.php:1059
+msgid "The first date must be before the last date."
+msgstr "Ensimmäisen päivämäärän täytyy olla ennen viimeistä."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1073
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "Historiasta tyhjennettiin %d merkintä."
+msgstr[1] "Historiasta tyhjennettiin %d merkintää."
+
+#: includes/Admin/Page.php:1073
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "Tyhjennettävää ei ollut. Yhä lähetettävät merkinnät jäävät luetteloon."
+
+#: includes/Admin/Page.php:1081
+msgid "We sent the confirmation link again."
+msgstr "Lähetimme vahvistuslinkin uudelleen."
+
+#: includes/Admin/Page.php:1131
+msgid "Connected. Now choose the account this site shares to."
+msgstr "Yhdistetty. Valitse nyt tili, jolle tämä sivusto jakaa."
+
+#: includes/Admin/Page.php:1166
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "Tämä tilauksen vaihto on vanhentunut. Valitse tilaus uudelleen."
+
+#: includes/Admin/Page.php:1178
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "Tilaustasi vaihdetaan. Voi kestää minuutin, ennen kuin se näkyy tässä."
+
+#: includes/Admin/Page.php:1195
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "Hyvitystä on pyydetty ja tilaus peruttu. Paddle palauttaa rahat kortille, jolla maksoit; se voi kestää muutaman päivän."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1217
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s on nyt yhdistetty palveluun %2$s."
+
+#: includes/Admin/Page.php:1233
+msgid "Settings saved."
+msgstr "Asetukset tallennettu."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1246
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "Automaattinen jakaminen palveluun %s on päällä."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1248
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "Automaattinen jakaminen palveluun %s on pois päältä."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "Ei jaettu"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "Jaa SmokyPostilla"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d sisältö asetettiin jonoon jaettavaksi."
+msgstr[1] "%d sisältöä asetettiin jonoon jaettavaksi."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d sisältöä ei voitu jakaa; katso SmokyPost-sarake."
+msgstr[1] "%d sisältöä ei voitu jakaa; katso SmokyPost-sarake."
+
+#: includes/Api.php:85
+msgid "This site is not connected to SmokyPost yet."
+msgstr "Tätä sivustoa ei ole vielä yhdistetty SmokyPostiin."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "Jaettava kuva"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "Valittu jaettavaksi"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "Valitse toinen kuva"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "Valitse kuva"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "Käytä automaattista valintaa"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "Tämän sisällön kuvat:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "Käytä tätä kuvaa"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "Sisällön päivittäminen ei jaa sitä uudelleen. Jaa se napsauttamalla ”Jaa nyt”."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "Kirjoituksen artikkelikuva"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "Sisällön ensimmäinen kuva (tällä sisällöllä ei ole artikkelikuvaa)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "SmokyPostin asetusten oletuskuva (tällä sisällöllä ei ole kuvaa)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram vaatii kuvan, eikä tällä sisällöllä ole sellaista. Lisää artikkelikuva tai kuva sisältöön, muuten sitä ei jaeta Instagramiin."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "Jaa ajankohtana (valinnainen)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "Muoto: %1$s, sivustosi aikaa (%2$s). Jätä tyhjäksi, jos haluat jakaa heti."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "Tämä ei näytä päivämäärältä ja kellonajalta. Käytä muotoa VVVV-KK-PP TT:MM, esimerkiksi 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "Ajasta"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "Peruuta ajastettu jako"
+
+#: includes/Editor.php:147 includes/Editor.php:478
+msgid "Delete shared posts"
+msgstr "Poista jaetut julkaisut"
+
+#: includes/Editor.php:148 includes/Editor.php:480
+msgid "Yes, delete"
+msgstr "Kyllä, poista"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "Tallenna sisältö ottaaksesi muutoksen käyttöön."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
+msgid "You are not allowed to share this item."
+msgstr "Sinulla ei ole oikeutta jakaa tätä sisältöä."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "Ei jaettavaa: valitse vähintään yksi yhdistetty palvelu."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "Lähetetään… Voit poistua tältä sivulta, jakaminen jatkuu taustalla."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "Ajastettu ajankohtaan %s. Voit poistua tältä sivulta."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "Tälle sisällölle ei ole ajastettu mitään."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "Ajastettu jako peruutettiin."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "Peruttavaa ei ole: se on jo lähetetty."
+
+#. translators: %s: platform names, for example "Facebook, Bluesky"
+#: includes/Editor.php:456
+#, php-format
+msgid "Delete the shared posts from %s? The item itself stays on your site."
+msgstr "Poistetaanko jaetut julkaisut palvelusta %s? Itse sisältö jää sivustollesi."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:459 includes/Editor.php:511
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "Palvelun %s julkaisuja ei voi poistaa täältä. Poista ne itse sovelluksessa."
+
+#: includes/Editor.php:493
+msgid "You are not allowed to change this item."
+msgstr "Sinulla ei ole oikeutta muuttaa tätä sisältöä."
+
+#: includes/Editor.php:499
+msgid "There is nothing to delete for this item."
+msgstr "Tälle sisällölle ei ole mitään poistettavaa."
+
+#: includes/Editor.php:508
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "Poistetaan… Voit poistua tältä sivulta, poistaminen jatkuu taustalla."
+
+#: includes/Editor.php:550
+msgid "Finished, but something failed. See below."
+msgstr "Valmis, mutta jokin epäonnistui. Katso alta."
+
+#: includes/Editor.php:550
+msgid "Done."
+msgstr "Valmis."
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "Joka 5. minuutti (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Ei jaettu Instagramiin: Instagram vaatii kuvan, eikä tällä sisällöllä ole sellaista. Lisää artikkelikuva tai kuva sisältöön."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "Ei jaettu: vaatii kuvan"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "Jaettu (poista itse sovelluksessa)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "Jaettu"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "Virhe: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "Virhe"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "Peruutettu"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "Poistetaan…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "Poistettu"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "Poisto epäonnistui: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "Poisto epäonnistui"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "Odottaa: päiväraja täyttyi, jaetaan keskiyön jälkeen"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "Odottaa: vahvista sähköpostiosoitteesi"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "Ajastettu ajankohtaan %s"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "Yritetään pian uudelleen"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "Jonossa"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "Yhteys on vanhentunut. Yhdistä uudelleen SmokyPostissa."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "Tälle palvelulle ei ole valittu sivua tai tiliä."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "Tätä sivustoa ei ole enää yhdistetty SmokyPostiin."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "SmokyPost-tilisi tai -lisenssisi ei ole aktiivinen."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "Tämä palvelu ei sisälly tilaukseesi."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "Palvelu ei sallinut julkaisua. Varmista, että olet yhä sivun ylläpitäjä, ja yhdistä uudelleen."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "Palvelu esti tämän julkaisun."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "Palvelu hylkäsi tämän julkaisun kaksoiskappaleena."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram vaatii kuvan. Lisää kirjoitukseen artikkelikuva."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "Palvelu ei voinut käyttää kuvaa. Kokeile JPEG- tai PNG-kuvaa, jonka leveys on vähintään 600 pikseliä."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "Kuvaa ei voitu lukea. Käytä JPEG-, PNG- tai WebP-kuvaa."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "Kuva on liian pieni. Käytä kuvaa, jonka leveys on vähintään 600 pikseliä."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost ei voinut ladata kuvaa sivustoltasi."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "Kuvaa ei voitu valmistella."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "Palvelu ei ollut käytettävissä. SmokyPost yritti useita kertoja."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "Palveluun ei saatu yhteyttä. SmokyPost yritti useita kertoja."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram ei hyväksynyt kuvaa ajoissa."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "Palvelu hylkäsi julkaisun."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "Tämän julkaisun tehnyt tili ei ole enää yhdistettynä. Poista julkaisu itse palvelussa."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "Tätä julkaisua ei voi poistaa automaattisesti. Poista se itse palvelussa."

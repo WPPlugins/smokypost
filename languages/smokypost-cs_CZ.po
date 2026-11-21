@@ -1,0 +1,1228 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: cs_CZ\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+#: assets/js/editor.js:159 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "Připojte své stránky, abyste mohli tento obsah sdílet."
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "Otevřít SmokyPost"
+
+#: assets/js/editor.js:178 includes/Admin/Page.php:75
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "Odesílání stále probíhá. Za několik minut se podívejte na kartu Historie."
+
+#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:106
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "S SmokyPost se nepodařilo spojit. Zkuste to znovu za několik minut."
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "Sdílet nyní na:"
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "Sdílet při zveřejnění na:"
+
+#: assets/js/editor.js:300
+msgid "reconnect needed"
+msgstr "je nutné znovu připojit"
+
+#: assets/js/editor.js:313 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "Vlastní zpráva (volitelné)"
+
+#: assets/js/editor.js:314
+msgid "Leave empty to use your template."
+msgstr "Nechte prázdné, chcete-li použít svou šablonu."
+
+#: assets/js/editor.js:333
+msgid "Shared to the ticked platforms when you publish."
+msgstr "Po zveřejnění se sdílí na zaškrtnutých platformách."
+
+#: assets/js/editor.js:336
+msgid "Shared automatically when it was published."
+msgstr "Při zveřejnění automaticky sdíleno."
+
+#: assets/js/editor.js:339 includes/Editor.php:232
+msgid "Share now"
+msgstr "Sdílet nyní"
+
+#: includes/Admin/Page.php:42 includes/Admin/Page.php:121
+msgid "Settings"
+msgstr "Nastavení"
+
+#: includes/Admin/Page.php:73 includes/Status.php:87
+msgid "Sending…"
+msgstr "Odesílání…"
+
+#: includes/Admin/Page.php:74 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "Mazání…"
+
+#: includes/Admin/Page.php:112
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "Je potřeba novější verze SmokyPost. Aktualizujte doplněk."
+
+#: includes/Admin/Page.php:120
+msgid "Platforms"
+msgstr "Platformy"
+
+#: includes/Admin/Page.php:122
+msgid "History"
+msgstr "Historie"
+
+#: includes/Admin/Page.php:123 includes/Admin/Page.php:496
+msgid "Account"
+msgstr "Účet"
+
+#: includes/Admin/Page.php:151
+msgid "Terms of Service"
+msgstr "Podmínky použití"
+
+#: includes/Admin/Page.php:152
+msgid "Privacy Policy"
+msgstr "Zásady ochrany osobních údajů"
+
+#: includes/Admin/Page.php:153
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "Sdílejte své příspěvky a stránky automaticky na sociálních sítích. Vytvořte si bezplatný účet nebo se přihlaste a připojte tento web."
+
+#: includes/Admin/Page.php:154
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "Při připojení tento web odešle službě SmokyPost (www.smokypost.com) svou adresu, verze WordPressu a PHP, jazyk a časové pásmo. Obsah každé položky, kterou sdílíte, se odešle v okamžiku sdílení."
+
+#: includes/Admin/Page.php:158
+msgid "Create a free account"
+msgstr "Vytvořit bezplatný účet"
+
+#: includes/Admin/Page.php:160 includes/Admin/Page.php:169 includes/Admin/Page.php:182
+msgid "E-mail"
+msgstr "E-mail"
+
+#: includes/Admin/Page.php:161
+msgid "Password (at least 8 characters)"
+msgstr "Heslo (alespoň 8 znaků)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:163
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "Souhlasím s dokumenty: %1$s a %2$s."
+
+#: includes/Admin/Page.php:164
+msgid "Create account and connect"
+msgstr "Vytvořit účet a připojit"
+
+#: includes/Admin/Page.php:167
+msgid "I already have an account"
+msgstr "Už mám účet"
+
+#: includes/Admin/Page.php:170
+msgid "Password"
+msgstr "Heslo"
+
+#: includes/Admin/Page.php:171
+msgid "Sign in and connect"
+msgstr "Přihlásit se a připojit"
+
+#: includes/Admin/Page.php:174
+msgid "Use a license key instead"
+msgstr "Použít místo toho licenční klíč"
+
+#: includes/Admin/Page.php:177
+msgid "Connect with license key"
+msgstr "Připojit pomocí licenčního klíče"
+
+#: includes/Admin/Page.php:180
+msgid "Forgot your password?"
+msgstr "Zapomněli jste heslo?"
+
+#: includes/Admin/Page.php:183
+msgid "Send reset link"
+msgstr "Odeslat odkaz pro obnovení"
+
+#: includes/Admin/Page.php:202
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "Připojte každou platformu a vyberte stránku nebo účet, na který bude tento web sdílet."
+
+#: includes/Admin/Page.php:217
+msgid "Not included in your plan."
+msgstr "Není součástí vašeho tarifu."
+
+#: includes/Admin/Page.php:221
+msgid "Temporarily unavailable. Please try again later."
+msgstr "Dočasně nedostupné. Zkuste to později."
+
+#: includes/Admin/Page.php:232
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "Platnost připojení vypršela. Připojte se znovu, abyste mohli sdílet dál."
+
+#: includes/Admin/Page.php:233
+msgid "Connect again"
+msgstr "Připojit znovu"
+
+#: includes/Admin/Page.php:236
+msgid "Change"
+msgstr "Změnit"
+
+#: includes/Admin/Page.php:238
+msgid "Remove"
+msgstr "Odebrat"
+
+#: includes/Admin/Page.php:242
+msgid "Not connected."
+msgstr "Nepřipojeno."
+
+#: includes/Admin/Page.php:244 includes/Admin/Page.php:336
+msgid "Connect"
+msgstr "Připojit"
+
+#: includes/Admin/Page.php:248
+msgid "Choose from your Facebook login"
+msgstr "Vyberte z vašeho přihlášení k Facebooku"
+
+#: includes/Admin/Page.php:272
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "Zveřejní váš text a odkaz na jedné z vašich stránek na Facebooku. Přihlašujete se přes Facebook."
+
+#: includes/Admin/Page.php:274
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Vyžaduje profesionální účet na Instagramu propojený se stránkou na Facebooku. Přihlašujete se přes Facebook."
+
+#: includes/Admin/Page.php:276
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "Zveřejní váš text a odkaz na jedné z vašich firemních stránek na LinkedInu. Přihlašujete se přes LinkedIn."
+
+#: includes/Admin/Page.php:278
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "Zveřejní váš text, hashtagy a kartu odkazu s obrázkem na vašem účtu Bluesky. Připojujete se pomocí uživatelského jména a hesla aplikace."
+
+#: includes/Admin/Page.php:280
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "Zveřejní váš text, hashtagy a odkaz na vašem účtu Mastodon na libovolném serveru Mastodon. SmokyPost povolíte na vlastním serveru."
+
+#: includes/Admin/Page.php:282
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "Zveřejní váš text a kartu odkazu na vašem profilu na Threads. Přihlašujete se přes Threads."
+
+#: includes/Admin/Page.php:284
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "Zveřejní váš text, štítky a kartu odkazu s obrázkem na jednom z vašich blogů na Tumblru. Přihlašujete se přes Tumblr."
+
+#: includes/Admin/Page.php:299
+msgid "Automatic sharing:"
+msgstr "Automatické sdílení:"
+
+#: includes/Admin/Page.php:299
+msgid "On"
+msgstr "Zapnuto"
+
+#: includes/Admin/Page.php:299
+msgid "Off"
+msgstr "Vypnuto"
+
+#: includes/Admin/Page.php:300
+msgid "Turn off"
+msgstr "Vypnout"
+
+#: includes/Admin/Page.php:300
+msgid "Turn on"
+msgstr "Zapnout"
+
+#: includes/Admin/Page.php:301
+msgid "New items are shared here when they are published."
+msgstr "Nové položky se sem sdílejí při zveřejnění."
+
+#: includes/Admin/Page.php:301
+msgid "Only shared when you click \"Share now\"."
+msgstr "Sdílí se, jen když kliknete na „Sdílet nyní“."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:317
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "Jste přihlášeni, ale nepodařilo se zobrazit vaše účty: %s"
+
+#: includes/Admin/Page.php:318
+msgid "Try again"
+msgstr "Zkusit znovu"
+
+#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:514 includes/Admin/Page.php:654 includes/Admin/Page.php:710 includes/Editor.php:149 includes/Editor.php:481
+msgid "Cancel"
+msgstr "Zrušit"
+
+#: includes/Admin/Page.php:323
+msgid "Connect your account first."
+msgstr "Nejprve připojte svůj účet."
+
+#: includes/Admin/Page.php:323
+msgid "Sign in first to see your pages."
+msgstr "Nejprve se přihlaste, aby se zobrazily vaše stránky."
+
+#: includes/Admin/Page.php:324
+msgid "No page or account with posting rights was found for this login."
+msgstr "Pro toto přihlášení nebyla nalezena žádná stránka ani účet, na který můžete zveřejňovat."
+
+#: includes/Admin/Page.php:326
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "Ujistěte se, že váš účet na Instagramu je profesionální a propojený s jednou z vašich stránek na Facebooku."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:350
+#, php-format
+msgid "(via %s)"
+msgstr "(přes %s)"
+
+#: includes/Admin/Page.php:355
+msgid "Use this account"
+msgstr "Použít tento účet"
+
+#: includes/Admin/Page.php:358
+msgid "Missing a page?"
+msgstr "Nevidíte správnou stránku?"
+
+#: includes/Admin/Page.php:359
+msgid "Sign in with another account"
+msgstr "Přihlásit se jiným účtem"
+
+#: includes/Admin/Page.php:372
+msgid "Content types"
+msgstr "Typy obsahu"
+
+#: includes/Admin/Page.php:376
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "Automaticky se sdílejí jen tyto typy a jen ony mají v editoru pole SmokyPost."
+
+#: includes/Admin/Page.php:378
+msgid "Automatic sharing"
+msgstr "Automatické sdílení"
+
+#: includes/Admin/Page.php:379
+msgid "Share new items automatically when they are published to:"
+msgstr "Automaticky sdílet nové položky při zveřejnění na:"
+
+#: includes/Admin/Page.php:381
+msgid "not connected"
+msgstr "nepřipojeno"
+
+#: includes/Admin/Page.php:384
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "Zrušením zaškrtnutí platformy přestanete na ni automaticky sdílet. Zrušením všech automatické sdílení vypnete. Kteroukoli položku můžete vždy sdílet sami tlačítkem „Sdílet nyní“ v editoru nebo v seznamu příspěvků a v editoru můžete u jednotlivé položky zrušit zaškrtnutí platformy."
+
+#: includes/Admin/Page.php:386
+msgid "Automatically created items"
+msgstr "Automaticky vytvořené položky"
+
+#: includes/Admin/Page.php:386
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "Sdílet i položky zveřejněné jinými doplňky, importéry, přes REST API nebo WP-CLI"
+
+#: includes/Admin/Page.php:387
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "Ve výchozím nastavení zapnuto. Položky vytvořené kódem (například autoblogem nebo importérem kanálů) se sdílejí na výše uvedených platformách. Vypněte, pokud chcete sdílet jen to, co zveřejníte v editoru."
+
+#: includes/Admin/Page.php:388
+msgid "Skip imported items older than"
+msgstr "Přeskakovat importované položky starší než"
+
+#: includes/Admin/Page.php:388
+msgid "hours"
+msgstr "hod."
+
+#: includes/Admin/Page.php:390
+msgid "Deleting items"
+msgstr "Mazání položek"
+
+#: includes/Admin/Page.php:390
+msgid "Delete the shared posts when the item is deleted"
+msgstr "Mazat sdílené příspěvky při smazání položky"
+
+#: includes/Admin/Page.php:391
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "Ve výchozím nastavení vypnuto. Když položku přesunete do koše nebo ji smažete, SmokyPost smaže také její příspěvky na Facebooku, LinkedInu, Bluesky, Mastodonu, Threads a Tumblru. Instagram nedovoluje jiným aplikacím mazat příspěvky, proto je musíte smazat v aplikaci Instagram. Obnovení položky z koše příspěvky na sociálních sítích neobnoví."
+
+#: includes/Admin/Page.php:393
+msgid "Message template"
+msgstr "Šablona zprávy"
+
+#: includes/Admin/Page.php:395
+msgid "Placeholders:"
+msgstr "Zástupné symboly:"
+
+#: includes/Admin/Page.php:395
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "Odkaz každá platforma přidá jako kartu náhledu; na Instagramu se přidá na konec textu."
+
+#: includes/Admin/Page.php:396
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "Převádět štítky příspěvku na hashtagy pro {hashtags}"
+
+#: includes/Admin/Page.php:398
+msgid "Default image"
+msgstr "Výchozí obrázek"
+
+#: includes/Admin/Page.php:399
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "Použije se, když položka nemá náhledový obrázek ani obrázek v obsahu. Instagram vždy vyžaduje obrázek."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:417
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "Sdílení za poslední %d den."
+msgstr[1] "Sdílení za poslední %d dny."
+msgstr[2] "Sdílení za posledních %d dní."
+
+#: includes/Admin/Page.php:429
+msgid "Date"
+msgstr "Datum"
+
+#: includes/Admin/Page.php:429
+msgid "Item"
+msgstr "Položka"
+
+#: includes/Admin/Page.php:429
+msgid "Result"
+msgstr "Výsledek"
+
+#: includes/Admin/Page.php:445
+msgid "Nothing shared yet."
+msgstr "Zatím nic nebylo sdíleno."
+
+#: includes/Admin/Page.php:454
+msgid "Clear history"
+msgstr "Vymazat historii"
+
+#: includes/Admin/Page.php:454
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "Vymazat historii pro určená data, nebo celou? To, co už bylo sdíleno, zůstává na vašich sociálních sítích. Vymazané záznamy se v tomto seznamu už nezobrazují."
+
+#: includes/Admin/Page.php:456
+msgid "From"
+msgstr "Od"
+
+#: includes/Admin/Page.php:458
+msgid "To"
+msgstr "Do"
+
+#: includes/Admin/Page.php:461
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "Nechte datum prázdné, chcete-li začít od prvního záznamu nebo skončit dnešním dnem."
+
+#: includes/Admin/Page.php:462
+msgid "Clear these dates"
+msgstr "Vymazat tato data"
+
+#: includes/Admin/Page.php:462
+msgid "Clear all history"
+msgstr "Vymazat celou historii"
+
+#: includes/Admin/Page.php:472 includes/Admin/Page.php:472
+msgid "Day"
+msgstr "Den"
+
+#: includes/Admin/Page.php:476 includes/Admin/Page.php:476
+msgid "Month"
+msgstr "Měsíc"
+
+#: includes/Admin/Page.php:480 includes/Admin/Page.php:480
+msgid "Year"
+msgstr "Rok"
+
+#: includes/Admin/Page.php:497 includes/Admin/Page.php:608
+msgid "Plan"
+msgstr "Tarif"
+
+#: includes/Admin/Page.php:498
+msgid "License key"
+msgstr "Licenční klíč"
+
+#: includes/Admin/Page.php:499
+msgid "Shared today"
+msgstr "Dnes sdíleno"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:502 includes/Admin/Page.php:504
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%1$d z %2$d položek"
+
+#: includes/Admin/Page.php:507
+msgid "This site"
+msgstr "Tento web"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site"
+msgstr "Odpojit tento web"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "Odpojit tento web od SmokyPost? Sdílení se zastaví, dokud se znovu nepřihlásíte."
+
+#: includes/Admin/Page.php:514
+msgid "Yes, disconnect"
+msgstr "Ano, odpojit"
+
+#: includes/Admin/Page.php:523
+msgid "How Pro works"
+msgstr "Jak funguje Pro"
+
+#: includes/Admin/Page.php:524
+msgid "Pay securely through Paddle."
+msgstr "Zaplaťte bezpečně přes Paddle."
+
+#: includes/Admin/Page.php:525
+msgid "Download SmokyPost Pro with the button below."
+msgstr "Stáhněte si SmokyPost Pro tlačítkem níže."
+
+#: includes/Admin/Page.php:525
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "Vraťte se na tuto stránku. Zobrazí se tlačítko „Stáhnout SmokyPost Pro“ a stejný odkaz vám pošleme e-mailem."
+
+#: includes/Admin/Page.php:526
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "Nainstalujte jej v části Doplňky > Přidat nový > Nahrát doplněk a aktivujte jej. Vaše licence se rozpozná automaticky, klíč zadávat nemusíte."
+
+#: includes/Admin/Page.php:527
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro je druhý doplněk, který funguje spolu se SmokyPost: nechte aktivní oba. Zabere to zhruba minutu. Plné vrácení peněz do 14 dnů od první platby."
+
+#: includes/Admin/Page.php:541
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "Vaše platba se zde zobrazuje déle než obvykle. Za několik minut stránku obnovte. Pokud je váš tarif po hodině stále Free, napište na info@smokypost.com."
+
+#: includes/Admin/Page.php:545
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "Platba byla přijata. Váš tarif se brzy aktivuje a tato stránka si to ověří sama."
+
+#: includes/Admin/Page.php:557
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:560
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s je nainstalován a aktivní."
+
+#: includes/Admin/Page.php:561
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "Jeho nastavení najdete v části SmokyPost > Pro a kalendář v části SmokyPost > Kalendář. Aktualizuje se sám."
+
+#: includes/Admin/Page.php:568
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro je nainstalován, ale není aktivní. Aktivujte jej na stránce Doplňky."
+
+#: includes/Admin/Page.php:568
+msgid "Open Plugins"
+msgstr "Otevřít Doplňky"
+
+#: includes/Admin/Page.php:573
+msgid "Download SmokyPost Pro"
+msgstr "Stáhnout SmokyPost Pro"
+
+#: includes/Admin/Page.php:574
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "Odkaz platí jednu hodinu. Kdykoli se sem můžete vrátit pro nový."
+
+#: includes/Admin/Page.php:584 includes/Admin/Page.php:1204 includes/Api.php:127
+msgid "Something went wrong. Please try again."
+msgstr "Něco se pokazilo. Zkuste to znovu."
+
+#: includes/Admin/Page.php:603
+msgid "Plans"
+msgstr "Tarify"
+
+#: includes/Admin/Page.php:608
+msgid "Sites"
+msgstr "Weby"
+
+#: includes/Admin/Page.php:608
+msgid "Items per day"
+msgstr "Položek za den"
+
+#: includes/Admin/Page.php:608
+msgid "Price"
+msgstr "Cena"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:616
+#, php-format
+msgid "%s per year"
+msgstr "%s ročně"
+
+#: includes/Admin/Page.php:618
+msgid "Current plan"
+msgstr "Aktuální tarif"
+
+#: includes/Admin/Page.php:621
+msgid "Switch to this plan"
+msgstr "Přejít na tento tarif"
+
+#: includes/Admin/Page.php:621
+msgid "Upgrade"
+msgstr "Upgradovat"
+
+#: includes/Admin/Page.php:626
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "Platby bezpečně zpracovává Paddle. Ceny jsou v amerických dolarech a daně se přičítají při placení tam, kde se uplatňují."
+
+#: includes/Admin/Page.php:628
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "Změna tarifu platí okamžitě. Přesnou částku uvidíte a potvrdíte dříve, než se cokoli strhne."
+
+#: includes/Admin/Page.php:630 includes/Admin/Page.php:714
+msgid "Manage subscription"
+msgstr "Spravovat předplatné"
+
+#: includes/Admin/Page.php:641
+msgid "Cancel and refund"
+msgstr "Zrušit a získat peníze zpět"
+
+#: includes/Admin/Page.php:643
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "Vrácení peněz je možné do 14 dnů od první platby. Obnovení můžete kdykoli zastavit v části „Spravovat předplatné“."
+
+#: includes/Admin/Page.php:644 includes/Admin/Page.php:655
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "Dotazy k platbě? Napište na info@smokypost.com."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:650
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "Můžete zrušit předplatné a získat plné vrácení peněz do %s."
+
+#: includes/Admin/Page.php:652
+msgid "Cancel and get a refund"
+msgstr "Zrušit a získat vrácení peněz"
+
+#: includes/Admin/Page.php:652
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "Zrušit předplatné a získat plné vrácení peněz? Vše, co jste zaplatili, se vrátí na kartu, kterou jste platili. Za využité dny se nic nestrhává. Váš tarif skončí okamžitě a tento web se vrátí na Free."
+
+#: includes/Admin/Page.php:654
+msgid "Yes, cancel and refund"
+msgstr "Ano, zrušit a vrátit peníze"
+
+#: includes/Admin/Page.php:668 includes/Admin/Page.php:752
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/Admin/Page.php:669 includes/Admin/Page.php:753
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:670 includes/Admin/Page.php:754
+msgid "Agency"
+msgstr "Agency"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:679
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "Přejít na %s"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:685
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "Dnes se z karty, kterou jste platili, strhne %1$s (%2$s)."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:688
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "Dnes se z karty, kterou jste platili, strhne %s."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:693
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "Další obnovení zůstává na %s."
+
+#: includes/Admin/Page.php:696
+msgid "Nothing is charged today."
+msgstr "Dnes se nic nestrhne."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:700
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "Rozdíl v ceně se připíše při dalším obnovení, %s."
+
+#: includes/Admin/Page.php:702
+msgid "The price difference is credited at your next renewal."
+msgstr "Rozdíl v ceně se připíše při dalším obnovení."
+
+#: includes/Admin/Page.php:705
+msgid "Shall we continue?"
+msgstr "Pokračovat?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:708
+#, php-format
+msgid "Yes, charge %s"
+msgstr "Ano, strhnout %s"
+
+#: includes/Admin/Page.php:708
+msgid "Yes, switch plan"
+msgstr "Ano, změnit tarif"
+
+#: includes/Admin/Page.php:712
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "Chcete platit jinou kartou? Otevřete „Spravovat předplatné“, aktualizujte platební metodu a pak tarif změňte znovu."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:740
+#, php-format
+msgid "ending in %s"
+msgstr "končící na %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:743
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s končící na %2$s"
+
+#: includes/Admin/Page.php:751
+msgid "Free"
+msgstr "Free"
+
+#: includes/Admin/Page.php:769
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "Sdílení je pozastaveno, dokud nepotvrdíte svou e-mailovou adresu."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:771
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "Potvrďte svou e-mailovou adresu. Sdílení se pozastaví za %d den, pokud to neuděláte."
+msgstr[1] "Potvrďte svou e-mailovou adresu. Sdílení se pozastaví za %d dny, pokud to neuděláte."
+msgstr[2] "Potvrďte svou e-mailovou adresu. Sdílení se pozastaví za %d dní, pokud to neuděláte."
+
+#: includes/Admin/Page.php:774
+msgid "Send the link again"
+msgstr "Odeslat odkaz znovu"
+
+#: includes/Admin/Page.php:807
+msgid "Bluesky handle"
+msgstr "Uživatelské jméno na Bluesky"
+
+#: includes/Admin/Page.php:808
+msgid "App password"
+msgstr "Heslo aplikace"
+
+#: includes/Admin/Page.php:809
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "Použijte heslo aplikace, ne své hlavní heslo k Bluesky. Mohou ho používat jen aplikace jako tato a můžete ho v Bluesky kdykoli smazat."
+
+#: includes/Admin/Page.php:810
+msgid "How do I get an app password?"
+msgstr "Jak získám heslo aplikace?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:811
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "Otevřete %s (nebo v Bluesky: Nastavení > Soukromí a zabezpečení > Hesla aplikací)."
+
+#: includes/Admin/Page.php:812
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "Klikněte na „Add App Password“ a pojmenujte ho SmokyPost."
+
+#: includes/Admin/Page.php:813
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Zkopírujte heslo, které Bluesky zobrazí, a vložte ho sem."
+
+#: includes/Admin/Page.php:819
+msgid "Your Mastodon server"
+msgstr "Váš server Mastodon"
+
+#: includes/Admin/Page.php:820
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "Adresa serveru, na kterém je váš účet, například mastodon.social, nebo vaše celé jméno ve tvaru @jmeno@mastodon.social. SmokyPost povolíte na tomto serveru."
+
+#: includes/Admin/Page.php:859
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "Jste přihlášeni. Nyní vyberte účet, na který bude tento web sdílet."
+
+#: includes/Admin/Page.php:861
+msgid "The sign-in was cancelled."
+msgstr "Přihlášení bylo zrušeno."
+
+#: includes/Admin/Page.php:862
+msgid "The sign-in did not work. Please try again."
+msgstr "Přihlášení se nezdařilo. Zkuste to znovu."
+
+#: includes/Admin/Page.php:878
+msgid "Good to know:"
+msgstr "Dobré vědět:"
+
+#: includes/Admin/Page.php:878
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost automaticky sdílí nové příspěvky při zveřejnění, včetně těch vytvořených jinými doplňky, importéry nebo přes REST API. Automatické sdílení můžete pro každou platformu zapnout či vypnout na její kartě níže nebo v Nastavení."
+
+#: includes/Admin/Page.php:880
+msgid "Got it"
+msgstr "Rozumím"
+
+#: includes/Admin/Page.php:880
+msgid "Open settings"
+msgstr "Otevřít nastavení"
+
+#: includes/Admin/Page.php:892
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost je téměř připraven."
+
+#: includes/Admin/Page.php:892
+msgid "Connect this site"
+msgstr "Připojit tento web"
+
+#: includes/Admin/Page.php:905
+msgid "You are not allowed to do this."
+msgstr "K této akci nemáte oprávnění."
+
+#: includes/Admin/Page.php:951 includes/Admin/Page.php:1019
+msgid "Please enter a valid e-mail address."
+msgstr "Zadejte platnou e-mailovou adresu."
+
+#: includes/Admin/Page.php:953
+msgid "Please enter your password."
+msgstr "Zadejte heslo."
+
+#: includes/Admin/Page.php:955
+msgid "Please use a password with at least 8 characters."
+msgstr "Použijte heslo o délce alespoň 8 znaků."
+
+#: includes/Admin/Page.php:957
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "Přijměte Podmínky použití a Zásady ochrany osobních údajů."
+
+#: includes/Admin/Page.php:980
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "Váš účet je připraven a tento web je připojen. Poslali jsme vám e-mail pro potvrzení adresy."
+
+#: includes/Admin/Page.php:996
+msgid "Signed in. This site is connected."
+msgstr "Jste přihlášeni. Tento web je připojen."
+
+#: includes/Admin/Page.php:1002
+msgid "Please enter your license key."
+msgstr "Zadejte licenční klíč."
+
+#: includes/Admin/Page.php:1013
+msgid "License activated. This site is connected."
+msgstr "Licence byla aktivována. Tento web je připojen."
+
+#: includes/Admin/Page.php:1022
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "Pokud pro tuto adresu existuje účet, poslali jsme odkaz pro obnovení hesla."
+
+#: includes/Admin/Page.php:1030
+msgid "This site is disconnected from SmokyPost."
+msgstr "Tento web byl odpojen od SmokyPost."
+
+#: includes/Admin/Page.php:1055
+msgid "Please choose valid dates."
+msgstr "Vyberte platná data."
+
+#: includes/Admin/Page.php:1059
+msgid "The first date must be before the last date."
+msgstr "První datum musí být dřívější než poslední."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1073
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "Z historie byla vymazána %d položka."
+msgstr[1] "Z historie byly vymazány %d položky."
+msgstr[2] "Z historie bylo vymazáno %d položek."
+
+#: includes/Admin/Page.php:1073
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "Nebylo co mazat. Záznamy, které se stále odesílají, zůstávají v seznamu."
+
+#: includes/Admin/Page.php:1081
+msgid "We sent the confirmation link again."
+msgstr "Potvrzovací odkaz jsme poslali znovu."
+
+#: includes/Admin/Page.php:1131
+msgid "Connected. Now choose the account this site shares to."
+msgstr "Připojeno. Nyní vyberte účet, na který bude tento web sdílet."
+
+#: includes/Admin/Page.php:1166
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "Platnost této změny tarifu vypršela. Vyberte tarif znovu."
+
+#: includes/Admin/Page.php:1178
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "Váš tarif se mění. Může trvat minutu, než se to zde zobrazí."
+
+#: includes/Admin/Page.php:1195
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "Vrácení peněz bylo požadováno a předplatné zrušeno. Paddle vrací peníze na kartu, kterou jste platili; může to trvat několik dní."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1217
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s je nyní připojeno k %2$s."
+
+#: includes/Admin/Page.php:1233
+msgid "Settings saved."
+msgstr "Nastavení uloženo."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1246
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "Automatické sdílení na %s je zapnuto."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1248
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "Automatické sdílení na %s je vypnuto."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "Nesdíleno"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "Sdílet přes SmokyPost"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d položka byla zařazena do fronty ke sdílení."
+msgstr[1] "%d položky byly zařazeny do fronty ke sdílení."
+msgstr[2] "%d položek bylo zařazeno do fronty ke sdílení."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d položku se nepodařilo sdílet; viz sloupec SmokyPost."
+msgstr[1] "%d položky se nepodařilo sdílet; viz sloupec SmokyPost."
+msgstr[2] "%d položek se nepodařilo sdílet; viz sloupec SmokyPost."
+
+#: includes/Api.php:85
+msgid "This site is not connected to SmokyPost yet."
+msgstr "Tento web ještě není připojen k SmokyPost."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "Obrázek ke sdílení"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "Vybráno ke sdílení"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "Vybrat jiný obrázek"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "Vybrat obrázek"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "Použít automatický výběr"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "Obrázky v této položce:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "Použít tento obrázek"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "Aktualizace položky ji znovu nesdílí. Chcete-li ji sdílet, klikněte na „Sdílet nyní“."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "Náhledový obrázek příspěvku"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "První obrázek v obsahu (tato položka nemá náhledový obrázek)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "Výchozí obrázek z nastavení SmokyPost (tato položka nemá obrázek)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram vyžaduje obrázek a tato položka žádný nemá. Přidejte náhledový obrázek nebo obrázek do obsahu, jinak se na Instagramu nesdílí."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "Sdílet v (volitelné)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "Formát: %1$s, v čase vašeho webu (%2$s). Nechte prázdné, chcete-li sdílet okamžitě."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "To nevypadá jako datum a čas. Použijte formát RRRR-MM-DD HH:MM, například 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "Naplánovat"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "Zrušit naplánované sdílení"
+
+#: includes/Editor.php:147 includes/Editor.php:478
+msgid "Delete shared posts"
+msgstr "Smazat sdílené příspěvky"
+
+#: includes/Editor.php:148 includes/Editor.php:480
+msgid "Yes, delete"
+msgstr "Ano, smazat"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "Uložte položku, aby se změna použila."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
+msgid "You are not allowed to share this item."
+msgstr "Nemáte oprávnění tuto položku sdílet."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "Není co sdílet: vyberte alespoň jednu připojenou platformu."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "Odesílání… Tuto stránku můžete opustit, sdílení pokračuje na pozadí."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "Naplánováno na %s. Tuto stránku můžete opustit."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "Pro tuto položku není nic naplánováno."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "Naplánované sdílení bylo zrušeno."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "Není co rušit: už bylo odesláno."
+
+#. translators: %s: platform names, for example "Facebook, Bluesky"
+#: includes/Editor.php:456
+#, php-format
+msgid "Delete the shared posts from %s? The item itself stays on your site."
+msgstr "Smazat sdílené příspěvky z platformy %s? Samotná položka zůstane na vašem webu."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:459 includes/Editor.php:511
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "Příspěvky na platformě %s odsud smazat nelze. Smažte je sami v aplikaci."
+
+#: includes/Editor.php:493
+msgid "You are not allowed to change this item."
+msgstr "Nemáte oprávnění tuto položku měnit."
+
+#: includes/Editor.php:499
+msgid "There is nothing to delete for this item."
+msgstr "Pro tuto položku není co mazat."
+
+#: includes/Editor.php:508
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "Mazání… Tuto stránku můžete opustit, mazání pokračuje na pozadí."
+
+#: includes/Editor.php:550
+msgid "Finished, but something failed. See below."
+msgstr "Dokončeno, ale něco se nezdařilo. Viz níže."
+
+#: includes/Editor.php:550
+msgid "Done."
+msgstr "Hotovo."
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "Každých 5 minut (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Nesdíleno na Instagramu: Instagram vyžaduje obrázek a tato položka žádný nemá. Přidejte náhledový obrázek nebo obrázek do obsahu."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "Nesdíleno: je potřeba obrázek"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "Sdíleno (smažte sami v aplikaci)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "Sdíleno"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "Chyba: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "Chyba"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "Zrušeno"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "Mazání…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "Smazáno"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "Smazání se nezdařilo: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "Smazání se nezdařilo"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "Čeká: dosažen denní limit, sdílí se po půlnoci"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "Čeká: potvrďte svou e-mailovou adresu"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "Naplánováno na %s"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "Brzy další pokus"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "Ve frontě"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "Platnost připojení vypršela. Připojte se znovu v SmokyPost."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "Pro tuto platformu není vybrána žádná stránka ani účet."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "Tento web už není připojen k SmokyPost."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "Váš účet nebo licence SmokyPost není aktivní."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "Tato platforma není součástí vašeho tarifu."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "Platforma zveřejnění nepovolila. Ověřte, že jste stále správcem stránky, a připojte se znovu."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "Platforma tento příspěvek zablokovala."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "Platforma tento příspěvek odmítla jako duplicitní."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram vyžaduje obrázek. Přidejte k příspěvku náhledový obrázek."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "Platforma nemohla obrázek použít. Zkuste obrázek JPEG nebo PNG široký alespoň 600 pixelů."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "Obrázek se nepodařilo přečíst. Použijte JPEG, PNG nebo WebP."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "Obrázek je příliš malý. Použijte obrázek široký alespoň 600 pixelů."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost nemohl stáhnout obrázek z vašeho webu."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "Obrázek se nepodařilo připravit."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "Platforma byla nedostupná. SmokyPost to zkusil několikrát."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "S platformou se nepodařilo spojit. SmokyPost to zkusil několikrát."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram obrázek včas nepřijal."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "Platforma příspěvek odmítla."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "Účet, který tento příspěvek zveřejnil, už není připojen. Smažte příspěvek sami na platformě."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "Tento příspěvek nelze smazat automaticky. Smažte jej sami na platformě."

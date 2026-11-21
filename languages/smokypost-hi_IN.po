@@ -1,0 +1,1223 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: hi_IN\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/editor.js:159 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "इस आइटम को साझा करने के लिए अपने पेज कनेक्ट करें।"
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "SmokyPost खोलें"
+
+#: assets/js/editor.js:178 includes/Admin/Page.php:75
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "अभी भेजा जा रहा है। कुछ मिनट बाद इतिहास टैब देखें।"
+
+#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:106
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "SmokyPost से कनेक्ट नहीं हो सका। कुछ मिनट बाद फिर कोशिश करें।"
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "अभी यहाँ साझा करें:"
+
+#: assets/js/editor.js:298 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "प्रकाशित होने पर यहाँ साझा करें:"
+
+#: assets/js/editor.js:300
+msgid "reconnect needed"
+msgstr "दोबारा कनेक्ट करना ज़रूरी है"
+
+#: assets/js/editor.js:313 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "कस्टम संदेश (वैकल्पिक)"
+
+#: assets/js/editor.js:314
+msgid "Leave empty to use your template."
+msgstr "अपना टेम्पलेट इस्तेमाल करने के लिए खाली छोड़ें।"
+
+#: assets/js/editor.js:333
+msgid "Shared to the ticked platforms when you publish."
+msgstr "प्रकाशित होने पर चुने गए प्लेटफ़ॉर्म पर साझा किया जाएगा।"
+
+#: assets/js/editor.js:336
+msgid "Shared automatically when it was published."
+msgstr "प्रकाशित होने पर अपने-आप साझा किया गया।"
+
+#: assets/js/editor.js:339 includes/Editor.php:232
+msgid "Share now"
+msgstr "अभी साझा करें"
+
+#: includes/Admin/Page.php:42 includes/Admin/Page.php:121
+msgid "Settings"
+msgstr "सेटिंग"
+
+#: includes/Admin/Page.php:73 includes/Status.php:87
+msgid "Sending…"
+msgstr "भेजा जा रहा है…"
+
+#: includes/Admin/Page.php:74 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "हटाया जा रहा है…"
+
+#: includes/Admin/Page.php:112
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "SmokyPost का नया संस्करण चाहिए। प्लगइन अपडेट करें।"
+
+#: includes/Admin/Page.php:120
+msgid "Platforms"
+msgstr "प्लेटफ़ॉर्म"
+
+#: includes/Admin/Page.php:122
+msgid "History"
+msgstr "इतिहास"
+
+#: includes/Admin/Page.php:123 includes/Admin/Page.php:496
+msgid "Account"
+msgstr "खाता"
+
+#: includes/Admin/Page.php:151
+msgid "Terms of Service"
+msgstr "सेवा की शर्तें"
+
+#: includes/Admin/Page.php:152
+msgid "Privacy Policy"
+msgstr "गोपनीयता नीति"
+
+#: includes/Admin/Page.php:153
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "अपनी पोस्ट और पेज सोशल मीडिया पर अपने-आप साझा करें। इस साइट को कनेक्ट करने के लिए मुफ़्त खाता बनाएँ या लॉग इन करें।"
+
+#: includes/Admin/Page.php:154
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "कनेक्ट करते समय यह साइट अपना पता, WordPress और PHP संस्करण, भाषा और टाइमज़ोन SmokyPost सेवा (www.smokypost.com) को भेजती है। आप जो भी आइटम साझा करते हैं, उसकी सामग्री साझा करने के समय भेजी जाती है।"
+
+#: includes/Admin/Page.php:158
+msgid "Create a free account"
+msgstr "मुफ़्त खाता बनाएँ"
+
+#: includes/Admin/Page.php:160 includes/Admin/Page.php:169 includes/Admin/Page.php:182
+msgid "E-mail"
+msgstr "ईमेल"
+
+#: includes/Admin/Page.php:161
+msgid "Password (at least 8 characters)"
+msgstr "पासवर्ड (कम से कम 8 अक्षर)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:163
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "मैं %1$s और %2$s से सहमत हूँ।"
+
+#: includes/Admin/Page.php:164
+msgid "Create account and connect"
+msgstr "खाता बनाएँ और कनेक्ट करें"
+
+#: includes/Admin/Page.php:167
+msgid "I already have an account"
+msgstr "मेरे पास पहले से खाता है"
+
+#: includes/Admin/Page.php:170
+msgid "Password"
+msgstr "पासवर्ड"
+
+#: includes/Admin/Page.php:171
+msgid "Sign in and connect"
+msgstr "लॉग इन करें और कनेक्ट करें"
+
+#: includes/Admin/Page.php:174
+msgid "Use a license key instead"
+msgstr "इसके बजाय लाइसेंस कुंजी इस्तेमाल करें"
+
+#: includes/Admin/Page.php:177
+msgid "Connect with license key"
+msgstr "लाइसेंस कुंजी से कनेक्ट करें"
+
+#: includes/Admin/Page.php:180
+msgid "Forgot your password?"
+msgstr "पासवर्ड भूल गए?"
+
+#: includes/Admin/Page.php:183
+msgid "Send reset link"
+msgstr "रीसेट लिंक भेजें"
+
+#: includes/Admin/Page.php:202
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "हर प्लेटफ़ॉर्म कनेक्ट करें और वह पेज या खाता चुनें जिस पर यह साइट साझा करेगी।"
+
+#: includes/Admin/Page.php:217
+msgid "Not included in your plan."
+msgstr "आपके प्लान में शामिल नहीं है।"
+
+#: includes/Admin/Page.php:221
+msgid "Temporarily unavailable. Please try again later."
+msgstr "अस्थायी रूप से उपलब्ध नहीं है। बाद में फिर कोशिश करें।"
+
+#: includes/Admin/Page.php:232
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "कनेक्शन की अवधि समाप्त हो गई है। साझा करना जारी रखने के लिए दोबारा कनेक्ट करें।"
+
+#: includes/Admin/Page.php:233
+msgid "Connect again"
+msgstr "दोबारा कनेक्ट करें"
+
+#: includes/Admin/Page.php:236
+msgid "Change"
+msgstr "बदलें"
+
+#: includes/Admin/Page.php:238
+msgid "Remove"
+msgstr "हटाएँ"
+
+#: includes/Admin/Page.php:242
+msgid "Not connected."
+msgstr "कनेक्ट नहीं है।"
+
+#: includes/Admin/Page.php:244 includes/Admin/Page.php:336
+msgid "Connect"
+msgstr "कनेक्ट करें"
+
+#: includes/Admin/Page.php:248
+msgid "Choose from your Facebook login"
+msgstr "अपने Facebook लॉगिन से चुनें"
+
+#: includes/Admin/Page.php:272
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "आपका टेक्स्ट और लिंक आपके किसी एक Facebook पेज पर पोस्ट करता है। आप Facebook से लॉग इन करते हैं।"
+
+#: includes/Admin/Page.php:274
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Facebook पेज से जुड़ा Instagram प्रोफ़ेशनल खाता चाहिए। आप Facebook से लॉग इन करते हैं।"
+
+#: includes/Admin/Page.php:276
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "आपका टेक्स्ट और लिंक आपके किसी एक LinkedIn कंपनी पेज पर पोस्ट करता है। आप LinkedIn से लॉग इन करते हैं।"
+
+#: includes/Admin/Page.php:278
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "आपके Bluesky खाते पर टेक्स्ट, हैशटैग और इमेज वाला लिंक कार्ड पोस्ट करता है। आप यूज़रनेम और ऐप पासवर्ड से कनेक्ट करते हैं।"
+
+#: includes/Admin/Page.php:280
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "किसी भी Mastodon सर्वर पर आपके Mastodon खाते में टेक्स्ट, हैशटैग और लिंक पोस्ट करता है। आप अपने सर्वर पर SmokyPost को अनुमति देते हैं।"
+
+#: includes/Admin/Page.php:282
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "आपकी Threads प्रोफ़ाइल पर टेक्स्ट और लिंक कार्ड पोस्ट करता है। आप Threads से लॉग इन करते हैं।"
+
+#: includes/Admin/Page.php:284
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "आपके किसी एक Tumblr ब्लॉग पर टेक्स्ट, टैग और इमेज वाला लिंक कार्ड पोस्ट करता है। आप Tumblr से लॉग इन करते हैं।"
+
+#: includes/Admin/Page.php:299
+msgid "Automatic sharing:"
+msgstr "अपने-आप साझा करना:"
+
+#: includes/Admin/Page.php:299
+msgid "On"
+msgstr "चालू"
+
+#: includes/Admin/Page.php:299
+msgid "Off"
+msgstr "बंद"
+
+#: includes/Admin/Page.php:300
+msgid "Turn off"
+msgstr "बंद करें"
+
+#: includes/Admin/Page.php:300
+msgid "Turn on"
+msgstr "चालू करें"
+
+#: includes/Admin/Page.php:301
+msgid "New items are shared here when they are published."
+msgstr "नए आइटम प्रकाशित होने पर यहाँ साझा किए जाते हैं।"
+
+#: includes/Admin/Page.php:301
+msgid "Only shared when you click \"Share now\"."
+msgstr "सिर्फ़ तब साझा होता है जब आप \"अभी साझा करें\" पर क्लिक करते हैं।"
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:317
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "आपने लॉग इन कर लिया, लेकिन आपके खाते नहीं दिखाए जा सके: %s"
+
+#: includes/Admin/Page.php:318
+msgid "Try again"
+msgstr "फिर कोशिश करें"
+
+#: includes/Admin/Page.php:318 includes/Admin/Page.php:356 includes/Admin/Page.php:462 includes/Admin/Page.php:514 includes/Admin/Page.php:654 includes/Admin/Page.php:710 includes/Editor.php:149 includes/Editor.php:481
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: includes/Admin/Page.php:323
+msgid "Connect your account first."
+msgstr "पहले अपना खाता कनेक्ट करें।"
+
+#: includes/Admin/Page.php:323
+msgid "Sign in first to see your pages."
+msgstr "अपने पेज देखने के लिए पहले लॉग इन करें।"
+
+#: includes/Admin/Page.php:324
+msgid "No page or account with posting rights was found for this login."
+msgstr "इस लॉगिन से पोस्ट करने लायक कोई पेज या खाता नहीं मिला।"
+
+#: includes/Admin/Page.php:326
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "पक्का करें कि आपका Instagram खाता प्रोफ़ेशनल है और आपके किसी Facebook पेज से जुड़ा है।"
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:350
+#, php-format
+msgid "(via %s)"
+msgstr "(%s के ज़रिए)"
+
+#: includes/Admin/Page.php:355
+msgid "Use this account"
+msgstr "यह खाता इस्तेमाल करें"
+
+#: includes/Admin/Page.php:358
+msgid "Missing a page?"
+msgstr "जो पेज चाहिए वह नहीं दिख रहा?"
+
+#: includes/Admin/Page.php:359
+msgid "Sign in with another account"
+msgstr "किसी दूसरे खाते से लॉग इन करें"
+
+#: includes/Admin/Page.php:372
+msgid "Content types"
+msgstr "सामग्री के प्रकार"
+
+#: includes/Admin/Page.php:376
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "सिर्फ़ यही प्रकार अपने-आप साझा होते हैं, और एडिटर में SmokyPost बॉक्स भी सिर्फ़ इन्हीं पर दिखता है।"
+
+#: includes/Admin/Page.php:378
+msgid "Automatic sharing"
+msgstr "अपने-आप साझा करना"
+
+#: includes/Admin/Page.php:379
+msgid "Share new items automatically when they are published to:"
+msgstr "नए आइटम प्रकाशित होने पर अपने-आप यहाँ साझा करें:"
+
+#: includes/Admin/Page.php:381
+msgid "not connected"
+msgstr "कनेक्ट नहीं है"
+
+#: includes/Admin/Page.php:384
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "किसी प्लेटफ़ॉर्म पर अपने-आप साझा करना रोकने के लिए उसका चयन हटाएँ। सबका चयन हटाने पर अपने-आप साझा करना बंद हो जाता है। आप एडिटर या पोस्ट सूची में \"अभी साझा करें\" बटन से किसी भी आइटम को खुद साझा कर सकते हैं, और एडिटर में किसी एक आइटम के लिए प्लेटफ़ॉर्म का चयन भी हटा सकते हैं।"
+
+#: includes/Admin/Page.php:386
+msgid "Automatically created items"
+msgstr "अपने-आप बने आइटम"
+
+#: includes/Admin/Page.php:386
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "दूसरे प्लगइन, इम्पोर्ट टूल, REST API या WP-CLI से प्रकाशित आइटम भी साझा करें"
+
+#: includes/Admin/Page.php:387
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "डिफ़ॉल्ट रूप से चालू है। कोड से बने आइटम (जैसे ऑटो ब्लॉग या फ़ीड इम्पोर्ट टूल) ऊपर के प्लेटफ़ॉर्म पर साझा किए जाते हैं। अगर आप सिर्फ़ एडिटर में प्रकाशित आइटम साझा करना चाहते हैं तो इसे बंद करें।"
+
+#: includes/Admin/Page.php:388
+msgid "Skip imported items older than"
+msgstr "इससे पुराने इम्पोर्ट किए आइटम छोड़ें:"
+
+#: includes/Admin/Page.php:388
+msgid "hours"
+msgstr "घंटे"
+
+#: includes/Admin/Page.php:390
+msgid "Deleting items"
+msgstr "आइटम हटाना"
+
+#: includes/Admin/Page.php:390
+msgid "Delete the shared posts when the item is deleted"
+msgstr "आइटम हटाए जाने पर साझा की गई पोस्ट भी हटाएँ"
+
+#: includes/Admin/Page.php:391
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "डिफ़ॉल्ट रूप से बंद है। जब आप किसी आइटम को ट्रैश में भेजते हैं या हटाते हैं, तो SmokyPost Facebook, LinkedIn, Bluesky, Mastodon, Threads और Tumblr पर उसकी पोस्ट भी हटा देता है। Instagram दूसरे ऐप को पोस्ट हटाने की अनुमति नहीं देता, इसलिए आपको उन्हें Instagram ऐप में खुद हटाना होगा। ट्रैश से किसी आइटम को वापस लाने पर सोशल मीडिया की पोस्ट वापस नहीं आतीं।"
+
+#: includes/Admin/Page.php:393
+msgid "Message template"
+msgstr "संदेश टेम्पलेट"
+
+#: includes/Admin/Page.php:395
+msgid "Placeholders:"
+msgstr "प्लेसहोल्डर:"
+
+#: includes/Admin/Page.php:395
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "हर प्लेटफ़ॉर्म लिंक को प्रीव्यू कार्ड के रूप में जोड़ता है; Instagram पर लिंक टेक्स्ट के अंत में जुड़ता है।"
+
+#: includes/Admin/Page.php:396
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "पोस्ट के टैग को {hashtags} के लिए हैशटैग में बदलें"
+
+#: includes/Admin/Page.php:398
+msgid "Default image"
+msgstr "डिफ़ॉल्ट इमेज"
+
+#: includes/Admin/Page.php:399
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "तब इस्तेमाल होती है जब आइटम में न फ़ीचर्ड इमेज हो और न सामग्री में कोई इमेज। Instagram को हमेशा इमेज चाहिए।"
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:417
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "पिछले %d दिन में साझा किए गए आइटम।"
+msgstr[1] "पिछले %d दिनों में साझा किए गए आइटम।"
+
+#: includes/Admin/Page.php:429
+msgid "Date"
+msgstr "तारीख़"
+
+#: includes/Admin/Page.php:429
+msgid "Item"
+msgstr "आइटम"
+
+#: includes/Admin/Page.php:429
+msgid "Result"
+msgstr "नतीजा"
+
+#: includes/Admin/Page.php:445
+msgid "Nothing shared yet."
+msgstr "अभी तक कुछ भी साझा नहीं किया गया।"
+
+#: includes/Admin/Page.php:454
+msgid "Clear history"
+msgstr "इतिहास साफ़ करें"
+
+#: includes/Admin/Page.php:454
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "कुछ तारीख़ों का इतिहास साफ़ करें या पूरा? जो पहले ही साझा हो चुका है वह आपके सोशल मीडिया पर बना रहता है। साफ़ की गई प्रविष्टियाँ इस सूची में नहीं दिखेंगी।"
+
+#: includes/Admin/Page.php:456
+msgid "From"
+msgstr "से"
+
+#: includes/Admin/Page.php:458
+msgid "To"
+msgstr "तक"
+
+#: includes/Admin/Page.php:461
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "पहली प्रविष्टि से शुरू करने या आज पर खत्म करने के लिए तारीख़ खाली छोड़ें।"
+
+#: includes/Admin/Page.php:462
+msgid "Clear these dates"
+msgstr "ये तारीख़ें साफ़ करें"
+
+#: includes/Admin/Page.php:462
+msgid "Clear all history"
+msgstr "पूरा इतिहास साफ़ करें"
+
+#: includes/Admin/Page.php:472 includes/Admin/Page.php:472
+msgid "Day"
+msgstr "दिन"
+
+#: includes/Admin/Page.php:476 includes/Admin/Page.php:476
+msgid "Month"
+msgstr "महीना"
+
+#: includes/Admin/Page.php:480 includes/Admin/Page.php:480
+msgid "Year"
+msgstr "साल"
+
+#: includes/Admin/Page.php:497 includes/Admin/Page.php:608
+msgid "Plan"
+msgstr "प्लान"
+
+#: includes/Admin/Page.php:498
+msgid "License key"
+msgstr "लाइसेंस कुंजी"
+
+#: includes/Admin/Page.php:499
+msgid "Shared today"
+msgstr "आज साझा किए गए"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:502 includes/Admin/Page.php:504
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%2$d में से %1$d आइटम"
+
+#: includes/Admin/Page.php:507
+msgid "This site"
+msgstr "यह साइट"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site"
+msgstr "इस साइट को डिस्कनेक्ट करें"
+
+#: includes/Admin/Page.php:512
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "इस साइट को SmokyPost से डिस्कनेक्ट करें? दोबारा लॉग इन करने तक साझा करना रुक जाएगा।"
+
+#: includes/Admin/Page.php:514
+msgid "Yes, disconnect"
+msgstr "हाँ, डिस्कनेक्ट करें"
+
+#: includes/Admin/Page.php:523
+msgid "How Pro works"
+msgstr "Pro कैसे काम करता है"
+
+#: includes/Admin/Page.php:524
+msgid "Pay securely through Paddle."
+msgstr "Paddle के ज़रिए सुरक्षित रूप से भुगतान करें।"
+
+#: includes/Admin/Page.php:525
+msgid "Download SmokyPost Pro with the button below."
+msgstr "नीचे दिए बटन से SmokyPost Pro डाउनलोड करें।"
+
+#: includes/Admin/Page.php:525
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "इस पेज पर वापस आएँ। \"SmokyPost Pro डाउनलोड करें\" बटन दिखेगा, और हम वही लिंक ईमेल से भी भेजते हैं।"
+
+#: includes/Admin/Page.php:526
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "प्लगइन > नया जोड़ें > प्लगइन अपलोड करें से इंस्टॉल करें और सक्रिय करें। आपका लाइसेंस अपने-आप पहचान लिया जाता है, इसलिए कुंजी डालने की ज़रूरत नहीं।"
+
+#: includes/Admin/Page.php:527
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro दूसरा प्लगइन है जो SmokyPost के साथ काम करता है: दोनों को सक्रिय रखें। इसमें करीब एक मिनट लगता है। पहले भुगतान के 14 दिन के भीतर पूरा रिफ़ंड।"
+
+#: includes/Admin/Page.php:541
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "आपके भुगतान को यहाँ दिखने में सामान्य से ज़्यादा समय लग रहा है। कुछ मिनट बाद पेज रीफ़्रेश करें। अगर एक घंटे बाद भी प्लान Free ही रहे, तो हमें info@smokypost.com पर लिखें।"
+
+#: includes/Admin/Page.php:545
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "भुगतान मिल गया। आपका प्लान जल्द ही सक्रिय होगा, और यह पेज खुद जाँच करता है।"
+
+#: includes/Admin/Page.php:557
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:560
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s इंस्टॉल और सक्रिय हो गया है।"
+
+#: includes/Admin/Page.php:561
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "इसकी सेटिंग SmokyPost > Pro में हैं, और कैलेंडर SmokyPost > कैलेंडर में। यह अपने-आप अपडेट होता है।"
+
+#: includes/Admin/Page.php:568
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro इंस्टॉल हो गया है लेकिन सक्रिय नहीं है। इसे प्लगइन पेज पर सक्रिय करें।"
+
+#: includes/Admin/Page.php:568
+msgid "Open Plugins"
+msgstr "प्लगइन खोलें"
+
+#: includes/Admin/Page.php:573
+msgid "Download SmokyPost Pro"
+msgstr "SmokyPost Pro डाउनलोड करें"
+
+#: includes/Admin/Page.php:574
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "लिंक एक घंटे के लिए मान्य है। नया लिंक पाने के लिए आप कभी भी यहाँ वापस आ सकते हैं।"
+
+#: includes/Admin/Page.php:584 includes/Admin/Page.php:1204 includes/Api.php:127
+msgid "Something went wrong. Please try again."
+msgstr "कुछ गड़बड़ हो गई। फिर कोशिश करें।"
+
+#: includes/Admin/Page.php:603
+msgid "Plans"
+msgstr "प्लान"
+
+#: includes/Admin/Page.php:608
+msgid "Sites"
+msgstr "साइट"
+
+#: includes/Admin/Page.php:608
+msgid "Items per day"
+msgstr "प्रतिदिन आइटम"
+
+#: includes/Admin/Page.php:608
+msgid "Price"
+msgstr "कीमत"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:616
+#, php-format
+msgid "%s per year"
+msgstr "%s प्रति वर्ष"
+
+#: includes/Admin/Page.php:618
+msgid "Current plan"
+msgstr "मौजूदा प्लान"
+
+#: includes/Admin/Page.php:621
+msgid "Switch to this plan"
+msgstr "इस प्लान पर जाएँ"
+
+#: includes/Admin/Page.php:621
+msgid "Upgrade"
+msgstr "अपग्रेड करें"
+
+#: includes/Admin/Page.php:626
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "भुगतान Paddle द्वारा सुरक्षित रूप से प्रोसेस किए जाते हैं। कीमतें अमेरिकी डॉलर में हैं, और जहाँ लागू हो वहाँ चेकआउट पर कर जुड़ता है।"
+
+#: includes/Admin/Page.php:628
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "प्लान बदलना तुरंत लागू होता है। कुछ भी चार्ज होने से पहले आप सटीक राशि देखेंगे और उसे मंज़ूर करेंगे।"
+
+#: includes/Admin/Page.php:630 includes/Admin/Page.php:714
+msgid "Manage subscription"
+msgstr "सदस्यता प्रबंधित करें"
+
+#: includes/Admin/Page.php:641
+msgid "Cancel and refund"
+msgstr "रद्द करें और रिफ़ंड पाएँ"
+
+#: includes/Admin/Page.php:643
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "पहले भुगतान के 14 दिन के भीतर रिफ़ंड मिल सकता है। आप कभी भी \"सदस्यता प्रबंधित करें\" में नवीनीकरण रोक सकते हैं।"
+
+#: includes/Admin/Page.php:644 includes/Admin/Page.php:655
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "बिलिंग के बारे में सवाल? हमें info@smokypost.com पर लिखें।"
+
+#. translators: %s: date
+#: includes/Admin/Page.php:650
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "आप %s तक रद्द करके पूरा रिफ़ंड पा सकते हैं।"
+
+#: includes/Admin/Page.php:652
+msgid "Cancel and get a refund"
+msgstr "रद्द करें और रिफ़ंड पाएँ"
+
+#: includes/Admin/Page.php:652
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "सदस्यता रद्द करके पूरा रिफ़ंड लें? आपने जो भी भुगतान किया है वह पूरा उसी कार्ड पर लौटाया जाएगा जिससे भुगतान हुआ था। इस्तेमाल किए गए दिनों की कोई कटौती नहीं होगी। आपका प्लान तुरंत खत्म हो जाएगा और यह साइट Free पर लौट जाएगी।"
+
+#: includes/Admin/Page.php:654
+msgid "Yes, cancel and refund"
+msgstr "हाँ, रद्द करें और रिफ़ंड दें"
+
+#: includes/Admin/Page.php:668 includes/Admin/Page.php:752
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/Admin/Page.php:669 includes/Admin/Page.php:753
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:670 includes/Admin/Page.php:754
+msgid "Agency"
+msgstr "Agency"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:679
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "%s पर जाएँ"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:685
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "आज %1$s (%2$s) उसी कार्ड पर चार्ज किया जाएगा जिससे आपने भुगतान किया था।"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:688
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "आज %s उसी कार्ड पर चार्ज किया जाएगा जिससे आपने भुगतान किया था।"
+
+#. translators: %s: date
+#: includes/Admin/Page.php:693
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "अगला नवीनीकरण %s को ही रहेगा।"
+
+#: includes/Admin/Page.php:696
+msgid "Nothing is charged today."
+msgstr "आज कुछ भी चार्ज नहीं होगा।"
+
+#. translators: %s: date
+#: includes/Admin/Page.php:700
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "कीमत का अंतर अगले नवीनीकरण, %s, पर जुड़ेगा।"
+
+#: includes/Admin/Page.php:702
+msgid "The price difference is credited at your next renewal."
+msgstr "कीमत का अंतर अगले नवीनीकरण पर जुड़ेगा।"
+
+#: includes/Admin/Page.php:705
+msgid "Shall we continue?"
+msgstr "जारी रखें?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:708
+#, php-format
+msgid "Yes, charge %s"
+msgstr "हाँ, %s चार्ज करें"
+
+#: includes/Admin/Page.php:708
+msgid "Yes, switch plan"
+msgstr "हाँ, प्लान बदलें"
+
+#: includes/Admin/Page.php:712
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "किसी दूसरे कार्ड से भुगतान करना चाहते हैं? \"सदस्यता प्रबंधित करें\" खोलें, भुगतान का तरीका अपडेट करें और फिर प्लान दोबारा बदलें।"
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:740
+#, php-format
+msgid "ending in %s"
+msgstr "अंतिम अंक %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:743
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s, अंतिम अंक %2$s"
+
+#: includes/Admin/Page.php:751
+msgid "Free"
+msgstr "Free"
+
+#: includes/Admin/Page.php:769
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "आपके ईमेल पते की पुष्टि होने तक साझा करना रुका हुआ है।"
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:771
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "अपने ईमेल पते की पुष्टि करें। ऐसा न करने पर %d दिन में साझा करना रुक जाएगा।"
+msgstr[1] "अपने ईमेल पते की पुष्टि करें। ऐसा न करने पर %d दिनों में साझा करना रुक जाएगा।"
+
+#: includes/Admin/Page.php:774
+msgid "Send the link again"
+msgstr "लिंक दोबारा भेजें"
+
+#: includes/Admin/Page.php:807
+msgid "Bluesky handle"
+msgstr "Bluesky यूज़रनेम"
+
+#: includes/Admin/Page.php:808
+msgid "App password"
+msgstr "ऐप पासवर्ड"
+
+#: includes/Admin/Page.php:809
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "ऐप पासवर्ड इस्तेमाल करें, अपना मुख्य Bluesky पासवर्ड नहीं। इसे सिर्फ़ इस जैसे ऐप इस्तेमाल कर सकते हैं, और आप इसे Bluesky में कभी भी हटा सकते हैं।"
+
+#: includes/Admin/Page.php:810
+msgid "How do I get an app password?"
+msgstr "ऐप पासवर्ड कैसे मिलेगा?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:811
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "%s खोलें (या Bluesky में: सेटिंग > गोपनीयता और सुरक्षा > ऐप पासवर्ड)।"
+
+#: includes/Admin/Page.php:812
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "\"Add App Password\" पर क्लिक करें और उसका नाम SmokyPost रखें।"
+
+#: includes/Admin/Page.php:813
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Bluesky जो पासवर्ड दिखाए उसे कॉपी करके यहाँ चिपकाएँ।"
+
+#: includes/Admin/Page.php:819
+msgid "Your Mastodon server"
+msgstr "आपका Mastodon सर्वर"
+
+#: includes/Admin/Page.php:820
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "उस सर्वर का पता जहाँ आपका खाता है, जैसे mastodon.social, या @नाम@mastodon.social रूप में आपका पूरा नाम। आप उसी सर्वर पर SmokyPost को अनुमति देंगे।"
+
+#: includes/Admin/Page.php:859
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "आपने लॉग इन कर लिया। अब वह खाता चुनें जिस पर यह साइट साझा करेगी।"
+
+#: includes/Admin/Page.php:861
+msgid "The sign-in was cancelled."
+msgstr "लॉगिन रद्द कर दिया गया।"
+
+#: includes/Admin/Page.php:862
+msgid "The sign-in did not work. Please try again."
+msgstr "लॉगिन विफल रहा। फिर कोशिश करें।"
+
+#: includes/Admin/Page.php:878
+msgid "Good to know:"
+msgstr "जानने लायक बातें:"
+
+#: includes/Admin/Page.php:878
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost नई पोस्ट प्रकाशित होते ही उन्हें अपने-आप साझा करता है, उनमें वे भी शामिल हैं जो दूसरे प्लगइन, इम्पोर्ट टूल या REST API से बनी हों। आप नीचे हर प्लेटफ़ॉर्म के कार्ड में या सेटिंग में प्लेटफ़ॉर्म के हिसाब से अपने-आप साझा करना चालू या बंद कर सकते हैं।"
+
+#: includes/Admin/Page.php:880
+msgid "Got it"
+msgstr "समझ गया"
+
+#: includes/Admin/Page.php:880
+msgid "Open settings"
+msgstr "सेटिंग खोलें"
+
+#: includes/Admin/Page.php:892
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost लगभग तैयार है।"
+
+#: includes/Admin/Page.php:892
+msgid "Connect this site"
+msgstr "इस साइट को कनेक्ट करें"
+
+#: includes/Admin/Page.php:905
+msgid "You are not allowed to do this."
+msgstr "आपको यह कार्रवाई करने की अनुमति नहीं है।"
+
+#: includes/Admin/Page.php:951 includes/Admin/Page.php:1019
+msgid "Please enter a valid e-mail address."
+msgstr "मान्य ईमेल पता दर्ज करें।"
+
+#: includes/Admin/Page.php:953
+msgid "Please enter your password."
+msgstr "अपना पासवर्ड दर्ज करें।"
+
+#: includes/Admin/Page.php:955
+msgid "Please use a password with at least 8 characters."
+msgstr "कम से कम 8 अक्षर का पासवर्ड इस्तेमाल करें।"
+
+#: includes/Admin/Page.php:957
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "सेवा की शर्तों और गोपनीयता नीति से सहमत हों।"
+
+#: includes/Admin/Page.php:980
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "आपका खाता तैयार है और यह साइट कनेक्ट हो गई है। आपके पते की पुष्टि के लिए हमने ईमेल भेजा है।"
+
+#: includes/Admin/Page.php:996
+msgid "Signed in. This site is connected."
+msgstr "आपने लॉग इन कर लिया। यह साइट कनेक्ट हो गई है।"
+
+#: includes/Admin/Page.php:1002
+msgid "Please enter your license key."
+msgstr "अपनी लाइसेंस कुंजी दर्ज करें।"
+
+#: includes/Admin/Page.php:1013
+msgid "License activated. This site is connected."
+msgstr "लाइसेंस सक्रिय हो गया। यह साइट कनेक्ट हो गई है।"
+
+#: includes/Admin/Page.php:1022
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "अगर उस पते से कोई खाता है, तो हमने पासवर्ड रीसेट लिंक भेज दिया है।"
+
+#: includes/Admin/Page.php:1030
+msgid "This site is disconnected from SmokyPost."
+msgstr "यह साइट SmokyPost से डिस्कनेक्ट कर दी गई है।"
+
+#: includes/Admin/Page.php:1055
+msgid "Please choose valid dates."
+msgstr "मान्य तारीख़ें चुनें।"
+
+#: includes/Admin/Page.php:1059
+msgid "The first date must be before the last date."
+msgstr "शुरू की तारीख़ अंतिम तारीख़ से पहले होनी चाहिए।"
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1073
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "इतिहास से %d प्रविष्टि साफ़ की गई।"
+msgstr[1] "इतिहास से %d प्रविष्टियाँ साफ़ की गईं।"
+
+#: includes/Admin/Page.php:1073
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "साफ़ करने के लिए कुछ नहीं था। जो प्रविष्टियाँ अभी भेजी जा रही हैं वे सूची में बनी रहती हैं।"
+
+#: includes/Admin/Page.php:1081
+msgid "We sent the confirmation link again."
+msgstr "हमने पुष्टि लिंक दोबारा भेज दिया है।"
+
+#: includes/Admin/Page.php:1131
+msgid "Connected. Now choose the account this site shares to."
+msgstr "कनेक्ट हो गया। अब वह खाता चुनें जिस पर यह साइट साझा करेगी।"
+
+#: includes/Admin/Page.php:1166
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "प्लान का यह बदलाव समाप्त हो गया है। प्लान फिर से चुनें।"
+
+#: includes/Admin/Page.php:1178
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "आपका प्लान बदला जा रहा है। यहाँ दिखने में एक मिनट लग सकता है।"
+
+#: includes/Admin/Page.php:1195
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "रिफ़ंड का अनुरोध किया गया और सदस्यता रद्द हो गई। Paddle पैसे उसी कार्ड पर लौटाता है जिससे आपने भुगतान किया था; इसमें कुछ दिन लग सकते हैं।"
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1217
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s अब %2$s से जुड़ गया है।"
+
+#: includes/Admin/Page.php:1233
+msgid "Settings saved."
+msgstr "सेटिंग सहेज ली गईं।"
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1246
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "%s पर अपने-आप साझा करना चालू है।"
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1248
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "%s पर अपने-आप साझा करना बंद है।"
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "साझा नहीं किया गया"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "SmokyPost से साझा करें"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d आइटम साझा करने की कतार में जोड़ा गया।"
+msgstr[1] "%d आइटम साझा करने की कतार में जोड़े गए।"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d आइटम साझा नहीं हो सका; SmokyPost कॉलम देखें।"
+msgstr[1] "%d आइटम साझा नहीं हो सके; SmokyPost कॉलम देखें।"
+
+#: includes/Api.php:85
+msgid "This site is not connected to SmokyPost yet."
+msgstr "यह साइट अभी SmokyPost से कनेक्ट नहीं है।"
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "साझा करने के लिए इमेज"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "साझा करने के लिए चुनी गई"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "दूसरी इमेज चुनें"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "इमेज चुनें"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "स्वचालित चयन इस्तेमाल करें"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "इस आइटम की इमेज:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "यह इमेज इस्तेमाल करें"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "आइटम अपडेट करने से वह दोबारा साझा नहीं होता। साझा करने के लिए \"अभी साझा करें\" पर क्लिक करें।"
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "पोस्ट की फ़ीचर्ड इमेज"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "सामग्री की पहली इमेज (इस आइटम में फ़ीचर्ड इमेज नहीं है)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "SmokyPost सेटिंग की डिफ़ॉल्ट इमेज (इस आइटम में कोई इमेज नहीं है)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram को इमेज चाहिए और इस आइटम में कोई इमेज नहीं है। फ़ीचर्ड इमेज या सामग्री में इमेज जोड़ें, वरना यह Instagram पर साझा नहीं होगा।"
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "साझा करने का समय (वैकल्पिक)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "प्रारूप: %1$s, आपकी साइट के समय (%2$s) में। तुरंत साझा करने के लिए खाली छोड़ें।"
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "यह तारीख़ और समय जैसा नहीं दिखता। YYYY-MM-DD HH:MM प्रारूप इस्तेमाल करें, जैसे 2026-12-31 18:30।"
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "शेड्यूल करें"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "शेड्यूल किया गया साझा करना रद्द करें"
+
+#: includes/Editor.php:147 includes/Editor.php:478
+msgid "Delete shared posts"
+msgstr "साझा की गई पोस्ट हटाएँ"
+
+#: includes/Editor.php:148 includes/Editor.php:480
+msgid "Yes, delete"
+msgstr "हाँ, हटाएँ"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "बदलाव लागू करने के लिए आइटम सहेजें।"
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
+msgid "You are not allowed to share this item."
+msgstr "आपको यह आइटम साझा करने की अनुमति नहीं है।"
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "साझा करने के लिए कुछ नहीं: कम से कम एक कनेक्टेड प्लेटफ़ॉर्म चुनें।"
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "भेजा जा रहा है… आप यह पेज छोड़ सकते हैं, साझा करना बैकग्राउंड में जारी रहता है।"
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "%s के लिए शेड्यूल किया गया। आप यह पेज छोड़ सकते हैं।"
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "इस आइटम के लिए कुछ भी शेड्यूल नहीं है।"
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "शेड्यूल किया गया साझा करना रद्द कर दिया गया।"
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "रद्द करने के लिए कुछ नहीं: वह पहले ही भेजा जा चुका है।"
+
+#. translators: %s: platform names, for example "Facebook, Bluesky"
+#: includes/Editor.php:456
+#, php-format
+msgid "Delete the shared posts from %s? The item itself stays on your site."
+msgstr "%s से साझा की गई पोस्ट हटाएँ? आइटम खुद आपकी साइट पर बना रहता है।"
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:459 includes/Editor.php:511
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "%s पर पोस्ट यहाँ से नहीं हटाई जा सकतीं। उन्हें ऐप में खुद हटाएँ।"
+
+#: includes/Editor.php:493
+msgid "You are not allowed to change this item."
+msgstr "आपको यह आइटम बदलने की अनुमति नहीं है।"
+
+#: includes/Editor.php:499
+msgid "There is nothing to delete for this item."
+msgstr "इस आइटम के लिए हटाने को कुछ नहीं है।"
+
+#: includes/Editor.php:508
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "हटाया जा रहा है… आप यह पेज छोड़ सकते हैं, हटाना बैकग्राउंड में जारी रहता है।"
+
+#: includes/Editor.php:550
+msgid "Finished, but something failed. See below."
+msgstr "पूरा हुआ, लेकिन कुछ विफल रहा। नीचे देखें।"
+
+#: includes/Editor.php:550
+msgid "Done."
+msgstr "हो गया।"
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "हर 5 मिनट में (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Instagram पर साझा नहीं किया गया: Instagram को इमेज चाहिए और इस आइटम में कोई इमेज नहीं है। फ़ीचर्ड इमेज या सामग्री में इमेज जोड़ें।"
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "साझा नहीं किया गया: इमेज चाहिए"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "साझा किया गया (ऐप में खुद हटाएँ)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "साझा किया गया"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "त्रुटि: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "त्रुटि"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "रद्द किया गया"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "हटाया जा रहा है…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "हटाया गया"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "हटाना विफल रहा: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "हटाना विफल रहा"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "प्रतीक्षा में: दैनिक सीमा पूरी हो गई, आधी रात के बाद साझा किया जाएगा"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "प्रतीक्षा में: अपने ईमेल पते की पुष्टि करें"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "%s के लिए शेड्यूल किया गया"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "जल्द ही फिर कोशिश की जाएगी"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "कतार में"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "कनेक्शन की अवधि समाप्त हो गई है। SmokyPost में दोबारा कनेक्ट करें।"
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "इस प्लेटफ़ॉर्म के लिए कोई पेज या खाता नहीं चुना गया।"
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "यह साइट अब SmokyPost से कनेक्ट नहीं है।"
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "आपका SmokyPost खाता या लाइसेंस सक्रिय नहीं है।"
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "यह प्लेटफ़ॉर्म आपके प्लान में शामिल नहीं है।"
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "प्लेटफ़ॉर्म ने पोस्ट करने की अनुमति नहीं दी। पक्का करें कि आप अब भी उस पेज के एडमिन हैं और दोबारा कनेक्ट करें।"
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "प्लेटफ़ॉर्म ने यह पोस्ट ब्लॉक कर दी।"
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "प्लेटफ़ॉर्म ने इस पोस्ट को डुप्लिकेट मानकर अस्वीकार कर दिया।"
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram को इमेज चाहिए। पोस्ट में फ़ीचर्ड इमेज जोड़ें।"
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "प्लेटफ़ॉर्म इमेज इस्तेमाल नहीं कर सका। कम से कम 600 पिक्सेल चौड़ी JPEG या PNG इमेज आज़माएँ।"
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "इमेज पढ़ी नहीं जा सकी। JPEG, PNG या WebP इस्तेमाल करें।"
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "इमेज बहुत छोटी है। कम से कम 600 पिक्सेल चौड़ी इमेज इस्तेमाल करें।"
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost आपकी साइट से इमेज डाउनलोड नहीं कर सका।"
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "इमेज तैयार नहीं की जा सकी।"
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "प्लेटफ़ॉर्म उपलब्ध नहीं था। SmokyPost ने कई बार कोशिश की।"
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "प्लेटफ़ॉर्म से कनेक्ट नहीं हो सका। SmokyPost ने कई बार कोशिश की।"
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram को इमेज समय पर नहीं मिली।"
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "प्लेटफ़ॉर्म ने पोस्ट अस्वीकार कर दी।"
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "जिस खाते ने यह पोस्ट की थी वह अब कनेक्ट नहीं है। पोस्ट को प्लेटफ़ॉर्म पर खुद हटाएँ।"
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "इस पोस्ट को अपने-आप नहीं हटाया जा सकता। इसे प्लेटफ़ॉर्म पर खुद हटाएँ।"
