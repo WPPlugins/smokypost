@@ -64,10 +64,15 @@ final class Notifier {
 		$reconnect = array();
 		foreach ( $targets as $t ) {
 			if ( 'ok' === $t['status'] ) {
-				$ok[] = $t;
+				if ( self::wanted( $t['platform'], 'success', $share ) ) {
+					$ok[] = $t;
+				}
 				continue;
 			}
 			$code = (string) ( $t['error']['code'] ?? '' );
+			if ( ! in_array( $code, self::RECONNECT_CODES, true ) && ! self::wanted( $t['platform'], 'failure', $share ) ) {
+				continue;
+			}
 			// The same problem on the same platform is reported once a day.
 			if ( self::throttled( 'fail_' . $t['platform'] . '_' . $code ) ) {
 				$failed[] = $t + array( 'quiet' => true );
@@ -111,6 +116,17 @@ final class Notifier {
 			self::send( $subject, $intro . "\n\n" . self::lines( $ok ) . "\n\n" . self::links( $post_id ) );
 		}
 		unset( $sent );
+	}
+
+	/**
+	 * Add-ons can switch notifications off for a platform.
+	 *
+	 * @param string               $platform Platform.
+	 * @param string               $kind     success or failure.
+	 * @param array<string, mixed> $share    Share.
+	 */
+	private static function wanted( $platform, $kind, array $share ) {
+		return (bool) apply_filters( 'smokypost_notify_platform', true, (string) $platform, $kind, $share );
 	}
 
 	/**

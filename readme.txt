@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, linkedin
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.3.0
+Stable tag: 0.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -245,6 +245,9 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.3.1 =
+* New extension point so SmokyPost Pro can switch e-mail notifications on or off for each platform.
 
 = 0.3.0 =
 * New Notifications tab: e-mails when a share fails and when an item was shared, one e-mail per item. Both are on by default and can be switched off.
