@@ -1226,3 +1226,13 @@ msgstr "Konts, kas publicēja šo ierakstu, vairs nav savienots. Izdzēsiet iera
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Šo ierakstu nevar izdzēst automātiski. Izdzēsiet to paši platformā."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Automātiska kopīgošana sociālajos tīklos ierakstiem un lapām"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Automātiski kopīgojiet jaunus un vecus ierakstus un lapas savos sociālo tīklu kontos. Izstrādātāju kontu vai API atslēgu nav nepieciešams."

@@ -1221,3 +1221,13 @@ msgstr "A conta que publicou este post não está mais conectada. Exclua o post 
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Este post não pode ser excluído automaticamente. Exclua-o você mesmo na plataforma."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Compartilhamento automático em redes sociais para posts e páginas"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Compartilhe automaticamente posts e páginas novos e antigos nas suas contas de redes sociais. Não são necessárias contas de desenvolvedor nem chaves de API."

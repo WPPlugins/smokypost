@@ -1226,3 +1226,13 @@ msgstr "Налог који је објавио ову објаву више н�
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Ова објава се не може аутоматски обрисати. Обришите је сами на платформи."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Аутоматско дељење на друштвеним мрежама за објаве и странице"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Аутоматски делите нове и старе објаве и странице на својим налозима на друштвеним мрежама. Нису потребни налози за програмере нити API кључеви."

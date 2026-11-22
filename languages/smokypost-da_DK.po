@@ -1221,3 +1221,13 @@ msgstr "Kontoen, der udgav dette opslag, er ikke længere forbundet. Slet opslag
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Dette opslag kan ikke slettes automatisk. Slet det selv på platformen."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Automatisk deling på sociale medier af indlæg og sider"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Del automatisk nye og gamle indlæg og sider på dine konti på sociale medier. Der kræves ingen udviklerkonti eller API-nøgler."

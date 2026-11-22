@@ -1221,3 +1221,13 @@ msgstr "A fiók, amely ezt a postot közzétette, már nincs összekapcsolva. T�
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Ezt a postot nem lehet automatikusan törölni. Töröld magad a platformon."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Automatikus megosztás közösségi médiában bejegyzésekhez és oldalakhoz"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Ossza meg automatikusan új és régi bejegyzéseit és oldalait közösségi média fiókjaiban. Nincs szükség fejlesztői fiókra vagy API-kulcsra."

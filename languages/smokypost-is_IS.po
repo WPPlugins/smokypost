@@ -1221,3 +1221,13 @@ msgstr "Aðgangurinn sem birti þessa færslu er ekki lengur tengdur. Eyddu fær
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Ekki er hægt að eyða þessari færslu sjálfkrafa. Eyddu henni sjálf(ur) á vettvanginum."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Sjálfvirk deiling á samfélagsmiðlum fyrir færslur og síður"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Deildu nýjum og gömlum færslum og síðum sjálfkrafa á samfélagsmiðlareikningana þína. Engir þróunaraðilareikningar eða API-lyklar nauðsynlegir."

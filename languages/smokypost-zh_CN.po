@@ -1216,3 +1216,13 @@ msgstr "发布此帖子的账户已不再连接。请自行在平台上删除该
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "此帖子无法自动删除。请自行在平台上删除。"
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – 为文章和页面自动分享到社交媒体"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "自动将新旧文章和页面分享到您的社交媒体账号。无需开发者账号或 API 密钥。"

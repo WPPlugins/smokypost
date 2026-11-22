@@ -1226,3 +1226,13 @@ msgstr "Račun koji je objavio ovu objavu više nije povezan. Izbrišite objavu 
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Ova se objava ne može automatski izbrisati. Izbrišite je sami na platformi."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Automatsko dijeljenje na društvenim mrežama za objave i stranice"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Automatski dijelite nove i stare objave i stranice na svoje račune na društvenim mrežama. Nisu potrebni razvojni računi ni API ključevi."

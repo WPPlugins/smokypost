@@ -1221,3 +1221,13 @@ msgstr "Ο λογαριασμός που δημοσίευσε αυτή την α
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Αυτή η ανάρτηση δεν μπορεί να διαγραφεί αυτόματα. Διαγράψτε την μόνοι σας στην πλατφόρμα."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Αυτόματη κοινοποίηση στα κοινωνικά δίκτυα για άρθρα και σελίδες"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Κοινοποιήστε αυτόματα νέα και παλιά άρθρα και σελίδες στους λογαριασμούς σας στα μέσα κοινωνικής δικτύωσης. Δεν χρειάζονται λογαριασμοί προγραμματιστή ή κλειδιά API."

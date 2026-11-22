@@ -4,11 +4,11 @@ Tags: auto post, social sharing, facebook, instagram, linkedin
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.8
+Stable tag: 0.2.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys.
+Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed.
 
 == Description ==
 
@@ -31,7 +31,7 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 * **Works with automated content.** Posts created by other plugins, importers, autoblogs, the REST API and WP-CLI are shared too. You can turn this off, and old imports are skipped.
 * **Any public post type.** Posts, pages, products and more.
 * **Editors and page builders.** Works with the block editor and the classic editor. SmokyPost reads your content the way visitors see it, so shortcodes, page builder content and lazy-loaded images are found.
-* **Your language.** English by default, it follows your site language. A Turkish translation is included and every text can be translated.
+* **Your language.** English by default, it follows your site language. 63 languages are included and every text can be translated.
 
 = How it works =
 
@@ -41,9 +41,9 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 
 = Free and paid plans =
 
-SmokyPost is free to use. The free plan of the SmokyPost service covers one site and 30 items a day, each shared to all the platforms above, with automatic and manual sharing and one-time scheduling. A Pro plan is planned for people who need more, such as a sharing queue with a calendar, automatic re-sharing of older items, a different text for each platform and links for clients. Plans and prices are listed at https://www.smokypost.com/.
+SmokyPost is free to use. The free plan of the SmokyPost service covers one site and 30 items a day, each shared to all the platforms above, with automatic and manual sharing and one-time scheduling. A Pro plan is for people who need more, such as a sharing queue with a calendar, automatic re-sharing of older items, a different text for each platform and links for clients. Plans and prices are listed at https://www.smokypost.com/.
 
-Everything in this plugin works without paying. The extra Pro features will come as a separate add-on plugin.
+Everything in this plugin works without paying. The extra Pro features come as a separate add-on plugin, SmokyPost Pro, which you download after paying.
 
 = Good to know =
 
@@ -149,6 +149,9 @@ The plugin is translated into 63 languages and shows itself in your WordPress si
 
 == Upgrade Notice ==
 
+= 0.2.9 =
+The plugin name and description are now translated in all 63 languages, and the Turkish wording is better.
+
 = 0.2.8 =
 Now in 63 languages, including right-to-left layouts.
 
@@ -234,6 +237,11 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.2.9 =
+* The plugin name and description are now translated in every language: the Plugins screen shows "SmokyPost – …" in your site language.
+* Turkish wording now follows the WordPress Turkish glossary and style guide.
+* The plugin page text is up to date (63 languages, the Pro add-on).
 
 = 0.2.8 =
 * The plugin now ships in 63 languages and shows in your WordPress site language. Right-to-left languages (Arabic, Hebrew) lay out correctly.

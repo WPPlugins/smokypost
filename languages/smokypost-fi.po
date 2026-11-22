@@ -1221,3 +1221,13 @@ msgstr "Tämän julkaisun tehnyt tili ei ole enää yhdistettynä. Poista julkai
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Tätä julkaisua ei voi poistaa automaattisesti. Poista se itse palvelussa."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Automaattinen jakaminen sosiaaliseen mediaan julkaisuille ja sivuille"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Jaa uudet ja vanhat julkaisut ja sivut automaattisesti sosiaalisen median tileillesi. Kehittäjätilejä tai API-avaimia ei tarvita."

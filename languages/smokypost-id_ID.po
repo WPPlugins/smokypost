@@ -1216,3 +1216,13 @@ msgstr "Akun yang memposting ini tidak lagi terhubung. Hapus postingan sendiri d
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Postingan ini tidak dapat dihapus otomatis. Hapus sendiri di platform."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Berbagi Otomatis ke Media Sosial untuk Pos dan Halaman"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Bagikan pos dan halaman baru maupun lama secara otomatis ke akun media sosial Anda. Tidak perlu akun pengembang atau kunci API."

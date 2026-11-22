@@ -1226,3 +1226,13 @@ msgstr "Обліковий запис, який опублікував цей д
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Цей допис не можна видалити автоматично. Видаліть його самі на платформі."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Автоматичне поширення в соцмережах для дописів і сторінок"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Автоматично поширюйте нові й старі дописи та сторінки у своїх облікових записах у соціальних мережах. Облікові записи розробника й ключі API не потрібні."

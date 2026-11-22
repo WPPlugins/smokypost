@@ -1226,3 +1226,13 @@ msgstr "Paskyra, paskelbusi šį įrašą, nebeprijungta. Ištrinkite įrašą p
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Šio įrašo negalima ištrinti automatiškai. Ištrinkite jį patys platformoje."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Automatinis dalijimasis socialiniuose tinkluose įrašams ir puslapiams"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Automatiškai dalinkitės naujais ir senais įrašais bei puslapiais savo socialinių tinklų paskyrose. Kūrėjo paskyrų ar API raktų nereikia."

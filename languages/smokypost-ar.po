@@ -1241,3 +1241,13 @@ msgstr "لم يعد الحساب الذي نشر هذا المنشور مرتب�
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "لا يمكن حذف هذا المنشور تلقائياً. احذفه بنفسك على المنصة."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – المشاركة التلقائية على وسائل التواصل الاجتماعي للمقالات والصفحات"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "شارك المقالات والصفحات الجديدة والقديمة تلقائيًا على حسابات التواصل الاجتماعي الخاصة بك. لا حاجة إلى حسابات مطورين أو مفاتيح API."

@@ -1226,3 +1226,13 @@ msgstr "Účet, který tento příspěvek zveřejnil, už není připojen. Smaž
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Tento příspěvek nelze smazat automaticky. Smažte jej sami na platformě."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Automatické sdílení na sociálních sítích pro příspěvky a stránky"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Automaticky sdílejte nové i staré příspěvky a stránky na své účty na sociálních sítích. Nepotřebujete vývojářské účty ani klíče API."

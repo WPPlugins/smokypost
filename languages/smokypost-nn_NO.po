@@ -1221,3 +1221,13 @@ msgstr "Kontoen som publiserte dette innlegget, er ikke lenger tilkoblet. Slett 
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Dette innlegget kan ikke slettes automatisk. Slett det selv på plattformen."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Automatisk deling på sosiale medier for innlegg og sider"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Del nye og gamle innlegg og sider automatisk på kontoene dine i sosiale medier. Du trenger ingen utviklerkontoer eller API-nøkler."

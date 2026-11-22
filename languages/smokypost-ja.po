@@ -1216,3 +1216,13 @@ msgstr "この投稿を公開したアカウントは、すでに連携されて
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "この投稿は自動で削除できません。プラットフォーム上で直接削除してください。"
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – 投稿と固定ページのためのSNS自動シェア"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "新しい投稿や過去の投稿、固定ページを、SNSアカウントに自動でシェアします。開発者アカウントやAPIキーは不要です。"

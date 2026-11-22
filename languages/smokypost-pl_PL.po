@@ -1226,3 +1226,13 @@ msgstr "Konto, które opublikowało ten post, nie jest już połączone. Usuń p
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Tego posta nie można usunąć automatycznie. Usuń go samodzielnie na platformie."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Automatyczne udostępnianie w mediach społecznościowych dla wpisów i stron"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Automatycznie udostępniaj nowe i stare wpisy oraz strony na swoich kontach w mediach społecznościowych. Nie potrzebujesz kont deweloperskich ani kluczy API."

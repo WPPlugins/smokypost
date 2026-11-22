@@ -1216,3 +1216,13 @@ msgstr "發佈此貼文的帳號已不再連結。請自行在平台上刪除該
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "此貼文無法自動刪除。請自行在平台上刪除。"
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – 為文章與頁面自動分享至社群媒體"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "自動將新舊文章與頁面分享到您的社群媒體帳號。不需要開發者帳號或 API 金鑰。"

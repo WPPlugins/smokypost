@@ -1216,3 +1216,13 @@ msgstr "Tài khoản đã đăng bài này không còn được kết nối. Hã
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Không thể tự động xóa bài đăng này. Hãy tự xóa trên nền tảng."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Tự động chia sẻ lên mạng xã hội cho bài viết và trang"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Tự động chia sẻ bài viết và trang mới lẫn cũ lên các tài khoản mạng xã hội của bạn. Không cần tài khoản nhà phát triển hay khóa API."

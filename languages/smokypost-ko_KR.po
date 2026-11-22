@@ -1216,3 +1216,13 @@ msgstr "이 게시물을 게시한 계정이 더 이상 연결되어 있지 않�
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "이 게시물은 자동으로 삭제할 수 없습니다. 플랫폼에서 직접 삭제하세요."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – 글과 페이지를 위한 소셜 미디어 자동 공유"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "새 글과 오래된 글, 페이지를 소셜 미디어 계정에 자동으로 공유하세요. 개발자 계정이나 API 키가 필요 없습니다."

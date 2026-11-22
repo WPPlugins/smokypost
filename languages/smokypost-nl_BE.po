@@ -1221,3 +1221,13 @@ msgstr "Het account dat dit bericht heeft gepubliceerd is niet meer gekoppeld. V
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Dit bericht kan niet automatisch worden verwijderd. Verwijder het zelf op het platform."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Automatisch delen op sociale media voor berichten en pagina's"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Deel nieuwe en oude berichten en pagina's automatisch op uw socialemediaaccounts. Geen ontwikkelaarsaccounts of API-sleutels nodig."

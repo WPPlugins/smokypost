@@ -112,13 +112,13 @@ msgstr "E-posta"
 
 #: includes/Admin/Page.php:161
 msgid "Password (at least 8 characters)"
-msgstr "Şifre (en az 8 karakter)"
+msgstr "Parola (en az 8 karakter)"
 
 #. translators: 1: Terms of Service link, 2: Privacy Policy link
 #: includes/Admin/Page.php:163
 #, php-format
 msgid "I accept the %1$s and the %2$s."
-msgstr "%1$s'nı ve %2$s'nı kabul ediyorum."
+msgstr "%1$s ve %2$s metinlerini kabul ediyorum."
 
 #: includes/Admin/Page.php:164
 msgid "Create account and connect"
@@ -130,7 +130,7 @@ msgstr "Zaten hesabım var"
 
 #: includes/Admin/Page.php:170
 msgid "Password"
-msgstr "Şifre"
+msgstr "Parola"
 
 #: includes/Admin/Page.php:171
 msgid "Sign in and connect"
@@ -146,7 +146,7 @@ msgstr "Lisans anahtarıyla bağlan"
 
 #: includes/Admin/Page.php:180
 msgid "Forgot your password?"
-msgstr "Şifrenizi mi unuttunuz?"
+msgstr "Parolanızı mı unuttunuz?"
 
 #: includes/Admin/Page.php:183
 msgid "Send reset link"
@@ -206,7 +206,7 @@ msgstr "Metninizi ve bir bağlantıyı LinkedIn şirket sayfalarınızdan birine
 
 #: includes/Admin/Page.php:278
 msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
-msgstr "Metninizi, hashtag'lerinizi ve görselli bir bağlantı kartını Bluesky hesabınıza paylaşır. Kullanıcı adınız (handle) ve bir uygulama şifresiyle bağlanırsınız."
+msgstr "Metninizi, hashtag'lerinizi ve görselli bir bağlantı kartını Bluesky hesabınıza paylaşır. Kullanıcı adınız (handle) ve bir uygulama parolasıyla bağlanırsınız."
 
 #: includes/Admin/Page.php:280
 msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
@@ -242,7 +242,7 @@ msgstr "Aç"
 
 #: includes/Admin/Page.php:301
 msgid "New items are shared here when they are published."
-msgstr "Yeni içerikler yayınlandığında burada paylaşılır."
+msgstr "Yeni içerikler yayımlandığında burada paylaşılır."
 
 #: includes/Admin/Page.php:301
 msgid "Only shared when you click \"Share now\"."
@@ -310,7 +310,7 @@ msgstr "Otomatik paylaşım"
 
 #: includes/Admin/Page.php:379
 msgid "Share new items automatically when they are published to:"
-msgstr "Yeni içerikler yayınlandığında şu platformlarda otomatik paylaşılsın:"
+msgstr "Yeni içerikler yayımlandığında şu platformlarda otomatik paylaşılsın:"
 
 #: includes/Admin/Page.php:381
 msgid "not connected"
@@ -326,7 +326,7 @@ msgstr "Otomatik oluşturulan içerikler"
 
 #: includes/Admin/Page.php:386
 msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
-msgstr "Başka eklentilerin, içe aktarıcıların, REST API'nin veya WP-CLI'nin yayınladığı içerikleri de paylaş"
+msgstr "Başka eklentilerin, içe aktarıcıların, REST API'nin veya WP-CLI'nin yayımladığı içerikleri de paylaş"
 
 #: includes/Admin/Page.php:387
 msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
@@ -362,7 +362,7 @@ msgstr "Yer tutucular:"
 
 #: includes/Admin/Page.php:395
 msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
-msgstr "Bağlantıyı her platform önizleme kartı olarak ekler; Instagram'da metnin sonuna eklenir."
+msgstr "Bağlantıyı her platform ön izleme kartı olarak ekler; Instagram'da metnin sonuna eklenir."
 
 #: includes/Admin/Page.php:396
 msgid "Turn post tags into hashtags for {hashtags}"
@@ -374,7 +374,7 @@ msgstr "Varsayılan görsel"
 
 #: includes/Admin/Page.php:399
 msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
-msgstr "İçeriğin öne çıkan görseli ya da metninde görsel yoksa kullanılır. Instagram her zaman görsel ister."
+msgstr "İçeriğin öne çıkarılmış görseli ya da metninde görsel yoksa kullanılır. Instagram her zaman görsel ister."
 
 #. translators: %d: number of days
 #: includes/Admin/Page.php:417
@@ -518,7 +518,7 @@ msgstr "SmokyPost Pro %s kurulu ve etkin."
 
 #: includes/Admin/Page.php:561
 msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
-msgstr "Ayarları SmokyPost > Pro altında, takvim SmokyPost > Calendar altında. Kendi kendini günceller."
+msgstr "Ayarları SmokyPost > Pro altında, takvim SmokyPost > Takvim altında. Kendi kendini günceller."
 
 #: includes/Admin/Page.php:568
 msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
@@ -722,15 +722,15 @@ msgstr "Bluesky kullanıcı adı (handle)"
 
 #: includes/Admin/Page.php:808
 msgid "App password"
-msgstr "Uygulama şifresi"
+msgstr "Uygulama parolası"
 
 #: includes/Admin/Page.php:809
 msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
-msgstr "Ana Bluesky şifrenizi değil, bir uygulama şifresi kullanın. Yalnızca bunun gibi uygulamalar kullanabilir ve istediğiniz zaman Bluesky'den silebilirsiniz."
+msgstr "Ana Bluesky parolanızı değil, bir uygulama parolası kullanın. Yalnızca bunun gibi uygulamalar kullanabilir ve istediğiniz zaman Bluesky'den silebilirsiniz."
 
 #: includes/Admin/Page.php:810
 msgid "How do I get an app password?"
-msgstr "Uygulama şifresini nereden alırım?"
+msgstr "Uygulama parolasını nereden alırım?"
 
 #. translators: %s: link to the Bluesky app password page
 #: includes/Admin/Page.php:811
@@ -744,7 +744,7 @@ msgstr "\"Add App Password\" düğmesine tıklayın ve adını SmokyPost koyun."
 
 #: includes/Admin/Page.php:813
 msgid "Copy the password Bluesky shows and paste it here."
-msgstr "Bluesky'nin gösterdiği şifreyi kopyalayıp buraya yapıştırın."
+msgstr "Bluesky'nin gösterdiği parolayı kopyalayıp buraya yapıştırın."
 
 #: includes/Admin/Page.php:819
 msgid "Your Mastodon server"
@@ -772,7 +772,7 @@ msgstr "Bilmeniz iyi olur:"
 
 #: includes/Admin/Page.php:878
 msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
-msgstr "SmokyPost yeni yazıları yayınlandıkları anda otomatik paylaşır; başka eklentilerin, içe aktarıcıların veya REST API'nin oluşturduğu yazılar da buna dahildir. Otomatik paylaşımı her platform için aşağıdaki kartından veya Ayarlar'dan açıp kapatabilirsiniz."
+msgstr "SmokyPost yeni yazıları yayımlandıkları anda otomatik paylaşır; başka eklentilerin, içe aktarıcıların veya REST API'nin oluşturduğu yazılar da buna dahildir. Otomatik paylaşımı her platform için aşağıdaki kartından veya Ayarlar'dan açıp kapatabilirsiniz."
 
 #: includes/Admin/Page.php:880
 msgid "Got it"
@@ -800,15 +800,15 @@ msgstr "Lütfen geçerli bir e-posta adresi girin."
 
 #: includes/Admin/Page.php:953
 msgid "Please enter your password."
-msgstr "Lütfen şifrenizi girin."
+msgstr "Lütfen parolanızı girin."
 
 #: includes/Admin/Page.php:955
 msgid "Please use a password with at least 8 characters."
-msgstr "Lütfen en az 8 karakterli bir şifre kullanın."
+msgstr "Lütfen en az 8 karakterli bir parola kullanın."
 
 #: includes/Admin/Page.php:957
 msgid "Please accept the Terms of Service and the Privacy Policy."
-msgstr "Lütfen Hizmet Şartları'nı ve Gizlilik Politikası'nı kabul edin."
+msgstr "Lütfen Hizmet Koşulları'nı ve Gizlilik Politikası'nı kabul edin."
 
 #: includes/Admin/Page.php:980
 msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
@@ -828,7 +828,7 @@ msgstr "Lisans etkinleştirildi. Bu site bağlandı."
 
 #: includes/Admin/Page.php:1022
 msgid "If an account exists for this address, we sent a link to reset the password."
-msgstr "Bu adresle bir hesap varsa şifre sıfırlama bağlantısı gönderdik."
+msgstr "Bu adresle bir hesap varsa parola sıfırlama bağlantısı gönderdik."
 
 #: includes/Admin/Page.php:1030
 msgid "This site is disconnected from SmokyPost."
@@ -962,7 +962,7 @@ msgstr "Öne çıkan görsel"
 
 #: includes/Editor.php:127
 msgid "First image in the content (this item has no featured image)"
-msgstr "İçerikteki ilk görsel (bu içeriğin öne çıkan görseli yok)"
+msgstr "İçerikteki ilk görsel (bu içeriğin öne çıkarılmış görseli yok)"
 
 #: includes/Editor.php:128
 msgid "Default image from the SmokyPost settings (this item has no image)"
@@ -970,7 +970,7 @@ msgstr "SmokyPost ayarlarındaki varsayılan görsel (bu içeriğin görseli yok
 
 #: includes/Editor.php:130
 msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
-msgstr "Instagram görsel istiyor ve bu içeriğin görseli yok. Bir öne çıkan görsel ya da içeriğe bir görsel ekleyin; yoksa Instagram'da paylaşılmaz."
+msgstr "Instagram görsel istiyor ve bu içeriğin görseli yok. Bir öne çıkarılmış görsel ya da içeriğe bir görsel ekleyin; yoksa Instagram'da paylaşılmaz."
 
 #: includes/Editor.php:135
 msgid "Share at (optional)"
@@ -1074,7 +1074,7 @@ msgstr "5 dakikada bir (SmokyPost)"
 
 #: includes/Sharer.php:494
 msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
-msgstr "Instagram'da paylaşılmadı: Instagram görsel istiyor ve bu içeriğin görseli yok. Bir öne çıkan görsel ya da içeriğe bir görsel ekleyin."
+msgstr "Instagram'da paylaşılmadı: Instagram görsel istiyor ve bu içeriğin görseli yok. Bir öne çıkarılmış görsel ya da içeriğe bir görsel ekleyin."
 
 #: includes/Status.php:60
 msgid "Not shared: needs an image"
@@ -1176,7 +1176,7 @@ msgstr "Platform bu paylaşımı tekrar olduğu için reddetti."
 
 #: includes/Status.php:124
 msgid "Instagram needs an image. Add a featured image."
-msgstr "Instagram için görsel gerekli. Bir öne çıkan görsel ekleyin."
+msgstr "Instagram için görsel gerekli. Bir öne çıkarılmış görsel ekleyin."
 
 #: includes/Status.php:125
 msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
@@ -1216,8 +1216,18 @@ msgstr "Platform paylaşımı reddetti."
 
 #: includes/Status.php:134
 msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
-msgstr "Bu gönderiyi yayınlayan hesabın bağlantısı artık yok. Gönderiyi platformdan kendiniz silin."
+msgstr "Bu gönderiyi yayımlayan hesabın bağlantısı artık yok. Gönderiyi platformdan kendiniz silin."
 
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Bu gönderi otomatik silinemiyor. Platformdan kendiniz silin."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Yazılar ve Sayfalar için Otomatik Sosyal Medya Paylaşımı"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Yeni ve eski yazı ve sayfalarınızı sosyal medya hesaplarınızda otomatik olarak paylaşın. Geliştirici hesabı veya API anahtarı gerekmez."

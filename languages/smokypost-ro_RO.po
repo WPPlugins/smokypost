@@ -1226,3 +1226,13 @@ msgstr "Contul care a publicat această postare nu mai este conectat. Șterge po
 #: includes/Status.php:135
 msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
 msgstr "Această postare nu poate fi ștearsă automat. Șterge-o singur de pe platformă."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share for Posts and Pages"
+msgstr "SmokyPost – Distribuire automată pe rețelele sociale pentru articole și pagini"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Distribuie automat articole și pagini noi și vechi în conturile tale de rețele sociale. Nu sunt necesare conturi de dezvoltator sau chei API."
