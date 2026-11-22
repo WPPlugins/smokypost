@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, linkedin
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.9
+Stable tag: 0.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -28,6 +28,7 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 * **Instagram safety net.** Instagram needs an image. You get a warning in the editor and before publishing, and skipped items are marked in the post list.
 * **Clear status.** See the result for each platform in the editor, FB, IG and LI badges in the post list, and a History tab. Failure reasons are written in plain language.
 * **No lost shares.** If a platform is busy or says no, SmokyPost tries again later, and sends you an e-mail when a connection needs to be renewed.
+* **E-mail notifications.** Get an e-mail when a share fails and, if you like, when an item was shared. Send them to one or more addresses, and use your own SMTP account if the e-mails of your site do not arrive.
 * **Works with automated content.** Posts created by other plugins, importers, autoblogs, the REST API and WP-CLI are shared too. You can turn this off, and old imports are skipped.
 * **Any public post type.** Posts, pages, products and more.
 * **Editors and page builders.** Works with the block editor and the classic editor. SmokyPost reads your content the way visitors see it, so shortcodes, page builder content and lazy-loaded images are found.
@@ -139,6 +140,10 @@ See the External service section above for exactly what is sent and when.
 
 The plugin is translated into 63 languages and shows itself in your WordPress site language. Support is in English only: please write to us in English.
 
+= Who translated the plugin? Can I help? =
+
+English is the original. Turkish is written and checked by the author, a native Turkish speaker. The other languages were translated with an AI model and have not been reviewed by native speakers yet. We are looking for translation volunteers: if you speak one of these languages, please help on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/smokypost/) and fix anything that sounds wrong. Every correction is welcome, and we will follow what your language team prefers.
+
 == Screenshots ==
 
 1. The Platforms tab: connect Facebook, Instagram, LinkedIn, Bluesky, Mastodon, Threads and Tumblr and switch automatic sharing on or off for each platform.
@@ -148,6 +153,9 @@ The plugin is translated into 63 languages and shows itself in your WordPress si
 5. Settings: content types, message template, hashtags, default image and rules for automatically created items.
 
 == Upgrade Notice ==
+
+= 0.3.0 =
+New: e-mail notifications when a share fails or succeeds, with optional SMTP settings for them.
 
 = 0.2.9 =
 The plugin name and description are now translated in all 63 languages, and the Turkish wording is better.
@@ -237,6 +245,13 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.3.0 =
+* New Notifications tab: e-mails when a share fails and when an item was shared, one e-mail per item. Both are on by default and can be switched off.
+* Notifications go to the administrator address of the site, or to any addresses you enter, separated by commas.
+* A failed share is reported after SmokyPost has tried several times, and the same problem on the same platform is reported once a day.
+* New SMTP settings for SmokyPost's e-mails, with a button to send a test e-mail. Other e-mails of your site are not changed.
+* The Turkish wording of the payment note is better, and the readme now asks for translation volunteers.
 
 = 0.2.9 =
 * The plugin name and description are now translated in every language: the Plugins screen shows "SmokyPost – …" in your site language.

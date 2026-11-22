@@ -40,6 +40,17 @@ final class Settings {
 			'default_image'      => '',
 			'hashtags_from_tags' => true,
 			'delete_with_post'   => false,
+			'notify_success'     => true,
+			'notify_failure'     => true,
+			'notify_emails'      => '',
+			'smtp_enabled'       => false,
+			'smtp_host'          => '',
+			'smtp_port'          => 587,
+			'smtp_secure'        => 'tls',
+			'smtp_user'          => '',
+			'smtp_pass'          => '',
+			'smtp_from'          => '',
+			'smtp_from_name'     => '',
 		);
 	}
 
@@ -80,7 +91,69 @@ final class Settings {
 		if ( '' === $clean['template'] ) {
 			$clean['template'] = self::DEFAULT_TEMPLATE;
 		}
-		update_option( self::OPTION, $clean, false );
+		// Keep what other forms store (notifications, SMTP).
+		$saved = get_option( self::OPTION, array() );
+		update_option( self::OPTION, array_merge( is_array( $saved ) ? $saved : array(), $clean ), false );
+	}
+
+	/**
+	 * The e-mail addresses that get notifications: the ones typed in, or the site's admin address.
+	 *
+	 * @param string|null $text Comma separated addresses; null reads the setting.
+	 * @return string[]
+	 */
+	public static function notify_recipients( $text = null ) {
+		$out = self::typed_addresses( null === $text ? (string) self::get( 'notify_emails' ) : $text );
+		if ( ! $out ) {
+			$admin = sanitize_email( (string) get_option( 'admin_email' ) );
+			$out   = is_email( $admin ) ? array( $admin ) : array();
+		}
+		return $out;
+	}
+
+	/**
+	 * Valid addresses in a comma separated text.
+	 *
+	 * @param string $text Text.
+	 * @return string[]
+	 */
+	public static function typed_addresses( $text ) {
+		$out = array();
+		foreach ( preg_split( '/[\s,;]+/', (string) $text, -1, PREG_SPLIT_NO_EMPTY ) as $address ) {
+			$address = sanitize_email( $address );
+			if ( is_email( $address ) ) {
+				$out[] = $address;
+			}
+		}
+		return array_slice( array_values( array_unique( $out ) ), 0, 20 );
+	}
+
+	/**
+	 * Validate and store the Notifications form (e-mail and SMTP settings).
+	 *
+	 * @param array<string, mixed> $input Raw form input (unslashed).
+	 */
+	public static function save_notifications( array $input ) {
+		$saved = self::all();
+		$clean = array(
+			'notify_success' => ! empty( $input['notify_success'] ),
+			'notify_failure' => ! empty( $input['notify_failure'] ),
+			'notify_emails'  => implode( ', ', self::typed_addresses( (string) ( $input['notify_emails'] ?? '' ) ) ),
+			'smtp_enabled'   => ! empty( $input['smtp_enabled'] ),
+			'smtp_host'      => sanitize_text_field( (string) ( $input['smtp_host'] ?? '' ) ),
+			'smtp_port'      => max( 1, min( 65535, absint( $input['smtp_port'] ?? 587 ) ) ),
+			'smtp_secure'    => in_array( $input['smtp_secure'] ?? 'tls', array( 'ssl', 'tls', '' ), true ) ? (string) $input['smtp_secure'] : 'tls',
+			'smtp_user'      => sanitize_text_field( (string) ( $input['smtp_user'] ?? '' ) ),
+			'smtp_from'      => sanitize_email( (string) ( $input['smtp_from'] ?? '' ) ),
+			'smtp_from_name' => sanitize_text_field( (string) ( $input['smtp_from_name'] ?? '' ) ),
+			// An empty password field keeps the stored password.
+			'smtp_pass'      => '' === (string) ( $input['smtp_pass'] ?? '' ) ? $saved['smtp_pass'] : Mailer::encrypt( (string) $input['smtp_pass'] ),
+		);
+		if ( ! empty( $input['smtp_pass_clear'] ) ) {
+			$clean['smtp_pass'] = '';
+		}
+		$stored = get_option( self::OPTION, array() );
+		update_option( self::OPTION, array_merge( is_array( $stored ) ? $stored : array(), $clean ), false );
 	}
 
 	/**

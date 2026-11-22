@@ -799,6 +799,7 @@ final class Sharer {
 		if ( ! is_array( $last ) || (int) $last['id'] <= (int) $share['id'] ) {
 			update_post_meta( $post_id, '_smokypost_last', $share );
 		}
+		Notifier::on_result( $share );
 	}
 
 	/**

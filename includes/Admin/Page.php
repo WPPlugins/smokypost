@@ -8,6 +8,7 @@
 namespace SmokyPost\Admin;
 
 use SmokyPost\Api;
+use SmokyPost\Mailer;
 use SmokyPost\Settings;
 use SmokyPost\Status;
 
@@ -17,7 +18,7 @@ final class Page {
 
 	const SLUG = 'smokypost';
 
-	const ACTIONS = array( 'register', 'login', 'license', 'disconnect', 'resend', 'forgot', 'connect', 'connect_login', 'select', 'unselect', 'settings', 'dismiss_welcome', 'autoshare', 'checkout', 'confirm_plan', 'cancel_plan', 'refund', 'portal', 'clear_history', 'download_pro' );
+	const ACTIONS = array( 'register', 'login', 'license', 'disconnect', 'resend', 'forgot', 'connect', 'connect_login', 'select', 'unselect', 'settings', 'dismiss_welcome', 'autoshare', 'checkout', 'confirm_plan', 'cancel_plan', 'refund', 'portal', 'clear_history', 'download_pro', 'notifications' );
 
 	public static function init() {
 		add_action( 'admin_menu', array( self::class, 'menu' ) );
@@ -120,6 +121,7 @@ final class Page {
 				'platforms' => __( 'Platforms', 'smokypost' ),
 				'settings'  => __( 'Settings', 'smokypost' ),
 				'history'   => __( 'History', 'smokypost' ),
+				'notifications' => __( 'Notifications', 'smokypost' ),
 				'account'   => __( 'Account', 'smokypost' ),
 			);
 			echo '<nav class="nav-tab-wrapper">';
@@ -138,6 +140,9 @@ final class Page {
 				break;
 			case 'history':
 				self::render_history( is_array( $site ) ? $site : array() );
+				break;
+			case 'notifications':
+				self::render_notifications();
 				break;
 			default:
 				Api::is_connected() ? self::render_account( is_array( $site ) ? $site : array() ) : self::render_connect();
@@ -400,6 +405,63 @@ final class Page {
 
 		echo '</tbody></table>';
 		submit_button();
+		echo '</form>';
+	}
+
+
+	private static function render_notifications() {
+		$s     = Settings::all();
+		$admin = (string) get_option( 'admin_email' );
+		self::form_open( 'notifications' );
+		echo '<table class="form-table" role="presentation"><tbody>';
+
+		echo '<tr><th scope="row">' . esc_html__( 'E-mail me when', 'smokypost' ) . '</th><td><fieldset>';
+		echo '<label><input type="checkbox" name="notify_failure" value="1"' . checked( $s['notify_failure'], true, false ) . '> ' . esc_html__( 'a share fails', 'smokypost' ) . '</label><br>';
+		echo '<label><input type="checkbox" name="notify_success" value="1"' . checked( $s['notify_success'], true, false ) . '> ' . esc_html__( 'an item was shared', 'smokypost' ) . '</label>';
+		echo '<p class="description">' . esc_html__( 'You get one e-mail per item. A failed share is reported after SmokyPost has tried several times, and the same problem on the same platform is reported once a day. An e-mail that a connection has expired is always sent.', 'smokypost' ) . '</p></fieldset></td></tr>';
+
+		echo '<tr><th scope="row"><label for="smokypost-notify-emails">' . esc_html__( 'Send e-mails to', 'smokypost' ) . '</label></th><td>';
+		echo '<input type="text" id="smokypost-notify-emails" name="notify_emails" class="large-text" value="' . esc_attr( (string) $s['notify_emails'] ) . '" placeholder="' . esc_attr( $admin ) . '">';
+		/* translators: %s: e-mail address */
+		echo '<p class="description">' . esc_html( sprintf( __( 'Separate several addresses with commas. Leave empty to use the administrator address of this site (%s).', 'smokypost' ), $admin ) ) . '</p></td></tr>';
+
+		echo '<tr><th scope="row">' . esc_html__( 'SMTP', 'smokypost' ) . '</th><td><fieldset>';
+		echo '<label><input type="checkbox" name="smtp_enabled" value="1"' . checked( $s['smtp_enabled'], true, false ) . '> ' . esc_html__( 'Send SmokyPost e-mails through an SMTP account', 'smokypost' ) . '</label>';
+		echo '<p class="description">' . esc_html__( 'Use this when e-mails from your site do not arrive. Only the e-mails of SmokyPost use this account, other e-mails of your site stay as they are. You do not need a separate SMTP plugin for SmokyPost.', 'smokypost' ) . '</p></fieldset></td></tr>';
+
+		echo '<tr><th scope="row"><label for="smokypost-smtp-host">' . esc_html__( 'SMTP server', 'smokypost' ) . '</label></th><td><input type="text" id="smokypost-smtp-host" name="smtp_host" class="regular-text" autocomplete="off" value="' . esc_attr( (string) $s['smtp_host'] ) . '" placeholder="smtp.example.com"></td></tr>';
+		echo '<tr><th scope="row"><label for="smokypost-smtp-port">' . esc_html__( 'Port', 'smokypost' ) . '</label></th><td><input type="number" id="smokypost-smtp-port" name="smtp_port" class="small-text" min="1" max="65535" value="' . esc_attr( (string) $s['smtp_port'] ) . '">';
+		echo ' <select name="smtp_secure" aria-label="' . esc_attr__( 'Encryption', 'smokypost' ) . '">';
+		foreach ( array(
+			'tls' => __( 'TLS (usually port 587)', 'smokypost' ),
+			'ssl' => __( 'SSL (usually port 465)', 'smokypost' ),
+			''    => __( 'No encryption', 'smokypost' ),
+		) as $value => $label ) {
+			echo '<option value="' . esc_attr( $value ) . '"' . selected( $s['smtp_secure'], $value, false ) . '>' . esc_html( $label ) . '</option>';
+		}
+		echo '</select></td></tr>';
+		echo '<tr><th scope="row"><label for="smokypost-smtp-user">' . esc_html__( 'Username', 'smokypost' ) . '</label></th><td><input type="text" id="smokypost-smtp-user" name="smtp_user" class="regular-text" autocomplete="off" value="' . esc_attr( (string) $s['smtp_user'] ) . '"></td></tr>';
+
+		echo '<tr><th scope="row"><label for="smokypost-smtp-pass">' . esc_html__( 'Password', 'smokypost' ) . '</label></th><td>';
+		if ( Mailer::password_from_constant() ) {
+			echo '<p>' . esc_html__( 'The password is set in wp-config.php.', 'smokypost' ) . '</p>';
+		} else {
+			echo '<input type="password" id="smokypost-smtp-pass" name="smtp_pass" class="regular-text" autocomplete="new-password" value="">';
+			if ( '' !== (string) $s['smtp_pass'] ) {
+				echo '<p class="description">' . esc_html__( 'A password is saved. Leave this empty to keep it.', 'smokypost' ) . ' <label><input type="checkbox" name="smtp_pass_clear" value="1"> ' . esc_html__( 'Remove the saved password', 'smokypost' ) . '</label></p>';
+			}
+			echo '<p class="description">' . esc_html__( 'The password is stored encrypted and never shown again. For Gmail and Outlook use an app password.', 'smokypost' ) . '</p>';
+		}
+		echo '</td></tr>';
+
+		echo '<tr><th scope="row"><label for="smokypost-smtp-from">' . esc_html__( 'From e-mail', 'smokypost' ) . '</label></th><td><input type="text" id="smokypost-smtp-from" name="smtp_from" class="regular-text" value="' . esc_attr( (string) $s['smtp_from'] ) . '" placeholder="' . esc_attr( $admin ) . '">';
+		echo '<p class="description">' . esc_html__( 'Most providers only accept an address that belongs to the account.', 'smokypost' ) . '</p></td></tr>';
+		echo '<tr><th scope="row"><label for="smokypost-smtp-from-name">' . esc_html__( 'From name', 'smokypost' ) . '</label></th><td><input type="text" id="smokypost-smtp-from-name" name="smtp_from_name" class="regular-text" value="' . esc_attr( (string) $s['smtp_from_name'] ) . '" placeholder="' . esc_attr( wp_specialchars_decode( (string) get_bloginfo( 'name' ), ENT_QUOTES ) ) . '"></td></tr>';
+
+		echo '</tbody></table>';
+		echo '<p class="submit"><button type="submit" class="button button-primary">' . esc_html__( 'Save Changes', 'smokypost' ) . '</button> ';
+		echo '<button type="submit" name="smokypost_test" value="1" class="button">' . esc_html__( 'Send a test e-mail', 'smokypost' ) . '</button></p>';
+		echo '<p class="description">' . esc_html__( 'The test e-mail saves the values above first and then uses them.', 'smokypost' ) . '</p>';
 		echo '</form>';
 	}
 
@@ -1232,6 +1294,39 @@ final class Page {
 		Settings::save( wp_unslash( $_POST ) );
 		self::notice( 'success', __( 'Settings saved.', 'smokypost' ) );
 		self::back( array( 'tab' => 'settings' ) );
+	}
+
+	public static function handle_notifications() {
+		self::verify( 'notifications' );
+		// phpcs:ignore WordPress.Security.NonceVerification.Missing, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- verified above; sanitized in Settings.
+		$input = wp_unslash( $_POST );
+		Settings::save_notifications( $input );
+		if ( empty( $input['smokypost_test'] ) ) {
+			self::notice( 'success', __( 'Settings saved.', 'smokypost' ) );
+			self::back( array( 'tab' => 'notifications' ) );
+		}
+
+		// The test saves the form first, so nothing typed is lost when the test fails.
+		$to   = Settings::notify_recipients();
+		$sent = Mailer::send(
+			$to,
+			__( 'SmokyPost test e-mail', 'smokypost' ),
+			__( 'This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you.', 'smokypost' )
+		);
+		if ( $sent ) {
+			/* translators: %s: e-mail addresses */
+			self::notice( 'success', sprintf( __( 'The test e-mail was sent to %s. Check your inbox and spam folder.', 'smokypost' ), implode( ', ', $to ) ) );
+		} else {
+			$error = Mailer::last_error();
+			self::notice(
+				'error',
+				'' !== $error
+					/* translators: %s: error from the mail server */
+					? sprintf( __( 'The test e-mail could not be sent: %s Check the server, port and encryption.', 'smokypost' ), $error )
+					: __( 'The test e-mail could not be sent. Check the server, port and encryption.', 'smokypost' )
+			);
+		}
+		self::back( array( 'tab' => 'notifications' ) );
 	}
 
 	public static function handle_autoshare() {
