@@ -10,1022 +10,1026 @@ msgstr ""
 "Language: es_UY\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: assets/js/editor.js:159 includes/Editor.php:199
+#: assets/js/editor.js:160 includes/Editor.php:199
 msgid "Connect your pages to share this item."
 msgstr "Conecta tus páginas para compartir este contenido."
 
-#: assets/js/editor.js:160 includes/Editor.php:199
+#: assets/js/editor.js:161 includes/Editor.php:199
 msgid "Open SmokyPost"
 msgstr "Abrir SmokyPost"
 
-#: assets/js/editor.js:178 includes/Admin/Page.php:77
+#: assets/js/editor.js:179 includes/Admin/Page.php:79
 msgid "Still sending. Check the History tab in a few minutes."
 msgstr "Todavía se está enviando. Revisa la pestaña Historial en unos minutos."
 
-#: assets/js/editor.js:238 assets/js/editor.js:261 assets/js/editor.js:288 includes/Api.php:109
+#: assets/js/editor.js:239 assets/js/editor.js:262 assets/js/editor.js:307 includes/Api.php:109
 msgid "SmokyPost could not be reached. Please try again in a few minutes."
 msgstr "No se pudo conectar con SmokyPost. Inténtalo de nuevo en unos minutos."
 
-#: assets/js/editor.js:298 includes/Editor.php:208
+#: assets/js/editor.js:317 includes/Editor.php:208
 msgid "Share now to:"
 msgstr "Compartir ahora en:"
 
-#: assets/js/editor.js:298 includes/Editor.php:208
+#: assets/js/editor.js:317 includes/Editor.php:208
 msgid "Share when published to:"
 msgstr "Compartir al publicar en:"
 
-#: assets/js/editor.js:300
+#: assets/js/editor.js:319
 msgid "reconnect needed"
 msgstr "reconexión necesaria"
 
-#: assets/js/editor.js:313 includes/Editor.php:214
+#: assets/js/editor.js:332 includes/Editor.php:214
 msgid "Custom message (optional)"
 msgstr "Mensaje personalizado (opcional)"
 
-#: assets/js/editor.js:314
+#: assets/js/editor.js:333
 msgid "Leave empty to use your template."
 msgstr "Déjalo vacío para usar tu plantilla."
 
-#: assets/js/editor.js:333
+#: assets/js/editor.js:352
 msgid "Shared to the ticked platforms when you publish."
 msgstr "Se comparte en las plataformas marcadas al publicar."
 
-#: assets/js/editor.js:336
+#: assets/js/editor.js:355
 msgid "Shared automatically when it was published."
 msgstr "Compartido automáticamente al publicarse."
 
-#: assets/js/editor.js:339 includes/Editor.php:232
+#: assets/js/editor.js:358 includes/Editor.php:232
 msgid "Share now"
 msgstr "Compartir ahora"
 
-#: includes/Admin/Page.php:44 includes/Admin/Page.php:123
+#: includes/Admin/Page.php:45 includes/Admin/Page.php:125
 msgid "Settings"
 msgstr "Ajustes"
 
-#: includes/Admin/Page.php:75 includes/Status.php:87
+#: includes/Admin/Page.php:76 includes/Status.php:87
 msgid "Sending…"
 msgstr "Enviando…"
 
-#: includes/Admin/Page.php:76 includes/Editor.php:150
+#: includes/Admin/Page.php:77 includes/Editor.php:150
 msgid "Deleting…"
 msgstr "Eliminando…"
 
-#: includes/Admin/Page.php:114
+#: includes/Admin/Page.php:78 includes/Editor.php:512
+msgid "Choose at least one platform to delete from."
+msgstr "Elige al menos una plataforma de la que eliminar."
+
+#: includes/Admin/Page.php:116
 msgid "A newer version of SmokyPost is required. Please update the plugin."
 msgstr "Se necesita una versión más reciente de SmokyPost. Actualiza el plugin."
 
-#: includes/Admin/Page.php:122
+#: includes/Admin/Page.php:124
 msgid "Platforms"
 msgstr "Plataformas"
 
-#: includes/Admin/Page.php:124
+#: includes/Admin/Page.php:126
 msgid "History"
 msgstr "Historial"
 
-#: includes/Admin/Page.php:125
+#: includes/Admin/Page.php:127
 msgid "Notifications"
 msgstr "Notificaciones"
 
-#: includes/Admin/Page.php:126 includes/Admin/Page.php:559
+#: includes/Admin/Page.php:128 includes/Admin/Page.php:566
 msgid "Account"
 msgstr "Cuenta"
 
-#: includes/Admin/Page.php:157
+#: includes/Admin/Page.php:159
 msgid "Terms of Service"
 msgstr "Términos del servicio"
 
-#: includes/Admin/Page.php:158
+#: includes/Admin/Page.php:160
 msgid "Privacy Policy"
 msgstr "Política de privacidad"
 
-#: includes/Admin/Page.php:159
+#: includes/Admin/Page.php:161
 msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
 msgstr "Comparte tus entradas y páginas en tus redes sociales de forma automática. Crea una cuenta gratuita o inicia sesión para conectar este sitio."
 
-#: includes/Admin/Page.php:160
+#: includes/Admin/Page.php:162
 msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
 msgstr "Al conectar, este sitio envía su dirección, las versiones de WordPress y PHP, el idioma y la zona horaria al servicio de SmokyPost (www.smokypost.com). El contenido de cada elemento que compartes se envía en el momento de compartirlo."
 
-#: includes/Admin/Page.php:164
+#: includes/Admin/Page.php:166
 msgid "Create a free account"
 msgstr "Crear una cuenta gratuita"
 
-#: includes/Admin/Page.php:166 includes/Admin/Page.php:175 includes/Admin/Page.php:188
+#: includes/Admin/Page.php:168 includes/Admin/Page.php:177 includes/Admin/Page.php:190
 msgid "E-mail"
 msgstr "Correo electrónico"
 
-#: includes/Admin/Page.php:167
+#: includes/Admin/Page.php:169
 msgid "Password (at least 8 characters)"
 msgstr "Contraseña (al menos 8 caracteres)"
 
 #. translators: 1: Terms of Service link, 2: Privacy Policy link
-#: includes/Admin/Page.php:169
+#: includes/Admin/Page.php:171
 #, php-format
 msgid "I accept the %1$s and the %2$s."
 msgstr "Acepto los %1$s y la %2$s."
 
-#: includes/Admin/Page.php:170
+#: includes/Admin/Page.php:172
 msgid "Create account and connect"
 msgstr "Crear cuenta y conectar"
 
-#: includes/Admin/Page.php:173
+#: includes/Admin/Page.php:175
 msgid "I already have an account"
 msgstr "Ya tengo una cuenta"
 
-#: includes/Admin/Page.php:176 includes/Admin/Page.php:446
+#: includes/Admin/Page.php:178 includes/Admin/Page.php:448
 msgid "Password"
 msgstr "Contraseña"
 
-#: includes/Admin/Page.php:177
+#: includes/Admin/Page.php:179
 msgid "Sign in and connect"
 msgstr "Iniciar sesión y conectar"
 
-#: includes/Admin/Page.php:180
+#: includes/Admin/Page.php:182
 msgid "Use a license key instead"
 msgstr "Usar una clave de licencia en su lugar"
 
-#: includes/Admin/Page.php:183
+#: includes/Admin/Page.php:185
 msgid "Connect with license key"
 msgstr "Conectar con clave de licencia"
 
-#: includes/Admin/Page.php:186
+#: includes/Admin/Page.php:188
 msgid "Forgot your password?"
 msgstr "¿Olvidaste tu contraseña?"
 
-#: includes/Admin/Page.php:189
+#: includes/Admin/Page.php:191
 msgid "Send reset link"
 msgstr "Enviar enlace de restablecimiento"
 
-#: includes/Admin/Page.php:208
+#: includes/Admin/Page.php:210
 msgid "Connect each platform and choose the page or account this site shares to."
 msgstr "Conecta cada plataforma y elige la página o la cuenta en la que comparte este sitio."
 
-#: includes/Admin/Page.php:223
+#: includes/Admin/Page.php:225
 msgid "Not included in your plan."
 msgstr "No incluido en tu plan."
 
-#: includes/Admin/Page.php:227
+#: includes/Admin/Page.php:229
 msgid "Temporarily unavailable. Please try again later."
 msgstr "Temporalmente no disponible. Inténtalo de nuevo más tarde."
 
-#: includes/Admin/Page.php:238
+#: includes/Admin/Page.php:240
 msgid "The connection has expired. Connect again to keep sharing."
 msgstr "La conexión ha caducado. Vuelve a conectar para seguir compartiendo."
 
-#: includes/Admin/Page.php:239
+#: includes/Admin/Page.php:241
 msgid "Connect again"
 msgstr "Conectar de nuevo"
 
-#: includes/Admin/Page.php:242
+#: includes/Admin/Page.php:244
 msgid "Change"
 msgstr "Cambiar"
 
-#: includes/Admin/Page.php:244
+#: includes/Admin/Page.php:246
 msgid "Remove"
 msgstr "Quitar"
 
-#: includes/Admin/Page.php:248
+#: includes/Admin/Page.php:250
 msgid "Not connected."
 msgstr "No conectado."
 
-#: includes/Admin/Page.php:250 includes/Admin/Page.php:342
+#: includes/Admin/Page.php:252 includes/Admin/Page.php:344
 msgid "Connect"
 msgstr "Conectar"
 
-#: includes/Admin/Page.php:254
+#: includes/Admin/Page.php:256
 msgid "Choose from your Facebook login"
 msgstr "Elegir desde tu inicio de sesión de Facebook"
 
-#: includes/Admin/Page.php:278
+#: includes/Admin/Page.php:280
 msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
 msgstr "Publica tu texto y un enlace en una de tus páginas de Facebook. Inicias sesión con Facebook."
 
-#: includes/Admin/Page.php:280
+#: includes/Admin/Page.php:282
 msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
 msgstr "Requiere una cuenta profesional de Instagram vinculada a una página de Facebook. Inicias sesión con Facebook."
 
-#: includes/Admin/Page.php:282
+#: includes/Admin/Page.php:284
 msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
 msgstr "Publica tu texto y un enlace en una de tus páginas de empresa de LinkedIn. Inicias sesión con LinkedIn."
 
-#: includes/Admin/Page.php:284
+#: includes/Admin/Page.php:286
 msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
 msgstr "Publica tu texto, hashtags y una tarjeta de enlace con la imagen en tu cuenta de Bluesky. Te conectas con tu identificador y una contraseña de aplicación."
 
-#: includes/Admin/Page.php:286
+#: includes/Admin/Page.php:288
 msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
 msgstr "Publica tu texto, hashtags y un enlace en tu cuenta de Mastodon en cualquier servidor de Mastodon. Autorizas SmokyPost en tu propio servidor."
 
-#: includes/Admin/Page.php:288
+#: includes/Admin/Page.php:290
 msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
 msgstr "Publica tu texto y una tarjeta de enlace en tu perfil de Threads. Inicias sesión con Threads."
 
-#: includes/Admin/Page.php:290
+#: includes/Admin/Page.php:292
 msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
 msgstr "Publica tu texto, etiquetas y una tarjeta de enlace con la imagen en uno de tus blogs de Tumblr. Inicias sesión con Tumblr."
 
-#: includes/Admin/Page.php:305
+#: includes/Admin/Page.php:307
 msgid "Automatic sharing:"
 msgstr "Compartir automáticamente:"
 
-#: includes/Admin/Page.php:305
+#: includes/Admin/Page.php:307
 msgid "On"
 msgstr "Activado"
 
-#: includes/Admin/Page.php:305
+#: includes/Admin/Page.php:307
 msgid "Off"
 msgstr "Desactivado"
 
-#: includes/Admin/Page.php:306
+#: includes/Admin/Page.php:308
 msgid "Turn off"
 msgstr "Desactivar"
 
-#: includes/Admin/Page.php:306
+#: includes/Admin/Page.php:308
 msgid "Turn on"
 msgstr "Activar"
 
-#: includes/Admin/Page.php:307
+#: includes/Admin/Page.php:309
 msgid "New items are shared here when they are published."
 msgstr "Los elementos nuevos se comparten aquí cuando se publican."
 
-#: includes/Admin/Page.php:307
+#: includes/Admin/Page.php:309
 msgid "Only shared when you click \"Share now\"."
 msgstr "Solo se comparte cuando haces clic en «Compartir ahora»."
 
 #. translators: %s: reason
-#: includes/Admin/Page.php:323
+#: includes/Admin/Page.php:325
 #, php-format
 msgid "You are signed in, but your accounts could not be listed: %s"
 msgstr "Has iniciado sesión, pero no se pudieron listar tus cuentas: %s"
 
-#: includes/Admin/Page.php:324
+#: includes/Admin/Page.php:326
 msgid "Try again"
 msgstr "Reintentar"
 
-#: includes/Admin/Page.php:324 includes/Admin/Page.php:362 includes/Admin/Page.php:525 includes/Admin/Page.php:577 includes/Admin/Page.php:717 includes/Admin/Page.php:773 includes/Editor.php:149 includes/Editor.php:481
+#: includes/Admin/Page.php:326 includes/Admin/Page.php:364 includes/Admin/Page.php:532 includes/Admin/Page.php:584 includes/Admin/Page.php:724 includes/Admin/Page.php:780 includes/Editor.php:149 includes/Editor.php:485
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: includes/Admin/Page.php:329
+#: includes/Admin/Page.php:331
 msgid "Connect your account first."
 msgstr "Conecta primero tu cuenta."
 
-#: includes/Admin/Page.php:329
+#: includes/Admin/Page.php:331
 msgid "Sign in first to see your pages."
 msgstr "Inicia sesión primero para ver tus páginas."
 
-#: includes/Admin/Page.php:330
+#: includes/Admin/Page.php:332
 msgid "No page or account with posting rights was found for this login."
 msgstr "No se encontró ninguna página ni cuenta con permiso de publicación para este inicio de sesión."
 
-#: includes/Admin/Page.php:332
+#: includes/Admin/Page.php:334
 msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
 msgstr "Comprueba que tu cuenta de Instagram sea profesional y esté vinculada a una de tus páginas de Facebook."
 
 #. translators: %s: name of the person who signed in
-#: includes/Admin/Page.php:356
+#: includes/Admin/Page.php:358
 #, php-format
 msgid "(via %s)"
 msgstr "(a través de %s)"
 
-#: includes/Admin/Page.php:361
+#: includes/Admin/Page.php:363
 msgid "Use this account"
 msgstr "Usar esta cuenta"
 
-#: includes/Admin/Page.php:364
+#: includes/Admin/Page.php:366
 msgid "Missing a page?"
 msgstr "¿Falta una página?"
 
-#: includes/Admin/Page.php:365
+#: includes/Admin/Page.php:367
 msgid "Sign in with another account"
 msgstr "Iniciar sesión con otra cuenta"
 
-#: includes/Admin/Page.php:378
+#: includes/Admin/Page.php:380
 msgid "Content types"
 msgstr "Tipos de contenido"
 
-#: includes/Admin/Page.php:382
+#: includes/Admin/Page.php:384
 msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
 msgstr "Solo estos tipos se comparten automáticamente y muestran el cuadro de SmokyPost en el editor."
 
-#: includes/Admin/Page.php:384
+#: includes/Admin/Page.php:386
 msgid "Automatic sharing"
 msgstr "Compartir automáticamente"
 
-#: includes/Admin/Page.php:385
+#: includes/Admin/Page.php:387
 msgid "Share new items automatically when they are published to:"
 msgstr "Compartir automáticamente los elementos nuevos al publicarse en:"
 
-#: includes/Admin/Page.php:387
+#: includes/Admin/Page.php:389
 msgid "not connected"
 msgstr "no conectado"
 
-#: includes/Admin/Page.php:390
+#: includes/Admin/Page.php:392
 msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
 msgstr "Desmarca una plataforma para dejar de compartir automáticamente en ella. Desmarca todas para desactivar el uso compartido automático. Aun así puedes compartir cualquier elemento tú mismo con «Compartir ahora» en el editor o en la lista de entradas, y desmarcar una plataforma para un solo elemento en el editor."
 
-#: includes/Admin/Page.php:392
+#: includes/Admin/Page.php:394
 msgid "Automatically created items"
 msgstr "Elementos creados automáticamente"
 
-#: includes/Admin/Page.php:392
+#: includes/Admin/Page.php:394
 msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
 msgstr "Compartir también los elementos publicados por otros plugins, importadores, la API REST o WP-CLI"
 
-#: includes/Admin/Page.php:393
+#: includes/Admin/Page.php:395
 msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
 msgstr "Activado por defecto. Los elementos creados por código (por ejemplo, un autoblog o un importador de feeds) se comparten en las plataformas indicadas arriba. Desactívalo si solo quieres compartir lo que publicas en el editor."
 
-#: includes/Admin/Page.php:394
+#: includes/Admin/Page.php:396
 msgid "Skip imported items older than"
 msgstr "Omitir elementos importados con más de"
 
-#: includes/Admin/Page.php:394
+#: includes/Admin/Page.php:396
 msgid "hours"
 msgstr "horas"
 
-#: includes/Admin/Page.php:396
+#: includes/Admin/Page.php:398
 msgid "Deleting items"
 msgstr "Eliminar elementos"
 
-#: includes/Admin/Page.php:396
+#: includes/Admin/Page.php:398
 msgid "Delete the shared posts when the item is deleted"
 msgstr "Eliminar las publicaciones compartidas cuando se elimine el elemento"
 
-#: includes/Admin/Page.php:397
+#: includes/Admin/Page.php:399
 msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
 msgstr "Desactivado por defecto. Cuando envías un elemento a la papelera o lo eliminas, SmokyPost también quita sus publicaciones de Facebook, LinkedIn, Bluesky, Mastodon, Threads y Tumblr. Instagram no permite que otras aplicaciones eliminen publicaciones, así que debes eliminarlas en la app de Instagram. Restaurar un elemento de la papelera no devuelve las publicaciones sociales."
 
-#: includes/Admin/Page.php:399
+#: includes/Admin/Page.php:401
 msgid "Message template"
 msgstr "Plantilla de mensaje"
 
-#: includes/Admin/Page.php:401
+#: includes/Admin/Page.php:403
 msgid "Placeholders:"
 msgstr "Marcadores:"
 
-#: includes/Admin/Page.php:401
+#: includes/Admin/Page.php:403
 msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
 msgstr "Cada plataforma añade el enlace como tarjeta de vista previa; en Instagram se añade al final del texto."
 
-#: includes/Admin/Page.php:402
+#: includes/Admin/Page.php:404
 msgid "Turn post tags into hashtags for {hashtags}"
 msgstr "Convertir las etiquetas de la entrada en hashtags para {hashtags}"
 
-#: includes/Admin/Page.php:404
+#: includes/Admin/Page.php:406
 msgid "Default image"
 msgstr "Imagen predeterminada"
 
-#: includes/Admin/Page.php:405
+#: includes/Admin/Page.php:407
 msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
 msgstr "Se usa cuando un elemento no tiene imagen destacada ni imagen en su contenido. Instagram siempre necesita una imagen."
 
-#: includes/Admin/Page.php:419
+#: includes/Admin/Page.php:421
 msgid "E-mail me when"
 msgstr "Enviarme un correo cuando"
 
-#: includes/Admin/Page.php:420
+#: includes/Admin/Page.php:422
 msgid "a share fails"
 msgstr "falle una publicación"
 
-#: includes/Admin/Page.php:421
+#: includes/Admin/Page.php:423
 msgid "an item was shared"
 msgstr "se haya compartido un contenido"
 
-#: includes/Admin/Page.php:422
+#: includes/Admin/Page.php:424
 msgid "You get one e-mail per item. A failed share is reported after SmokyPost has tried several times, and the same problem on the same platform is reported once a day. An e-mail that a connection has expired is always sent."
 msgstr "Recibes un correo por contenido. Una publicación fallida se avisa después de que SmokyPost lo haya intentado varias veces, y el mismo problema en la misma plataforma se avisa una vez al día. El correo que avisa de que una conexión ha caducado siempre se envía."
 
-#: includes/Admin/Page.php:424
+#: includes/Admin/Page.php:426
 msgid "Send e-mails to"
 msgstr "Enviar los correos a"
 
 #. translators: %s: e-mail address
-#: includes/Admin/Page.php:427
+#: includes/Admin/Page.php:429
 #, php-format
 msgid "Separate several addresses with commas. Leave empty to use the administrator address of this site (%s)."
 msgstr "Separa varias direcciones con comas. Déjalo vacío para usar la dirección del administrador de este sitio (%s)."
 
-#: includes/Admin/Page.php:429
+#: includes/Admin/Page.php:431
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Admin/Page.php:430
+#: includes/Admin/Page.php:432
 msgid "Send SmokyPost e-mails through an SMTP account"
 msgstr "Enviar los correos de SmokyPost con una cuenta SMTP"
 
-#: includes/Admin/Page.php:431
+#: includes/Admin/Page.php:433
 msgid "Use this when e-mails from your site do not arrive. Only the e-mails of SmokyPost use this account, other e-mails of your site stay as they are. You do not need a separate SMTP plugin for SmokyPost."
 msgstr "Úsalo si los correos de tu sitio no llegan. Solo los correos de SmokyPost usan esta cuenta; los demás correos de tu sitio no cambian. No necesitas un plugin SMTP aparte para SmokyPost."
 
-#: includes/Admin/Page.php:433
+#: includes/Admin/Page.php:435
 msgid "SMTP server"
 msgstr "Servidor SMTP"
 
-#: includes/Admin/Page.php:434
+#: includes/Admin/Page.php:436
 msgid "Port"
 msgstr "Puerto"
 
-#: includes/Admin/Page.php:435
+#: includes/Admin/Page.php:437
 msgid "Encryption"
 msgstr "Cifrado"
 
-#: includes/Admin/Page.php:437
+#: includes/Admin/Page.php:439
 msgid "TLS (usually port 587)"
 msgstr "TLS (normalmente puerto 587)"
 
-#: includes/Admin/Page.php:438
+#: includes/Admin/Page.php:440
 msgid "SSL (usually port 465)"
 msgstr "SSL (normalmente puerto 465)"
 
-#: includes/Admin/Page.php:439
+#: includes/Admin/Page.php:441
 msgid "No encryption"
 msgstr "Sin cifrado"
 
-#: includes/Admin/Page.php:444
+#: includes/Admin/Page.php:446
 msgid "Username"
 msgstr "Nombre de usuario"
 
-#: includes/Admin/Page.php:448
+#: includes/Admin/Page.php:450
 msgid "The password is set in wp-config.php."
 msgstr "La contraseña está definida en wp-config.php."
 
-#: includes/Admin/Page.php:452
+#: includes/Admin/Page.php:454
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "Hay una contraseña guardada. Déjalo vacío para conservarla."
 
-#: includes/Admin/Page.php:452
+#: includes/Admin/Page.php:454
 msgid "Remove the saved password"
 msgstr "Eliminar la contraseña guardada"
 
-#: includes/Admin/Page.php:454
+#: includes/Admin/Page.php:456
 msgid "The password is stored encrypted and never shown again. For Gmail and Outlook use an app password."
 msgstr "La contraseña se guarda cifrada y no se vuelve a mostrar. Para Gmail y Outlook usa una contraseña de aplicación."
 
-#: includes/Admin/Page.php:458
+#: includes/Admin/Page.php:460
 msgid "From e-mail"
 msgstr "Correo del remitente"
 
-#: includes/Admin/Page.php:459
+#: includes/Admin/Page.php:461
 msgid "Most providers only accept an address that belongs to the account."
 msgstr "La mayoría de los proveedores solo aceptan una dirección que pertenezca a la cuenta."
 
-#: includes/Admin/Page.php:460
+#: includes/Admin/Page.php:462
 msgid "From name"
 msgstr "Nombre del remitente"
 
-#: includes/Admin/Page.php:463
+#: includes/Admin/Page.php:465
 msgid "Save Changes"
 msgstr "Guardar cambios"
 
-#: includes/Admin/Page.php:464
+#: includes/Admin/Page.php:466
 msgid "Send a test e-mail"
 msgstr "Enviar un correo de prueba"
 
-#: includes/Admin/Page.php:465
+#: includes/Admin/Page.php:467
 msgid "The test e-mail saves the values above first and then uses them."
 msgstr "El correo de prueba guarda primero los valores de arriba y después los usa."
 
 #. translators: %d: number of days
-#: includes/Admin/Page.php:480
+#: includes/Admin/Page.php:482
 #, php-format
 msgid "Shares of the last %d day."
 msgid_plural "Shares of the last %d days."
 msgstr[0] "Compartidos del último %d día."
 msgstr[1] "Compartidos de los últimos %d días."
 
-#: includes/Admin/Page.php:492
+#: includes/Admin/Page.php:494
 msgid "Date"
 msgstr "Fecha"
 
-#: includes/Admin/Page.php:492
+#: includes/Admin/Page.php:494
 msgid "Item"
 msgstr "Elemento"
 
-#: includes/Admin/Page.php:492
+#: includes/Admin/Page.php:494
 msgid "Result"
 msgstr "Resultado"
 
-#: includes/Admin/Page.php:508
+#: includes/Admin/Page.php:515
 msgid "Nothing shared yet."
 msgstr "Todavía no se ha compartido nada."
 
-#: includes/Admin/Page.php:517
+#: includes/Admin/Page.php:524
 msgid "Clear history"
 msgstr "Borrar historial"
 
-#: includes/Admin/Page.php:517
+#: includes/Admin/Page.php:524
 msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
 msgstr "¿Borrar el historial de las fechas que elijas, o todo? Lo que ya se compartió permanece en tus redes sociales. Los elementos borrados dejan de aparecer en esta lista."
 
-#: includes/Admin/Page.php:519
+#: includes/Admin/Page.php:526
 msgid "From"
 msgstr "Desde"
 
-#: includes/Admin/Page.php:521
+#: includes/Admin/Page.php:528
 msgid "To"
 msgstr "Hasta"
 
-#: includes/Admin/Page.php:524
+#: includes/Admin/Page.php:531
 msgid "Leave the date empty to start at the first item or end today."
 msgstr "Deja la fecha vacía para empezar en el primer elemento o terminar hoy."
 
-#: includes/Admin/Page.php:525
+#: includes/Admin/Page.php:532
 msgid "Clear these dates"
 msgstr "Borrar estas fechas"
 
-#: includes/Admin/Page.php:525
+#: includes/Admin/Page.php:532
 msgid "Clear all history"
 msgstr "Borrar todo el historial"
 
-#: includes/Admin/Page.php:535 includes/Admin/Page.php:535
+#: includes/Admin/Page.php:542 includes/Admin/Page.php:542
 msgid "Day"
 msgstr "Día"
 
-#: includes/Admin/Page.php:539 includes/Admin/Page.php:539
+#: includes/Admin/Page.php:546 includes/Admin/Page.php:546
 msgid "Month"
 msgstr "Mes"
 
-#: includes/Admin/Page.php:543 includes/Admin/Page.php:543
+#: includes/Admin/Page.php:550 includes/Admin/Page.php:550
 msgid "Year"
 msgstr "Año"
 
-#: includes/Admin/Page.php:560 includes/Admin/Page.php:671
+#: includes/Admin/Page.php:567 includes/Admin/Page.php:678
 msgid "Plan"
 msgstr "Plan"
 
-#: includes/Admin/Page.php:561
+#: includes/Admin/Page.php:568
 msgid "License key"
 msgstr "Clave de licencia"
 
-#: includes/Admin/Page.php:562
+#: includes/Admin/Page.php:569
 msgid "Shared today"
 msgstr "Compartidos hoy"
 
 #. translators: 1: items used, 2: daily limit
-#: includes/Admin/Page.php:565 includes/Admin/Page.php:567
+#: includes/Admin/Page.php:572 includes/Admin/Page.php:574
 #, php-format
 msgid "%1$d of %2$d items"
 msgstr "%1$d de %2$d elementos"
 
-#: includes/Admin/Page.php:570
+#: includes/Admin/Page.php:577
 msgid "This site"
 msgstr "Este sitio"
 
-#: includes/Admin/Page.php:575
+#: includes/Admin/Page.php:582
 msgid "Disconnect this site"
 msgstr "Desconectar este sitio"
 
-#: includes/Admin/Page.php:575
+#: includes/Admin/Page.php:582
 msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
 msgstr "¿Desconectar este sitio de SmokyPost? Se detiene el uso compartido hasta que inicies sesión de nuevo."
 
-#: includes/Admin/Page.php:577
+#: includes/Admin/Page.php:584
 msgid "Yes, disconnect"
 msgstr "Sí, desconectar"
 
-#: includes/Admin/Page.php:586
+#: includes/Admin/Page.php:593
 msgid "How Pro works"
 msgstr "Cómo funciona Pro"
 
-#: includes/Admin/Page.php:587
+#: includes/Admin/Page.php:594
 msgid "Pay securely through Paddle."
 msgstr "Paga de forma segura con Paddle."
 
-#: includes/Admin/Page.php:588
+#: includes/Admin/Page.php:595
 msgid "Download SmokyPost Pro with the button below."
 msgstr "Descarga SmokyPost Pro con el botón de abajo."
 
-#: includes/Admin/Page.php:588
+#: includes/Admin/Page.php:595
 msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
 msgstr "Vuelve a esta página. Aparece un botón «Descargar SmokyPost Pro» y te enviamos el mismo enlace por correo electrónico."
 
-#: includes/Admin/Page.php:589
+#: includes/Admin/Page.php:596
 msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
 msgstr "Instálalo en Plugins > Añadir nuevo > Subir plugin y actívalo. Tu licencia se reconoce automáticamente, no hay que introducir ninguna clave."
 
-#: includes/Admin/Page.php:590
+#: includes/Admin/Page.php:597
 msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
 msgstr "SmokyPost Pro es un segundo plugin que funciona junto con SmokyPost: mantén ambos activos. Tarda aproximadamente un minuto. Reembolso completo dentro de los 14 días posteriores a tu primer pago."
 
-#: includes/Admin/Page.php:604
+#: includes/Admin/Page.php:611
 msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
 msgstr "Tu pago tarda más de lo habitual en aparecer aquí. Recarga esta página en unos minutos. Si tu plan sigue siendo Free pasada una hora, escribe a info@smokypost.com."
 
-#: includes/Admin/Page.php:608
+#: includes/Admin/Page.php:615
 msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
 msgstr "Pago recibido. Tu plan estará activo en un momento, esta página vuelve a comprobarlo sola."
 
-#: includes/Admin/Page.php:620
+#: includes/Admin/Page.php:627
 msgid "SmokyPost Pro"
 msgstr "SmokyPost Pro"
 
 #. translators: %s: version number
-#: includes/Admin/Page.php:623
+#: includes/Admin/Page.php:630
 #, php-format
 msgid "SmokyPost Pro %s is installed and active."
 msgstr "SmokyPost Pro %s está instalado y activo."
 
-#: includes/Admin/Page.php:624
+#: includes/Admin/Page.php:631
 msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
 msgstr "Sus ajustes están en SmokyPost > Pro y el calendario en SmokyPost > Calendario. Se actualiza solo."
 
-#: includes/Admin/Page.php:631
+#: includes/Admin/Page.php:638
 msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
 msgstr "SmokyPost Pro está instalado pero no activo. Actívalo en la página de Plugins."
 
-#: includes/Admin/Page.php:631
+#: includes/Admin/Page.php:638
 msgid "Open Plugins"
 msgstr "Abrir Plugins"
 
-#: includes/Admin/Page.php:636
+#: includes/Admin/Page.php:643
 msgid "Download SmokyPost Pro"
 msgstr "Descargar SmokyPost Pro"
 
-#: includes/Admin/Page.php:637
+#: includes/Admin/Page.php:644
 msgid "The link works for an hour. You can come back here and get a new one any time."
 msgstr "El enlace funciona durante una hora. Puedes volver aquí en cualquier momento para obtener uno nuevo."
 
-#: includes/Admin/Page.php:647 includes/Admin/Page.php:1267 includes/Api.php:130
+#: includes/Admin/Page.php:654 includes/Admin/Page.php:1274 includes/Api.php:130
 msgid "Something went wrong. Please try again."
 msgstr "Algo salió mal. Inténtalo de nuevo."
 
-#: includes/Admin/Page.php:666
+#: includes/Admin/Page.php:673
 msgid "Plans"
 msgstr "Planes"
 
-#: includes/Admin/Page.php:671
+#: includes/Admin/Page.php:678
 msgid "Sites"
 msgstr "Sitios"
 
-#: includes/Admin/Page.php:671
+#: includes/Admin/Page.php:678
 msgid "Items per day"
 msgstr "Elementos por día"
 
-#: includes/Admin/Page.php:671
+#: includes/Admin/Page.php:678
 msgid "Price"
 msgstr "Precio"
 
 #. translators: %s: price, for example $39
-#: includes/Admin/Page.php:679
+#: includes/Admin/Page.php:686
 #, php-format
 msgid "%s per year"
 msgstr "%s al año"
 
-#: includes/Admin/Page.php:681
+#: includes/Admin/Page.php:688
 msgid "Current plan"
 msgstr "Plan actual"
 
-#: includes/Admin/Page.php:684
+#: includes/Admin/Page.php:691
 msgid "Switch to this plan"
 msgstr "Cambiar a este plan"
 
-#: includes/Admin/Page.php:684
+#: includes/Admin/Page.php:691
 msgid "Upgrade"
 msgstr "Mejorar plan"
 
-#: includes/Admin/Page.php:689
+#: includes/Admin/Page.php:696
 msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
 msgstr "Los pagos los gestiona Paddle de forma segura. Los precios están en dólares estadounidenses; los impuestos se añaden al pagar donde correspondan."
 
-#: includes/Admin/Page.php:691
+#: includes/Admin/Page.php:698
 msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
 msgstr "El cambio de plan se aplica de inmediato. Verás el importe exacto y lo confirmarás antes de que se cobre nada."
 
-#: includes/Admin/Page.php:693 includes/Admin/Page.php:777
+#: includes/Admin/Page.php:700 includes/Admin/Page.php:784
 msgid "Manage subscription"
 msgstr "Gestionar suscripción"
 
-#: includes/Admin/Page.php:704
+#: includes/Admin/Page.php:711
 msgid "Cancel and refund"
 msgstr "Cancelar y reembolsar"
 
-#: includes/Admin/Page.php:706
+#: includes/Admin/Page.php:713
 msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
 msgstr "Hay reembolsos disponibles dentro de los 14 días posteriores a tu primer pago. Puedes detener la renovación en cualquier momento desde «Gestionar suscripción»."
 
-#: includes/Admin/Page.php:707 includes/Admin/Page.php:718
+#: includes/Admin/Page.php:714 includes/Admin/Page.php:725
 msgid "Questions about a payment? Write to info@smokypost.com."
 msgstr "¿Preguntas sobre un pago? Escribe a info@smokypost.com."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:713
+#: includes/Admin/Page.php:720
 #, php-format
 msgid "You can cancel and get a full refund until %s."
 msgstr "Puedes cancelar y obtener un reembolso completo hasta el %s."
 
-#: includes/Admin/Page.php:715
+#: includes/Admin/Page.php:722
 msgid "Cancel and get a refund"
 msgstr "Cancelar y obtener un reembolso"
 
-#: includes/Admin/Page.php:715
+#: includes/Admin/Page.php:722
 msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
 msgstr "¿Cancelar tu suscripción y obtener un reembolso completo? Todo lo que pagaste se devuelve a la tarjeta con la que pagaste. No se descuenta nada por los días usados. Tu plan termina de inmediato y este sitio vuelve a Free."
 
-#: includes/Admin/Page.php:717
+#: includes/Admin/Page.php:724
 msgid "Yes, cancel and refund"
 msgstr "Sí, cancelar y reembolsar"
 
-#: includes/Admin/Page.php:731 includes/Admin/Page.php:815
+#: includes/Admin/Page.php:738 includes/Admin/Page.php:822
 msgid "Starter"
 msgstr "Starter"
 
-#: includes/Admin/Page.php:732 includes/Admin/Page.php:816
+#: includes/Admin/Page.php:739 includes/Admin/Page.php:823
 msgid "Pro"
 msgstr "Pro"
 
-#: includes/Admin/Page.php:733 includes/Admin/Page.php:817
+#: includes/Admin/Page.php:740 includes/Admin/Page.php:824
 msgid "Agency"
 msgstr "Agency"
 
 #. translators: %s: plan name
-#: includes/Admin/Page.php:742
+#: includes/Admin/Page.php:749
 #, php-format
 msgid "Switch to the %s plan"
 msgstr "Cambiar al plan %s"
 
 #. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
-#: includes/Admin/Page.php:748
+#: includes/Admin/Page.php:755
 #, php-format
 msgid "You will be charged %1$s today on the card you paid with (%2$s)."
 msgstr "Hoy se te cobrarán %1$s en la tarjeta con la que pagaste (%2$s)."
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:751
+#: includes/Admin/Page.php:758
 #, php-format
 msgid "You will be charged %s today on the card you paid with."
 msgstr "Hoy se te cobrarán %s en la tarjeta con la que pagaste."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:756
+#: includes/Admin/Page.php:763
 #, php-format
 msgid "Your next renewal stays on %s."
 msgstr "Tu próxima renovación sigue siendo el %s."
 
-#: includes/Admin/Page.php:759
+#: includes/Admin/Page.php:766
 msgid "Nothing is charged today."
 msgstr "Hoy no se cobra nada."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:763
+#: includes/Admin/Page.php:770
 #, php-format
 msgid "The price difference is credited at your next renewal on %s."
 msgstr "La diferencia de precio se abona en tu próxima renovación del %s."
 
-#: includes/Admin/Page.php:765
+#: includes/Admin/Page.php:772
 msgid "The price difference is credited at your next renewal."
 msgstr "La diferencia de precio se abona en tu próxima renovación."
 
-#: includes/Admin/Page.php:768
+#: includes/Admin/Page.php:775
 msgid "Shall we continue?"
 msgstr "¿Continuamos?"
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:771
+#: includes/Admin/Page.php:778
 #, php-format
 msgid "Yes, charge %s"
 msgstr "Sí, cobrar %s"
 
-#: includes/Admin/Page.php:771
+#: includes/Admin/Page.php:778
 msgid "Yes, switch plan"
 msgstr "Sí, cambiar de plan"
 
-#: includes/Admin/Page.php:775
+#: includes/Admin/Page.php:782
 msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
 msgstr "¿Quieres pagar con otra tarjeta? Abre «Gestionar suscripción», actualiza tu método de pago y luego vuelve a cambiar de plan."
 
 #. translators: %s: last four digits of a card
-#: includes/Admin/Page.php:803
+#: includes/Admin/Page.php:810
 #, php-format
 msgid "ending in %s"
 msgstr "terminada en %s"
 
 #. translators: 1: card brand, for example Visa, 2: last four digits
-#: includes/Admin/Page.php:806
+#: includes/Admin/Page.php:813
 #, php-format
 msgid "%1$s ending in %2$s"
 msgstr "%1$s terminada en %2$s"
 
-#: includes/Admin/Page.php:814
+#: includes/Admin/Page.php:821
 msgid "Free"
 msgstr "Free"
 
-#: includes/Admin/Page.php:832
+#: includes/Admin/Page.php:839
 msgid "Sharing is paused until you confirm your e-mail address."
 msgstr "El uso compartido está en pausa hasta que confirmes tu correo electrónico."
 
 #. translators: %d: days left
-#: includes/Admin/Page.php:834
+#: includes/Admin/Page.php:841
 #, php-format
 msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
 msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
 msgstr[0] "Confirma tu correo electrónico. El uso compartido se pausará en %d día si no lo haces."
 msgstr[1] "Confirma tu correo electrónico. El uso compartido se pausará en %d días si no lo haces."
 
-#: includes/Admin/Page.php:837
+#: includes/Admin/Page.php:844
 msgid "Send the link again"
 msgstr "Enviar el enlace de nuevo"
 
-#: includes/Admin/Page.php:870
+#: includes/Admin/Page.php:877
 msgid "Bluesky handle"
 msgstr "Identificador de Bluesky"
 
-#: includes/Admin/Page.php:871
+#: includes/Admin/Page.php:878
 msgid "App password"
 msgstr "Contraseña de aplicación"
 
-#: includes/Admin/Page.php:872
+#: includes/Admin/Page.php:879
 msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
 msgstr "Usa una contraseña de aplicación, no tu contraseña principal de Bluesky. Solo pueden usarla aplicaciones como esta y puedes eliminarla en Bluesky cuando quieras."
 
-#: includes/Admin/Page.php:873
+#: includes/Admin/Page.php:880
 msgid "How do I get an app password?"
 msgstr "¿Cómo obtengo una contraseña de aplicación?"
 
 #. translators: %s: link to the Bluesky app password page
-#: includes/Admin/Page.php:874
+#: includes/Admin/Page.php:881
 #, php-format
 msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
 msgstr "Abre %s (o, en Bluesky, Ajustes > Privacidad y seguridad > Contraseñas de aplicación)."
 
-#: includes/Admin/Page.php:875
+#: includes/Admin/Page.php:882
 msgid "Click \"Add App Password\" and name it SmokyPost."
 msgstr "Haz clic en «Add App Password» y ponle el nombre SmokyPost."
 
-#: includes/Admin/Page.php:876
+#: includes/Admin/Page.php:883
 msgid "Copy the password Bluesky shows and paste it here."
 msgstr "Copia la contraseña que muestra Bluesky y pégala aquí."
 
-#: includes/Admin/Page.php:882
+#: includes/Admin/Page.php:889
 msgid "Your Mastodon server"
 msgstr "Tu servidor de Mastodon"
 
-#: includes/Admin/Page.php:883
+#: includes/Admin/Page.php:890
 msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
 msgstr "La dirección del servidor en el que está tu cuenta, por ejemplo mastodon.social, o tu nombre completo como @nombre@mastodon.social. Autorizarás SmokyPost en ese servidor."
 
-#: includes/Admin/Page.php:922
+#: includes/Admin/Page.php:929
 msgid "Signed in. Now choose the account this site shares to."
 msgstr "Sesión iniciada. Ahora elige la cuenta en la que comparte este sitio."
 
-#: includes/Admin/Page.php:924
+#: includes/Admin/Page.php:931
 msgid "The sign-in was cancelled."
 msgstr "Se canceló el inicio de sesión."
 
-#: includes/Admin/Page.php:925
+#: includes/Admin/Page.php:932
 msgid "The sign-in did not work. Please try again."
 msgstr "El inicio de sesión no funcionó. Inténtalo de nuevo."
 
-#: includes/Admin/Page.php:941
+#: includes/Admin/Page.php:948
 msgid "Good to know:"
 msgstr "Conviene saber:"
 
-#: includes/Admin/Page.php:941
+#: includes/Admin/Page.php:948
 msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
 msgstr "SmokyPost comparte automáticamente las entradas nuevas al publicarse, incluidas las creadas por otros plugins, importadores o la API REST. Puedes activar o desactivar el uso compartido automático para cada plataforma en su tarjeta de abajo o en Ajustes."
 
-#: includes/Admin/Page.php:943
+#: includes/Admin/Page.php:950
 msgid "Got it"
 msgstr "Entendido"
 
-#: includes/Admin/Page.php:943
+#: includes/Admin/Page.php:950
 msgid "Open settings"
 msgstr "Abrir ajustes"
 
-#: includes/Admin/Page.php:955
+#: includes/Admin/Page.php:962
 msgid "SmokyPost is almost ready."
 msgstr "SmokyPost está casi listo."
 
-#: includes/Admin/Page.php:955
+#: includes/Admin/Page.php:962
 msgid "Connect this site"
 msgstr "Conectar este sitio"
 
-#: includes/Admin/Page.php:968
+#: includes/Admin/Page.php:975
 msgid "You are not allowed to do this."
 msgstr "No tienes permiso para hacer esto."
 
-#: includes/Admin/Page.php:1014 includes/Admin/Page.php:1082
+#: includes/Admin/Page.php:1021 includes/Admin/Page.php:1089
 msgid "Please enter a valid e-mail address."
 msgstr "Introduce una dirección de correo electrónico válida."
 
-#: includes/Admin/Page.php:1016
+#: includes/Admin/Page.php:1023
 msgid "Please enter your password."
 msgstr "Introduce tu contraseña."
 
-#: includes/Admin/Page.php:1018
+#: includes/Admin/Page.php:1025
 msgid "Please use a password with at least 8 characters."
 msgstr "Usa una contraseña de al menos 8 caracteres."
 
-#: includes/Admin/Page.php:1020
+#: includes/Admin/Page.php:1027
 msgid "Please accept the Terms of Service and the Privacy Policy."
 msgstr "Acepta los Términos del servicio y la Política de privacidad."
 
-#: includes/Admin/Page.php:1043
+#: includes/Admin/Page.php:1050
 msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
 msgstr "Tu cuenta está lista y este sitio está conectado. Te enviamos un correo para confirmar tu dirección."
 
-#: includes/Admin/Page.php:1059
+#: includes/Admin/Page.php:1066
 msgid "Signed in. This site is connected."
 msgstr "Sesión iniciada. Este sitio está conectado."
 
-#: includes/Admin/Page.php:1065
+#: includes/Admin/Page.php:1072
 msgid "Please enter your license key."
 msgstr "Introduce tu clave de licencia."
 
-#: includes/Admin/Page.php:1076
+#: includes/Admin/Page.php:1083
 msgid "License activated. This site is connected."
 msgstr "Licencia activada. Este sitio está conectado."
 
-#: includes/Admin/Page.php:1085
+#: includes/Admin/Page.php:1092
 msgid "If an account exists for this address, we sent a link to reset the password."
 msgstr "Si existe una cuenta con esta dirección, hemos enviado un enlace para restablecer la contraseña."
 
-#: includes/Admin/Page.php:1093
+#: includes/Admin/Page.php:1100
 msgid "This site is disconnected from SmokyPost."
 msgstr "Este sitio está desconectado de SmokyPost."
 
-#: includes/Admin/Page.php:1118
+#: includes/Admin/Page.php:1125
 msgid "Please choose valid dates."
 msgstr "Elige fechas válidas."
 
-#: includes/Admin/Page.php:1122
+#: includes/Admin/Page.php:1129
 msgid "The first date must be before the last date."
 msgstr "La primera fecha debe ser anterior a la última."
 
 #. translators: %d: number of items
-#: includes/Admin/Page.php:1136
+#: includes/Admin/Page.php:1143
 #, php-format
 msgid "Cleared %d item from the history."
 msgid_plural "Cleared %d items from the history."
 msgstr[0] "Se borró %d elemento del historial."
 msgstr[1] "Se borraron %d elementos del historial."
 
-#: includes/Admin/Page.php:1136
+#: includes/Admin/Page.php:1143
 msgid "There was nothing to clear. Items that are still being sent stay in the list."
 msgstr "No había nada que borrar. Los elementos que aún se están enviando permanecen en la lista."
 
-#: includes/Admin/Page.php:1144
+#: includes/Admin/Page.php:1151
 msgid "We sent the confirmation link again."
 msgstr "Hemos vuelto a enviar el enlace de confirmación."
 
-#: includes/Admin/Page.php:1194
+#: includes/Admin/Page.php:1201
 msgid "Connected. Now choose the account this site shares to."
 msgstr "Conectado. Ahora elige la cuenta en la que comparte este sitio."
 
-#: includes/Admin/Page.php:1229
+#: includes/Admin/Page.php:1236
 msgid "That plan change has expired. Please choose the plan again."
 msgstr "Ese cambio de plan ha caducado. Elige el plan de nuevo."
 
-#: includes/Admin/Page.php:1241
+#: includes/Admin/Page.php:1248
 msgid "Your plan is being changed. It can take a minute to show here."
 msgstr "Tu plan se está cambiando. Puede tardar un minuto en aparecer aquí."
 
-#: includes/Admin/Page.php:1258
+#: includes/Admin/Page.php:1265
 msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
 msgstr "Se ha solicitado tu reembolso y se ha cancelado tu suscripción. Paddle devuelve el dinero a la tarjeta con la que pagaste; puede tardar unos días en reflejarse."
 
 #. translators: 1: page name, 2: platform name
-#: includes/Admin/Page.php:1280
+#: includes/Admin/Page.php:1287
 #, php-format
 msgid "%1$s is now connected to %2$s."
 msgstr "%1$s está ahora conectado a %2$s."
 
-#: includes/Admin/Page.php:1296 includes/Admin/Page.php:1306
+#: includes/Admin/Page.php:1303 includes/Admin/Page.php:1313
 msgid "Settings saved."
 msgstr "Ajustes guardados."
 
-#: includes/Admin/Page.php:1314
+#: includes/Admin/Page.php:1321
 msgid "SmokyPost test e-mail"
 msgstr "Correo de prueba de SmokyPost"
 
-#: includes/Admin/Page.php:1315
+#: includes/Admin/Page.php:1322
 msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
 msgstr "Este es un correo de prueba de SmokyPost. Si puedes leerlo, los correos de SmokyPost te llegan."
 
 #. translators: %s: e-mail addresses
-#: includes/Admin/Page.php:1319
+#: includes/Admin/Page.php:1326
 #, php-format
 msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
 msgstr "El correo de prueba se envió a %s. Revisa tu bandeja de entrada y la carpeta de spam."
 
 #. translators: %s: error from the mail server
-#: includes/Admin/Page.php:1326
+#: includes/Admin/Page.php:1333
 #, php-format
 msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
 msgstr "No se pudo enviar el correo de prueba: %s Revisa el servidor, el puerto y el cifrado."
 
-#: includes/Admin/Page.php:1327
+#: includes/Admin/Page.php:1334
 msgid "The test e-mail could not be sent. Check the server, port and encryption."
 msgstr "No se pudo enviar el correo de prueba. Revisa el servidor, el puerto y el cifrado."
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1342
+#: includes/Admin/Page.php:1349
 #, php-format
 msgid "Automatic sharing to %s is on."
 msgstr "El uso compartido automático en %s está activado."
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1344
+#: includes/Admin/Page.php:1351
 #, php-format
 msgid "Automatic sharing to %s is off."
 msgstr "El uso compartido automático en %s está desactivado."
@@ -1128,11 +1132,11 @@ msgstr "Programar"
 msgid "Cancel the scheduled share"
 msgstr "Cancelar el uso compartido programado"
 
-#: includes/Editor.php:147 includes/Editor.php:478
+#: includes/Editor.php:147 includes/Editor.php:477
 msgid "Delete shared posts"
 msgstr "Eliminar publicaciones compartidas"
 
-#: includes/Editor.php:148 includes/Editor.php:480
+#: includes/Editor.php:148 includes/Editor.php:484
 msgid "Yes, delete"
 msgstr "Sí, eliminar"
 
@@ -1140,7 +1144,7 @@ msgstr "Sí, eliminar"
 msgid "Save the item to apply the change."
 msgstr "Guarda el elemento para aplicar el cambio."
 
-#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:530
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:542
 msgid "You are not allowed to share this item."
 msgstr "No tienes permiso para compartir este elemento."
 
@@ -1170,35 +1174,33 @@ msgstr "Se canceló el uso compartido programado."
 msgid "Nothing to cancel: it was already sent."
 msgstr "Nada que cancelar: ya se envió."
 
-#. translators: %s: platform names, for example "Facebook, Bluesky"
-#: includes/Editor.php:456
-#, php-format
-msgid "Delete the shared posts from %s? The item itself stays on your site."
-msgstr "¿Eliminar las publicaciones compartidas en %s? El elemento en sí permanece en tu sitio."
+#: includes/Editor.php:455
+msgid "Choose where to delete the shared posts. The item itself stays on your site."
+msgstr "Elige dónde eliminar las publicaciones compartidas. El elemento en sí permanece en tu sitio."
 
 #. translators: %s: platform names, for example "Instagram"
-#: includes/Editor.php:459 includes/Editor.php:511
+#: includes/Editor.php:458 includes/Editor.php:522
 #, php-format
 msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
 msgstr "Las publicaciones en %s no se pueden eliminar desde aquí. Elimínalas tú mismo en la aplicación."
 
-#: includes/Editor.php:493
+#: includes/Editor.php:497
 msgid "You are not allowed to change this item."
 msgstr "No tienes permiso para cambiar este elemento."
 
-#: includes/Editor.php:499
+#: includes/Editor.php:503
 msgid "There is nothing to delete for this item."
 msgstr "No hay nada que eliminar para este elemento."
 
-#: includes/Editor.php:508
+#: includes/Editor.php:519
 msgid "Deleting… You can leave this page, it continues in the background."
 msgstr "Eliminando… Puedes salir de esta página, continúa en segundo plano."
 
-#: includes/Editor.php:550
+#: includes/Editor.php:562
 msgid "Finished, but something failed. See below."
 msgstr "Terminado, pero algo falló. Mira abajo."
 
-#: includes/Editor.php:550
+#: includes/Editor.php:562
 msgid "Done."
 msgstr "Hecho."
 

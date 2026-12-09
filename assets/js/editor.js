@@ -152,6 +152,7 @@
 		var busyState = useState( false );
 		var removeState = useState( data.remove || null );
 		var confirmState = useState( false );
+		var pickedState = useState( null ); // Platforms ticked for "Delete shared posts"; null = all of them.
 		var waitingState = useState( !! data.waiting );
 
 		if ( ! data.connected || ! data.targets.length ) {
@@ -262,12 +263,29 @@
 				.finally( function () { busyState[ 1 ]( false ); } );
 		}
 
+		// Platforms that can be chosen for "Delete shared posts", and which of them are ticked.
+		function deleteSlugs() {
+			return removeState[ 0 ] && removeState[ 0 ].items ? Object.keys( removeState[ 0 ].items ) : [];
+		}
+		function deleteChoice() {
+			var all = deleteSlugs();
+			return pickedState[ 0 ] ? pickedState[ 0 ].filter( function ( s ) { return all.indexOf( s ) !== -1; } ) : all;
+		}
+		function togglePicked( slug, on ) {
+			var now = deleteChoice().filter( function ( s ) { return s !== slug; } );
+			if ( on ) {
+				now.push( slug );
+			}
+			pickedState[ 1 ]( now );
+		}
+
 		// "Delete shared posts": takes the posts down without deleting the item.
 		function unshare() {
 			var body = new window.FormData();
 			body.append( 'action', 'smokypost_unshare' );
 			body.append( 'nonce', data.nonce );
 			body.append( 'post_id', post.id );
+			deleteChoice().forEach( function ( slug ) { body.append( 'platforms[]', slug ); } );
 			busyState[ 1 ]( true );
 			resultState[ 1 ]( data.removeLabels.working );
 			window.fetch( data.ajaxUrl, { method: 'POST', credentials: 'same-origin', body: body } )
@@ -279,7 +297,8 @@
 					}
 					if ( r.success ) {
 						confirmState[ 1 ]( false );
-						removeState[ 1 ]( null );
+						pickedState[ 1 ]( null );
+						removeState[ 1 ]( r.data && r.data.remove ? r.data.remove : null );
 						if ( r.data && false === r.data.finished ) {
 							pollStatus( 0 );
 						}
@@ -346,8 +365,16 @@
 			children.push( el( 'details', { key: 'delete', className: 'smokypost-confirm smokypost-unshare', open: confirmState[ 0 ] },
 				el( 'summary', { className: 'components-button is-secondary', onClick: function ( e ) { e.preventDefault(); confirmState[ 1 ]( true ); } }, L2.open ),
 				el( C.Notice, { status: 'warning', isDismissible: false, className: 'smokypost-warning' }, removeState[ 0 ].text ),
+				deleteSlugs().map( function ( slug ) {
+					return el( C.CheckboxControl, {
+						key: 'del-' + slug,
+						label: removeState[ 0 ].items[ slug ],
+						checked: deleteChoice().indexOf( slug ) !== -1,
+						onChange: function ( on ) { togglePicked( slug, on ); }
+					} );
+				} ),
 				el( 'div', { className: 'smokypost-image-actions' },
-					el( C.Button, { variant: 'primary', isDestructive: true, isBusy: busyState[ 0 ], disabled: busyState[ 0 ], onClick: unshare }, L2.yes ),
+					el( C.Button, { variant: 'primary', isDestructive: true, isBusy: busyState[ 0 ], disabled: busyState[ 0 ] || ! deleteChoice().length, onClick: unshare }, L2.yes ),
 					el( C.Button, { variant: 'link', onClick: function () { confirmState[ 1 ]( false ); } }, L2.cancel )
 				)
 			) );

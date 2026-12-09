@@ -452,8 +452,7 @@ final class Editor {
 		if ( ! $plan ) {
 			return null;
 		}
-		/* translators: %s: platform names, for example "Facebook, Bluesky" */
-		$text = sprintf( __( 'Delete the shared posts from %s? The item itself stays on your site.', 'smokypost' ), implode( ', ', $plan['delete'] ) );
+		$text = __( 'Choose where to delete the shared posts. The item itself stays on your site.', 'smokypost' );
 		if ( $plan['manual'] ) {
 			/* translators: %s: platform names, for example "Instagram" */
 			$text .= ' ' . sprintf( __( 'Posts on %s cannot be deleted from here. Delete them in the app yourself.', 'smokypost' ), implode( ', ', $plan['manual'] ) );
@@ -476,7 +475,12 @@ final class Editor {
 			return '';
 		}
 		$html  = '<details class="smokypost-confirm smokypost-unshare"><summary class="' . ( 'button' === $style ? 'button' : 'button-link' ) . '">' . esc_html__( 'Delete shared posts', 'smokypost' ) . '</summary>';
-		$html .= '<div class="notice notice-warning inline"><p>' . esc_html( $plan['text'] ) . '</p><p>';
+		$html .= '<div class="notice notice-warning inline"><p>' . esc_html( $plan['text'] ) . '</p>';
+		$html .= '<p class="smokypost-unshare-platforms">';
+		foreach ( (array) $plan['items'] as $slug => $label ) {
+			$html .= '<label><input type="checkbox" name="smokypost_platforms[]" value="' . esc_attr( (string) $slug ) . '" checked> ' . esc_html( (string) $label ) . '</label><br>';
+		}
+		$html .= '</p><p>';
 		$html .= '<button type="button" class="button button-primary smokypost-unshare-now" data-post="' . (int) $post_id . '" data-nonce="' . esc_attr( $nonce ) . '">' . esc_html__( 'Yes, delete', 'smokypost' ) . '</button> ';
 		$html .= '<button type="button" class="button-link smokypost-confirm-cancel">' . esc_html__( 'Cancel', 'smokypost' ) . '</button> ';
 		$html .= '<span class="smokypost-share-result" aria-live="polite"></span></p></div></details>';
@@ -501,7 +505,14 @@ final class Editor {
 				)
 			);
 		}
-		$result = Sharer::run_removal( $post_id, 6 );
+		$platforms = null;
+		if ( isset( $_POST['platforms'] ) ) {
+			$platforms = array_values( array_intersect( array_map( 'sanitize_key', (array) wp_unslash( $_POST['platforms'] ) ), array_keys( $plan['items'] ) ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- sanitized by sanitize_key().
+			if ( ! $platforms ) {
+				wp_send_json_error( array( 'message' => __( 'Choose at least one platform to delete from.', 'smokypost' ) ) );
+			}
+		}
+		$result = Sharer::run_removal( $post_id, 6, $platforms );
 		if ( is_wp_error( $result ) ) {
 			wp_send_json_error( array( 'message' => $result->get_error_message() ) );
 		}
@@ -515,6 +526,7 @@ final class Editor {
 			array(
 				'message'  => $message,
 				'last'     => Status::for_post( $post_id ),
+				'remove'   => self::delete_plan( $post_id ),
 				'finished' => ! is_array( $last ) || Sharer::is_finished( $last ),
 			)
 		);

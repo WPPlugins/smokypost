@@ -8,6 +8,7 @@
 namespace SmokyPost\Admin;
 
 use SmokyPost\Api;
+use SmokyPost\Editor;
 use SmokyPost\Mailer;
 use SmokyPost\Settings;
 use SmokyPost\Status;
@@ -74,6 +75,7 @@ final class Page {
 				'ajaxUrl'           => admin_url( 'admin-ajax.php' ),
 				'working'           => __( 'Sending…', 'smokypost' ),
 				'deleting'          => __( 'Deleting…', 'smokypost' ),
+				'chooseOne'         => __( 'Choose at least one platform to delete from.', 'smokypost' ),
 				'stillSending'      => __( 'Still sending. Check the History tab in a few minutes.', 'smokypost' ),
 			)
 		);
@@ -502,6 +504,11 @@ final class Page {
 					'last'  => Status::summary( $share ),
 				)
 			);
+			// Delete the posts of an item's latest share from here, so there is no need to open the item.
+			$last_share = $post ? get_post_meta( $post->ID, '_smokypost_last', true ) : null;
+			if ( $post && current_user_can( 'edit_post', $post->ID ) && is_array( $last_share ) && (int) $last_share['id'] === (int) $share['id'] ) {
+				echo Editor::delete_html( $post->ID, wp_create_nonce( 'smokypost_share_now' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in delete_html().
+			}
 			echo '</td></tr>';
 		}
 		if ( ! $shares ) {

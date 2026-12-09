@@ -40,7 +40,7 @@ final class Sharer {
 		add_action( self::SYNC_HOOK, array( self::class, 'sync' ) );
 		add_action( 'wp_trash_post', array( self::class, 'on_delete' ) );
 		add_action( 'before_delete_post', array( self::class, 'on_delete' ) );
-		add_action( self::REMOVE_HOOK, array( self::class, 'run_removal' ), 10, 2 );
+		add_action( self::REMOVE_HOOK, array( self::class, 'run_removal' ), 10, 3 );
 		add_action( self::RETRY_HOOK, array( self::class, 'retry' ) );
 		add_filter( 'cron_schedules', array( self::class, 'schedules' ) ); // phpcs:ignore WordPress.WP.CronInterval
 	}
@@ -686,7 +686,7 @@ final class Sharer {
 	 * allow other apps to delete posts).
 	 *
 	 * @param int $post_id Post id.
-	 * @return array<string, string[]>|null Labels under "delete" and "manual"; null when there is nothing to delete.
+	 * @return array<string, mixed>|null Labels under "delete" and "manual", and "items" (platform slug => label) of what can be chosen; null when there is nothing to delete.
 	 */
 	public static function removal_plan( $post_id ) {
 		$last = get_post_meta( (int) $post_id, '_smokypost_last', true );
@@ -720,19 +720,32 @@ final class Sharer {
 		return array(
 			'delete' => array_values( $delete ),
 			'manual' => array_values( $manual ),
+			'items'  => $delete,
 		);
 	}
 
 	/**
-	 * @param int $post_id Post id.
-	 * @param int $attempt 1 to 6; SmokyPost is tried again hourly when it cannot be reached.
+	 * @param int           $post_id   Post id.
+	 * @param int           $attempt   1 to 6; SmokyPost is tried again hourly when it cannot be reached.
+	 * @param string[]|null $platforms Delete only on these platforms; null for all.
 	 * @return array<string, mixed>|\WP_Error What SmokyPost answered.
 	 */
-	public static function run_removal( $post_id, $attempt = 1 ) {
-		$result = Api::request( 'POST', '/shares/remove', array( 'post_id' => (int) $post_id ) );
+	public static function run_removal( $post_id, $attempt = 1, $platforms = null ) {
+		$body = array( 'post_id' => (int) $post_id );
+		if ( is_array( $platforms ) ) {
+			$platforms         = array_values( array_map( 'sanitize_key', $platforms ) );
+			$body['platforms'] = $platforms;
+		} else {
+			$platforms = null;
+		}
+		$result = Api::request( 'POST', '/shares/remove', $body );
 		if ( is_wp_error( $result ) ) {
 			if ( (int) $attempt < 6 ) {
-				wp_schedule_single_event( time() + HOUR_IN_SECONDS, self::REMOVE_HOOK, array( (int) $post_id, (int) $attempt + 1 ) );
+				$args = array( (int) $post_id, (int) $attempt + 1 );
+				if ( null !== $platforms ) {
+					$args[] = $platforms;
+				}
+				wp_schedule_single_event( time() + HOUR_IN_SECONDS, self::REMOVE_HOOK, $args );
 			}
 			return $result;
 		}

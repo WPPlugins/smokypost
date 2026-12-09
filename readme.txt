@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, linkedin
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.5
+Stable tag: 0.3.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -26,7 +26,7 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 * **The right image.** SmokyPost uses the featured image, then the first image in the content, then your default image. The editor shows a preview and where the image comes from, and you can pick another image from the content or the Media Library.
 * **Made for each platform.** Facebook gets a link preview, LinkedIn an article card, and Instagram an image post that is cropped to a size Instagram accepts.
 * **Instagram safety net.** Instagram needs an image. You get a warning in the editor and before publishing, and skipped items are marked in the post list.
-* **Clear status.** See the result for each platform in the editor, FB, IG and LI badges in the post list, and a History tab. Failure reasons are written in plain language.
+* **Clear status.** See the result for each platform in the editor, FB, IG and LI badges in the post list, and a History tab where you can also delete an item's shared posts, on all platforms or only the ones you choose. Failure reasons are written in plain language.
 * **No lost shares.** If a platform is busy or says no, SmokyPost tries again later, and sends you an e-mail when a connection needs to be renewed.
 * **E-mail notifications.** Get an e-mail when a share fails and, if you like, when an item was shared. Send them to one or more addresses, and use your own SMTP account if the e-mails of your site do not arrive.
 * **Works with automated content.** Posts created by other plugins, importers, autoblogs, the REST API and WP-CLI are shared too. You can turn this off, and old imports are skipped.
@@ -151,10 +151,13 @@ English is the original. Turkish is written and checked by the author, a native 
 1. The Platforms tab: connect Facebook, Instagram, LinkedIn, Bluesky, Mastodon, Threads and Tumblr and switch automatic sharing on or off for each platform.
 2. The SmokyPost panel in the block editor: see the image that will be shared, pick the platforms and write a custom message.
 3. The post list shows where each item was shared, with a bulk action to share several items at once.
-4. The History tab lists the latest shares and their result for each platform.
+4. The History tab lists the latest shares and their result for each platform, with a way to delete the shared posts.
 5. Settings: content types, message template, hashtags, default image and rules for automatically created items.
 
 == Upgrade Notice ==
+
+= 0.3.6 =
+Delete shared posts from the History tab, and choose which platforms to delete from.
 
 = 0.3.5 =
 Facebook Pages and Instagram are now available to everyone.
@@ -259,6 +262,10 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.3.6 =
+* New: "Delete shared posts" is now also in the History tab, next to the item's latest share, so you do not have to open the item first.
+* New: "Delete shared posts" lets you choose the platforms to delete from (all are ticked by default), in the editor, the post list and the History tab.
 
 = 0.3.5 =
 * Facebook Pages and Instagram business accounts are now available to everyone: Meta approved SmokyPost. The description and the FAQ list what works today.

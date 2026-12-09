@@ -121,6 +121,15 @@
 			ubody.append( 'action', 'smokypost_unshare' );
 			ubody.append( 'nonce', unshare.getAttribute( 'data-nonce' ) );
 			ubody.append( 'post_id', unshare.getAttribute( 'data-post' ) );
+			var box = unshare.closest( 'details' );
+			var ticked = box ? box.querySelectorAll( 'input[name="smokypost_platforms[]"]:checked' ) : [];
+			if ( box && box.querySelector( 'input[name="smokypost_platforms[]"]' ) && ! ticked.length ) {
+				if ( uout ) {
+					uout.textContent = ' ' + ( cfg.chooseOne || '' );
+				}
+				return;
+			}
+			Array.prototype.forEach.call( ticked, function ( input ) { ubody.append( 'platforms[]', input.value ); } );
 			if ( uout ) {
 				uout.textContent = ' ' + ( cfg.deleting || '…' );
 			}
