@@ -1,10 +1,10 @@
 === SmokyPost – Social Auto Share ===
 Contributors: smokysystems
-Tags: auto post, social sharing, facebook, instagram, linkedin
+Tags: auto post, social sharing, facebook, instagram, bluesky
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.7
+Stable tag: 0.3.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -24,9 +24,9 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 * **Share now.** Send any published post or page from the editor or the post list, one at a time or several at once with a bulk action. Updating a published item does not share it again.
 * **Control for each item.** Tick the platforms you want and write a custom message in the editor. A message template with placeholders covers everything else, and post tags can become hashtags.
 * **The right image.** SmokyPost uses the featured image, then the first image in the content, then your default image. The editor shows a preview and where the image comes from, and you can pick another image from the content or the Media Library.
-* **Made for each platform.** Facebook gets a link preview, LinkedIn an article card, and Instagram an image post that is cropped to a size Instagram accepts.
+* **Made for each platform.** Facebook gets a link preview, LinkedIn an article card, and Instagram an image post that is cropped to a size Instagram accepts. Bluesky gets a link card, and Mastodon, Threads and Tumblr get the image with your text and link.
 * **Instagram safety net.** Instagram needs an image. You get a warning in the editor and before publishing, and skipped items are marked in the post list.
-* **Clear status.** See the result for each platform in the editor, FB, IG and LI badges in the post list, and a History tab where you can also delete an item's shared posts, on all platforms or only the ones you choose. Failure reasons are written in plain language.
+* **Clear status.** See the result for each platform in the editor, FB, IG, LI, BS, MA, TH and TB badges in the post list, and a History tab where you can also delete an item's shared posts, on all platforms or only the ones you choose. Failure reasons are written in plain language.
 * **No lost shares.** If a platform is busy or says no, SmokyPost tries again later, and sends you an e-mail when a connection needs to be renewed.
 * **E-mail notifications.** Get an e-mail when a share fails and, if you like, when an item was shared. Send them to one or more addresses, and use your own SMTP account if the e-mails of your site do not arrive.
 * **Works with automated content.** Posts created by other plugins, importers, autoblogs, the REST API and WP-CLI are shared too. You can turn this off, and old imports are skipped.
@@ -156,6 +156,9 @@ English is the original. Turkish is written and checked by the author, a native 
 
 == Upgrade Notice ==
 
+= 0.3.8 =
+Description and banner updated. No change in how the plugin works.
+
 = 0.3.7 =
 Tumblr blogs are now available.
 
@@ -266,6 +269,9 @@ New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
 
+= 0.3.8 =
+* The description now names every platform: the platform formats and the post list badges (Facebook, Instagram, LinkedIn, Bluesky, Mastodon, Threads, Tumblr). The plugin page banner is smaller.
+
 = 0.3.7 =
 * Tumblr blogs are now available to everyone. The description and the FAQ list what works today.
 
@@ -311,7 +317,7 @@ New: upgrade to a paid plan from the Account tab.
 * Account tab: a short explanation of how Pro works before you pay, a download button for the Pro add-on afterwards, and the page checks by itself while the plan is being activated.
 
 = 0.2.6 =
-* The plugin author is now SmokySystems (smokysystems.com).
+* The plugin author is now SmokySystems (www.smokysystems.com).
 
 = 0.2.5 =
 * New: "Share at" in the editor schedules a share for a date and time in your site time zone, once. It works for an item that is already published and for one you are still writing (it is then shared at that time after you publish). "Cancel the scheduled share" takes it back.
