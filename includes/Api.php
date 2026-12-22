@@ -18,6 +18,9 @@ final class Api {
 
 	const TOKEN_OPTION = 'smokypost_site_token';
 
+	/** '1' while the plan includes the SmokyPost Pro add-on. */
+	const HAS_PRO_OPTION = 'smokypost_has_pro';
+
 	/**
 	 * Base URL. Can be changed with the SMOKYPOST_API_URL constant (testing).
 	 */
@@ -44,6 +47,7 @@ final class Api {
 
 	public static function forget_token() {
 		delete_option( self::TOKEN_OPTION );
+		delete_option( self::HAS_PRO_OPTION );
 		delete_transient( 'smokypost_site' );
 	}
 
@@ -153,6 +157,7 @@ final class Api {
 		$site = self::request( 'GET', '/site' );
 		if ( ! is_wp_error( $site ) ) {
 			set_transient( 'smokypost_site', $site, 5 * MINUTE_IN_SECONDS );
+			update_option( self::HAS_PRO_OPTION, in_array( 'pro_plugin', (array) ( $site['license']['plan']['features'] ?? array() ), true ) ? '1' : '0', false );
 		}
 		return $site;
 	}

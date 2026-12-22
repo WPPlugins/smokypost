@@ -107,7 +107,7 @@ final class Sharer {
 					array(
 						'timeout'   => 0.01,
 						'blocking'  => false,
-						'sslverify' => apply_filters( 'https_local_ssl_verify', false ),
+						'sslverify' => apply_filters( 'https_local_ssl_verify', false ), // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WordPress core filter.
 						'body'      => array(
 							'action'  => 'smokypost_wake',
 							'post_id' => $post_id,
@@ -138,7 +138,7 @@ final class Sharer {
 		}
 		ignore_user_abort( true );
 		if ( function_exists( 'set_time_limit' ) ) {
-			@set_time_limit( self::DELAY + 60 ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged
+			@set_time_limit( self::DELAY + 60 ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged, Squiz.PHP.DiscouragedFunctions.Discouraged -- This request waits for the share delay.
 		}
 		$args = array( $post_id, 'publish' );
 		$due  = wp_next_scheduled( self::SHARE_HOOK, $args );

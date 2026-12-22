@@ -34,7 +34,7 @@ final class Plugin {
 	 * Bundled translations, used until WordPress has a language pack for this plugin.
 	 */
 	public static function load_translations() {
-		load_plugin_textdomain( 'smokypost', false, dirname( plugin_basename( SMOKYPOST_FILE ) ) . '/languages' );
+		load_plugin_textdomain( 'smokypost', false, dirname( plugin_basename( SMOKYPOST_FILE ) ) . '/languages' ); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- The bundled translations need it before WordPress 6.8.
 	}
 
 	/**

@@ -72,3 +72,6 @@
 .smokypost-steps { margin: 8px 0 12px 20px; list-style: decimal; }
 .smokypost-more > summary { cursor: pointer; }
 .smokypost-date-label { display: inline-block; min-width: 5.5em; }
+.smokypost .nav-tab-wrapper .smokypost-buy-pro { margin: 4px 0 0; margin-inline-start: 10px; }
+.smokypost-pro-features { margin: 6px 0 0; padding-inline-start: 18px; list-style: disc; }
+.smokypost-pro-features li { margin: 2px 0; }

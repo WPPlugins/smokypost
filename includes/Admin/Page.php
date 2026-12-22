@@ -42,8 +42,26 @@ final class Page {
 	 * @return string[]
 	 */
 	public static function action_links( $links ) {
-		array_unshift( $links, '<a href="' . esc_url( self::url() ) . '">' . esc_html__( 'Settings', 'smokypost' ) . '</a>' );
-		return $links;
+		$own = array( '<a href="' . esc_url( self::url() ) . '">' . esc_html__( 'Settings', 'smokypost' ) . '</a>' );
+		if ( self::offer_pro() ) {
+			$own['smokypost-buy-pro'] = '<a href="' . esc_url( self::buy_url() ) . '"><strong>' . esc_html__( 'Buy Pro', 'smokypost' ) . '</strong></a>';
+		}
+		return array_merge( $own, $links );
+	}
+
+	/**
+	 * Whether to show the Buy Pro links: not when the add-on is active or the plan
+	 * includes it. Uses what the service last said, so the Plugins page never waits for it.
+	 */
+	private static function offer_pro() {
+		return ! defined( 'SMOKYPOST_PRO_VERSION' ) && ! ( Api::is_connected() && '1' === get_option( Api::HAS_PRO_OPTION ) );
+	}
+
+	/**
+	 * The plans on the Account tab.
+	 */
+	private static function buy_url() {
+		return self::url( array( 'tab' => 'account', 'buy' => 1 ) ) . '#smokypost-plans';
 	}
 
 	/**
@@ -131,7 +149,12 @@ final class Page {
 			foreach ( $tabs as $key => $label ) {
 				echo '<a class="nav-tab' . ( $key === $tab ? ' nav-tab-active' : '' ) . '" href="' . esc_url( self::url( array( 'tab' => $key ) ) ) . '">' . esc_html( $label ) . '</a>';
 			}
+			if ( self::offer_pro() ) {
+				echo '<a class="button button-primary button-small smokypost-buy-pro" href="' . esc_url( self::buy_url() ) . '">' . esc_html__( 'Buy Pro', 'smokypost' ) . '</a>';
+			}
 			echo '</nav>';
+		} elseif ( isset( $_GET['buy'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+			echo '<div class="notice notice-info inline"><p>' . esc_html__( 'Create a free account or sign in first, then buy Pro on the Account tab.', 'smokypost' ) . '</p></div>';
 		}
 
 		switch ( $tab ) {
@@ -571,6 +594,7 @@ final class Page {
 			/* translators: 1: items used, 2: daily limit */
 			echo esc_html( sprintf( __( '%1$d of %2$d items', 'smokypost' ), (int) $quota['used'], (int) $quota['limit'] ) );
 		} else {
+			/* translators: 1: items used, 2: daily limit */
 			echo esc_html( sprintf( __( '%1$d of %2$d items', 'smokypost' ), (int) ( $quota['site_used'] ?? 0 ), (int) ( $quota['fair_use_cap'] ?? 100 ) ) );
 		}
 		echo '</td></tr>';
@@ -670,7 +694,7 @@ final class Page {
 			return;
 		}
 		$subscribed = ! empty( $billing['subscribed'] );
-		echo '<h2>' . esc_html__( 'Plans', 'smokypost' ) . '</h2>';
+		echo '<h2 id="smokypost-plans">' . esc_html__( 'Plans', 'smokypost' ) . '</h2>';
 		self::render_plan_confirmation();
 		if ( ! $subscribed ) {
 			self::render_pro_steps( false );
@@ -679,7 +703,11 @@ final class Page {
 		foreach ( $billing['plans'] as $item ) {
 			$slug  = (string) $item['slug'];
 			$price = 'USD' === $item['currency'] ? '$' . $item['price'] : $item['price'] . ' ' . $item['currency'];
-			echo '<tr><td><strong>' . esc_html( self::plan_name( $item ) ) . '</strong></td>';
+			echo '<tr><td><strong>' . esc_html( self::plan_name( $item ) ) . '</strong>';
+			if ( 'pro' === $slug && $slug !== $current ) {
+				self::render_pro_features();
+			}
+			echo '</td>';
 			echo '<td>' . esc_html( (string) (int) $item['max_sites'] ) . '</td>';
 			echo '<td>' . esc_html( isset( $item['daily_items'] ) ? (string) (int) $item['daily_items'] : '' ) . '</td>';
 			/* translators: %s: price, for example $39 */
@@ -688,7 +716,7 @@ final class Page {
 				echo esc_html__( 'Current plan', 'smokypost' );
 			} else {
 				self::form_open( 'checkout', true );
-				echo '<input type="hidden" name="plan" value="' . esc_attr( $slug ) . '"><button class="button' . ( $subscribed ? '' : ' button-primary' ) . '">' . esc_html( $subscribed ? __( 'Switch to this plan', 'smokypost' ) : __( 'Upgrade', 'smokypost' ) ) . '</button></form>';
+				echo '<input type="hidden" name="plan" value="' . esc_attr( $slug ) . '"><button class="button' . ( $subscribed ? '' : ' button-primary' ) . '">' . esc_html( $subscribed ? __( 'Switch to this plan', 'smokypost' ) : ( 'pro' === $slug ? __( 'Buy Pro', 'smokypost' ) : __( 'Upgrade', 'smokypost' ) ) ) . '</button></form>';
 			}
 			echo '</td></tr>';
 		}
@@ -700,6 +728,23 @@ final class Page {
 			echo '<button class="button">' . esc_html__( 'Manage subscription', 'smokypost' ) . '</button></form></p>';
 			self::render_refund( isset( $billing['refund'] ) && is_array( $billing['refund'] ) ? $billing['refund'] : array() );
 		}
+	}
+
+	/**
+	 * What the SmokyPost Pro add-on brings, under its name in the plans table.
+	 */
+	private static function render_pro_features() {
+		$features = array(
+			__( 'Queue and calendar', 'smokypost' ),
+			__( 'Automatic re-sharing', 'smokypost' ),
+			__( 'Different text for each platform', 'smokypost' ),
+			__( 'Connection links for clients', 'smokypost' ),
+		);
+		echo '<ul class="smokypost-pro-features">';
+		foreach ( $features as $feature ) {
+			echo '<li>' . esc_html( $feature ) . '</li>';
+		}
+		echo '</ul>';
 	}
 
 	/**

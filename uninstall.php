@@ -26,7 +26,7 @@ if ( '' !== $smokypost_token ) {
 	);
 }
 
-foreach ( array( 'smokypost_site_token', 'smokypost_settings', 'smokypost_tracking', 'smokypost_retry_queue', 'smokypost_last_sync', 'smokypost_welcome', 'smokypost_update_required' ) as $smokypost_option ) {
+foreach ( array( 'smokypost_site_token', 'smokypost_settings', 'smokypost_tracking', 'smokypost_retry_queue', 'smokypost_last_sync', 'smokypost_welcome', 'smokypost_update_required', 'smokypost_has_pro' ) as $smokypost_option ) {
 	delete_option( $smokypost_option );
 }
 delete_transient( 'smokypost_site' );

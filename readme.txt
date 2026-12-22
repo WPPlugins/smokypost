@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, bluesky
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.8
+Stable tag: 0.3.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -156,6 +156,9 @@ English is the original. Turkish is written and checked by the author, a native 
 
 == Upgrade Notice ==
 
+= 0.3.9 =
+Pro is available. Find it with the Buy Pro links on the Plugins page and the SmokyPost screen.
+
 = 0.3.8 =
 Description and banner updated. No change in how the plugin works.
 
@@ -268,6 +271,10 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.3.9 =
+* SmokyPost Pro can be bought now: a Buy Pro link on the Plugins page and a Buy Pro button on the SmokyPost screen open the plans on the Account tab. They are not shown once you have Pro.
+* The plans table lists what Pro adds.
 
 = 0.3.8 =
 * The description now names every platform: the platform formats and the post list badges (Facebook, Instagram, LinkedIn, Bluesky, Mastodon, Threads, Tumblr). The plugin page banner is smaller.
