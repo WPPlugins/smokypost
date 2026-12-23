@@ -274,7 +274,7 @@ msgstr "您已登入，但無法列出您的帳號：%s"
 msgid "Try again"
 msgstr "重試"
 
-#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:769 includes/Admin/Page.php:825 includes/Editor.php:149 includes/Editor.php:485
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:770 includes/Admin/Page.php:826 includes/Editor.php:149 includes/Editor.php:485
 msgid "Cancel"
 msgstr "取消"
 
@@ -657,7 +657,7 @@ msgstr "下載 SmokyPost Pro"
 msgid "The link works for an hour. You can come back here and get a new one any time."
 msgstr "連結有效期限為一小時。您隨時可以回到這裡取得新連結。"
 
-#: includes/Admin/Page.php:678 includes/Admin/Page.php:1319 includes/Api.php:134
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1320 includes/Api.php:134
 msgid "Something went wrong. Please try again."
 msgstr "發生錯誤。請再試一次。"
 
@@ -703,354 +703,354 @@ msgstr "付款由 Paddle 安全處理。價格以美元計，適用地區的稅�
 msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
 msgstr "方案變更立即生效。在扣款前，您會看到確切金額並需確認。"
 
-#: includes/Admin/Page.php:728 includes/Admin/Page.php:829
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:830
 msgid "Manage subscription"
 msgstr "管理訂閱"
 
-#: includes/Admin/Page.php:738
+#: includes/Admin/Page.php:739
 msgid "Queue and calendar"
 msgstr "佇列與行事曆"
 
-#: includes/Admin/Page.php:739
+#: includes/Admin/Page.php:740
 msgid "Automatic re-sharing"
 msgstr "自動重新分享"
 
-#: includes/Admin/Page.php:740
+#: includes/Admin/Page.php:741
 msgid "Different text for each platform"
 msgstr "每個平台使用不同的文字"
 
-#: includes/Admin/Page.php:741
+#: includes/Admin/Page.php:742
 msgid "Connection links for clients"
 msgstr "供客戶使用的連結邀請"
 
-#: includes/Admin/Page.php:756
+#: includes/Admin/Page.php:757
 msgid "Cancel and refund"
 msgstr "取消並退款"
 
-#: includes/Admin/Page.php:758
+#: includes/Admin/Page.php:759
 msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
 msgstr "首次付款後 14 天內可申請退款。您隨時可以在「管理訂閱」中停止續訂。"
 
-#: includes/Admin/Page.php:759 includes/Admin/Page.php:770
+#: includes/Admin/Page.php:760 includes/Admin/Page.php:771
 msgid "Questions about a payment? Write to info@smokypost.com."
 msgstr "對付款有疑問？請寫信至 info@smokypost.com。"
 
 #. translators: %s: date
-#: includes/Admin/Page.php:765
+#: includes/Admin/Page.php:766
 #, php-format
 msgid "You can cancel and get a full refund until %s."
 msgstr "您可以在 %s 之前取消並獲得全額退款。"
 
-#: includes/Admin/Page.php:767
+#: includes/Admin/Page.php:768
 msgid "Cancel and get a refund"
 msgstr "取消並獲得退款"
 
-#: includes/Admin/Page.php:767
+#: includes/Admin/Page.php:768
 msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
 msgstr "要取消訂閱並獲得全額退款嗎？您支付的全部款項將退回至您付款所用的信用卡。已使用的天數不會扣除任何費用。您的方案將立即結束，此網站將恢復為 Free。"
 
-#: includes/Admin/Page.php:769
+#: includes/Admin/Page.php:770
 msgid "Yes, cancel and refund"
 msgstr "是，取消並退款"
 
-#: includes/Admin/Page.php:783 includes/Admin/Page.php:867
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
 msgid "Starter"
 msgstr "Starter"
 
-#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
 msgid "Pro"
 msgstr "Pro"
 
-#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
+#: includes/Admin/Page.php:786 includes/Admin/Page.php:870
 msgid "Agency"
 msgstr "Agency"
 
 #. translators: %s: plan name
-#: includes/Admin/Page.php:794
+#: includes/Admin/Page.php:795
 #, php-format
 msgid "Switch to the %s plan"
 msgstr "切換至 %s"
 
 #. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
-#: includes/Admin/Page.php:800
+#: includes/Admin/Page.php:801
 #, php-format
 msgid "You will be charged %1$s today on the card you paid with (%2$s)."
 msgstr "今天將從您付款所用的信用卡扣款 %1$s（%2$s）。"
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:803
+#: includes/Admin/Page.php:804
 #, php-format
 msgid "You will be charged %s today on the card you paid with."
 msgstr "今天將從您付款所用的信用卡扣款 %s。"
 
 #. translators: %s: date
-#: includes/Admin/Page.php:808
+#: includes/Admin/Page.php:809
 #, php-format
 msgid "Your next renewal stays on %s."
 msgstr "下次續訂日期維持為 %s。"
 
-#: includes/Admin/Page.php:811
+#: includes/Admin/Page.php:812
 msgid "Nothing is charged today."
 msgstr "今天不會扣款。"
 
 #. translators: %s: date
-#: includes/Admin/Page.php:815
+#: includes/Admin/Page.php:816
 #, php-format
 msgid "The price difference is credited at your next renewal on %s."
 msgstr "差價將在下次續訂（%s）時折抵。"
 
-#: includes/Admin/Page.php:817
+#: includes/Admin/Page.php:818
 msgid "The price difference is credited at your next renewal."
 msgstr "差價將在下次續訂時折抵。"
 
-#: includes/Admin/Page.php:820
+#: includes/Admin/Page.php:821
 msgid "Shall we continue?"
 msgstr "是否繼續？"
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:823
+#: includes/Admin/Page.php:824
 #, php-format
 msgid "Yes, charge %s"
 msgstr "是，扣款 %s"
 
-#: includes/Admin/Page.php:823
+#: includes/Admin/Page.php:824
 msgid "Yes, switch plan"
 msgstr "是，變更方案"
 
-#: includes/Admin/Page.php:827
+#: includes/Admin/Page.php:828
 msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
 msgstr "想使用其他信用卡付款？請開啟「管理訂閱」，更新付款方式，然後再次變更方案。"
 
 #. translators: %s: last four digits of a card
-#: includes/Admin/Page.php:855
+#: includes/Admin/Page.php:856
 #, php-format
 msgid "ending in %s"
 msgstr "末碼 %s"
 
 #. translators: 1: card brand, for example Visa, 2: last four digits
-#: includes/Admin/Page.php:858
+#: includes/Admin/Page.php:859
 #, php-format
 msgid "%1$s ending in %2$s"
 msgstr "%1$s，末碼 %2$s"
 
-#: includes/Admin/Page.php:866
+#: includes/Admin/Page.php:867
 msgid "Free"
 msgstr "Free"
 
-#: includes/Admin/Page.php:884
+#: includes/Admin/Page.php:885
 msgid "Sharing is paused until you confirm your e-mail address."
 msgstr "在您確認電子郵件之前，分享已暫停。"
 
 #. translators: %d: days left
-#: includes/Admin/Page.php:886
+#: includes/Admin/Page.php:887
 #, php-format
 msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
 msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
 msgstr[0] "請確認您的電子郵件。如果不確認，分享將在 %d 天後暫停。"
 
-#: includes/Admin/Page.php:889
+#: includes/Admin/Page.php:890
 msgid "Send the link again"
 msgstr "重新傳送連結"
 
-#: includes/Admin/Page.php:922
+#: includes/Admin/Page.php:923
 msgid "Bluesky handle"
 msgstr "Bluesky 使用者名稱"
 
-#: includes/Admin/Page.php:923
+#: includes/Admin/Page.php:924
 msgid "App password"
 msgstr "應用程式密碼"
 
-#: includes/Admin/Page.php:924
+#: includes/Admin/Page.php:925
 msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
 msgstr "請使用應用程式密碼，而不是您的 Bluesky 主要密碼。只有這類應用程式可以使用它，您也可以隨時在 Bluesky 中刪除。"
 
-#: includes/Admin/Page.php:925
+#: includes/Admin/Page.php:926
 msgid "How do I get an app password?"
 msgstr "如何取得應用程式密碼？"
 
 #. translators: %s: link to the Bluesky app password page
-#: includes/Admin/Page.php:926
+#: includes/Admin/Page.php:927
 #, php-format
 msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
 msgstr "開啟 %s（或在 Bluesky 中：設定 > 隱私與安全 > 應用程式密碼）。"
 
-#: includes/Admin/Page.php:927
+#: includes/Admin/Page.php:928
 msgid "Click \"Add App Password\" and name it SmokyPost."
 msgstr "點擊「Add App Password」，並將其命名為 SmokyPost。"
 
-#: includes/Admin/Page.php:928
+#: includes/Admin/Page.php:929
 msgid "Copy the password Bluesky shows and paste it here."
 msgstr "複製 Bluesky 顯示的密碼，並貼到此處。"
 
-#: includes/Admin/Page.php:934
+#: includes/Admin/Page.php:935
 msgid "Your Mastodon server"
 msgstr "您的 Mastodon 伺服器"
 
-#: includes/Admin/Page.php:935
+#: includes/Admin/Page.php:936
 msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
 msgstr "您帳號所在伺服器的位址，例如 mastodon.social，或形如 @名稱@mastodon.social 的完整名稱。您將在該伺服器上授權 SmokyPost。"
 
-#: includes/Admin/Page.php:974
+#: includes/Admin/Page.php:975
 msgid "Signed in. Now choose the account this site shares to."
 msgstr "已登入。現在請選擇此網站要分享到的帳號。"
 
-#: includes/Admin/Page.php:976
+#: includes/Admin/Page.php:977
 msgid "The sign-in was cancelled."
 msgstr "登入已取消。"
 
-#: includes/Admin/Page.php:977
+#: includes/Admin/Page.php:978
 msgid "The sign-in did not work. Please try again."
 msgstr "登入失敗。請再試一次。"
 
-#: includes/Admin/Page.php:993
+#: includes/Admin/Page.php:994
 msgid "Good to know:"
 msgstr "小提醒："
 
-#: includes/Admin/Page.php:993
+#: includes/Admin/Page.php:994
 msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
 msgstr "SmokyPost 會在新文章發佈時自動分享，包括由其他外掛、匯入工具或 REST API 建立的文章。您可以在下方各平台的卡片上或「設定」中，為每個平台開啟或關閉自動分享。"
 
-#: includes/Admin/Page.php:995
+#: includes/Admin/Page.php:996
 msgid "Got it"
 msgstr "知道了"
 
-#: includes/Admin/Page.php:995
+#: includes/Admin/Page.php:996
 msgid "Open settings"
 msgstr "開啟設定"
 
-#: includes/Admin/Page.php:1007
+#: includes/Admin/Page.php:1008
 msgid "SmokyPost is almost ready."
 msgstr "SmokyPost 即將就緒。"
 
-#: includes/Admin/Page.php:1007
+#: includes/Admin/Page.php:1008
 msgid "Connect this site"
 msgstr "連結此網站"
 
-#: includes/Admin/Page.php:1020
+#: includes/Admin/Page.php:1021
 msgid "You are not allowed to do this."
 msgstr "您沒有執行此操作的權限。"
 
-#: includes/Admin/Page.php:1066 includes/Admin/Page.php:1134
+#: includes/Admin/Page.php:1067 includes/Admin/Page.php:1135
 msgid "Please enter a valid e-mail address."
 msgstr "請輸入有效的電子郵件地址。"
 
-#: includes/Admin/Page.php:1068
+#: includes/Admin/Page.php:1069
 msgid "Please enter your password."
 msgstr "請輸入密碼。"
 
-#: includes/Admin/Page.php:1070
+#: includes/Admin/Page.php:1071
 msgid "Please use a password with at least 8 characters."
 msgstr "請使用至少 8 個字元的密碼。"
 
-#: includes/Admin/Page.php:1072
+#: includes/Admin/Page.php:1073
 msgid "Please accept the Terms of Service and the Privacy Policy."
 msgstr "請接受服務條款與隱私權政策。"
 
-#: includes/Admin/Page.php:1095
+#: includes/Admin/Page.php:1096
 msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
 msgstr "您的帳號已建立，此網站已連結。我們已寄信給您，用於確認您的電子郵件地址。"
 
-#: includes/Admin/Page.php:1111
+#: includes/Admin/Page.php:1112
 msgid "Signed in. This site is connected."
 msgstr "已登入。此網站已連結。"
 
-#: includes/Admin/Page.php:1117
+#: includes/Admin/Page.php:1118
 msgid "Please enter your license key."
 msgstr "請輸入授權金鑰。"
 
-#: includes/Admin/Page.php:1128
+#: includes/Admin/Page.php:1129
 msgid "License activated. This site is connected."
 msgstr "授權已啟用。此網站已連結。"
 
-#: includes/Admin/Page.php:1137
+#: includes/Admin/Page.php:1138
 msgid "If an account exists for this address, we sent a link to reset the password."
 msgstr "如果此地址存在帳號，我們已寄出密碼重設連結。"
 
-#: includes/Admin/Page.php:1145
+#: includes/Admin/Page.php:1146
 msgid "This site is disconnected from SmokyPost."
 msgstr "此網站已與 SmokyPost 中斷連結。"
 
-#: includes/Admin/Page.php:1170
+#: includes/Admin/Page.php:1171
 msgid "Please choose valid dates."
 msgstr "請選擇有效的日期。"
 
-#: includes/Admin/Page.php:1174
+#: includes/Admin/Page.php:1175
 msgid "The first date must be before the last date."
 msgstr "起始日期必須早於截止日期。"
 
 #. translators: %d: number of items
-#: includes/Admin/Page.php:1188
+#: includes/Admin/Page.php:1189
 #, php-format
 msgid "Cleared %d item from the history."
 msgid_plural "Cleared %d items from the history."
 msgstr[0] "已從記錄中清除 %d 項。"
 
-#: includes/Admin/Page.php:1188
+#: includes/Admin/Page.php:1189
 msgid "There was nothing to clear. Items that are still being sent stay in the list."
 msgstr "沒有可清除的內容。仍在傳送的記錄會保留在清單中。"
 
-#: includes/Admin/Page.php:1196
+#: includes/Admin/Page.php:1197
 msgid "We sent the confirmation link again."
 msgstr "我們已重新寄出確認連結。"
 
-#: includes/Admin/Page.php:1246
+#: includes/Admin/Page.php:1247
 msgid "Connected. Now choose the account this site shares to."
 msgstr "已連結。現在請選擇此網站要分享到的帳號。"
 
-#: includes/Admin/Page.php:1281
+#: includes/Admin/Page.php:1282
 msgid "That plan change has expired. Please choose the plan again."
 msgstr "此次方案變更已過期。請重新選擇方案。"
 
-#: includes/Admin/Page.php:1293
+#: includes/Admin/Page.php:1294
 msgid "Your plan is being changed. It can take a minute to show here."
 msgstr "您的方案正在變更。此處可能需要一分鐘才會顯示。"
 
-#: includes/Admin/Page.php:1310
+#: includes/Admin/Page.php:1311
 msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
 msgstr "已申請退款，訂閱已取消。Paddle 會將款項退回至您付款所用的信用卡，可能需要幾天時間。"
 
 #. translators: 1: page name, 2: platform name
-#: includes/Admin/Page.php:1332
+#: includes/Admin/Page.php:1333
 #, php-format
 msgid "%1$s is now connected to %2$s."
 msgstr "%1$s 現已連結至 %2$s。"
 
-#: includes/Admin/Page.php:1348 includes/Admin/Page.php:1358
+#: includes/Admin/Page.php:1349 includes/Admin/Page.php:1359
 msgid "Settings saved."
 msgstr "設定已儲存。"
 
-#: includes/Admin/Page.php:1366
+#: includes/Admin/Page.php:1367
 msgid "SmokyPost test e-mail"
 msgstr "SmokyPost 測試郵件"
 
-#: includes/Admin/Page.php:1367
+#: includes/Admin/Page.php:1368
 msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
 msgstr "這是來自 SmokyPost 的測試郵件。如果您能看到它，表示 SmokyPost 的郵件可以送達您。"
 
 #. translators: %s: e-mail addresses
-#: includes/Admin/Page.php:1371
+#: includes/Admin/Page.php:1372
 #, php-format
 msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
 msgstr "測試郵件已寄送至 %s。請檢查收件匣和垃圾郵件資料夾。"
 
 #. translators: %s: error from the mail server
-#: includes/Admin/Page.php:1378
+#: includes/Admin/Page.php:1379
 #, php-format
 msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
 msgstr "無法寄送測試郵件：%s 請檢查伺服器、連接埠和加密設定。"
 
-#: includes/Admin/Page.php:1379
+#: includes/Admin/Page.php:1380
 msgid "The test e-mail could not be sent. Check the server, port and encryption."
 msgstr "無法寄送測試郵件。請檢查伺服器、連接埠和加密設定。"
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1394
+#: includes/Admin/Page.php:1395
 #, php-format
 msgid "Automatic sharing to %s is on."
 msgstr "已開啟向 %s 的自動分享。"
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1396
+#: includes/Admin/Page.php:1397
 #, php-format
 msgid "Automatic sharing to %s is off."
 msgstr "已關閉向 %s 的自動分享。"

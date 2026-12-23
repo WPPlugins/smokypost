@@ -274,7 +274,7 @@ msgstr "로그인했지만 계정 목록을 불러오지 못했습니다: %s"
 msgid "Try again"
 msgstr "다시 시도"
 
-#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:769 includes/Admin/Page.php:825 includes/Editor.php:149 includes/Editor.php:485
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:770 includes/Admin/Page.php:826 includes/Editor.php:149 includes/Editor.php:485
 msgid "Cancel"
 msgstr "취소"
 
@@ -657,7 +657,7 @@ msgstr "SmokyPost Pro 다운로드"
 msgid "The link works for an hour. You can come back here and get a new one any time."
 msgstr "링크는 한 시간 동안 유효합니다. 언제든지 여기로 돌아와 새 링크를 받을 수 있습니다."
 
-#: includes/Admin/Page.php:678 includes/Admin/Page.php:1319 includes/Api.php:134
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1320 includes/Api.php:134
 msgid "Something went wrong. Please try again."
 msgstr "문제가 발생했습니다. 다시 시도하세요."
 
@@ -703,354 +703,354 @@ msgstr "결제는 Paddle이 안전하게 처리합니다. 가격은 미국 달�
 msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
 msgstr "요금제 변경은 즉시 적용됩니다. 청구되기 전에 정확한 금액을 확인하고 승인하게 됩니다."
 
-#: includes/Admin/Page.php:728 includes/Admin/Page.php:829
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:830
 msgid "Manage subscription"
 msgstr "구독 관리"
 
-#: includes/Admin/Page.php:738
+#: includes/Admin/Page.php:739
 msgid "Queue and calendar"
 msgstr "대기열과 캘린더"
 
-#: includes/Admin/Page.php:739
+#: includes/Admin/Page.php:740
 msgid "Automatic re-sharing"
 msgstr "자동 재공유"
 
-#: includes/Admin/Page.php:740
+#: includes/Admin/Page.php:741
 msgid "Different text for each platform"
 msgstr "플랫폼마다 다른 텍스트"
 
-#: includes/Admin/Page.php:741
+#: includes/Admin/Page.php:742
 msgid "Connection links for clients"
 msgstr "고객용 연결 링크"
 
-#: includes/Admin/Page.php:756
+#: includes/Admin/Page.php:757
 msgid "Cancel and refund"
 msgstr "취소하고 환불받기"
 
-#: includes/Admin/Page.php:758
+#: includes/Admin/Page.php:759
 msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
 msgstr "첫 결제 후 14일 이내에 환불받을 수 있습니다. '구독 관리'에서 언제든지 갱신을 중지할 수 있습니다."
 
-#: includes/Admin/Page.php:759 includes/Admin/Page.php:770
+#: includes/Admin/Page.php:760 includes/Admin/Page.php:771
 msgid "Questions about a payment? Write to info@smokypost.com."
 msgstr "결제 관련 문의는 info@smokypost.com으로 보내주세요."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:765
+#: includes/Admin/Page.php:766
 #, php-format
 msgid "You can cancel and get a full refund until %s."
 msgstr "%s까지 취소하면 전액 환불받을 수 있습니다."
 
-#: includes/Admin/Page.php:767
+#: includes/Admin/Page.php:768
 msgid "Cancel and get a refund"
 msgstr "취소하고 환불받기"
 
-#: includes/Admin/Page.php:767
+#: includes/Admin/Page.php:768
 msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
 msgstr "구독을 취소하고 전액 환불받으시겠습니까? 결제하신 금액 전체가 결제에 사용한 카드로 환불됩니다. 사용한 기간에 대한 공제는 없습니다. 요금제는 즉시 종료되며, 이 사이트는 Free로 돌아갑니다."
 
-#: includes/Admin/Page.php:769
+#: includes/Admin/Page.php:770
 msgid "Yes, cancel and refund"
 msgstr "예, 취소하고 환불받기"
 
-#: includes/Admin/Page.php:783 includes/Admin/Page.php:867
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
 msgid "Starter"
 msgstr "Starter"
 
-#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
 msgid "Pro"
 msgstr "Pro"
 
-#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
+#: includes/Admin/Page.php:786 includes/Admin/Page.php:870
 msgid "Agency"
 msgstr "Agency"
 
 #. translators: %s: plan name
-#: includes/Admin/Page.php:794
+#: includes/Admin/Page.php:795
 #, php-format
 msgid "Switch to the %s plan"
 msgstr "%s(으)로 전환"
 
 #. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
-#: includes/Admin/Page.php:800
+#: includes/Admin/Page.php:801
 #, php-format
 msgid "You will be charged %1$s today on the card you paid with (%2$s)."
 msgstr "오늘 결제에 사용한 카드로 %1$s(%2$s)이(가) 청구됩니다."
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:803
+#: includes/Admin/Page.php:804
 #, php-format
 msgid "You will be charged %s today on the card you paid with."
 msgstr "오늘 결제에 사용한 카드로 %s이(가) 청구됩니다."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:808
+#: includes/Admin/Page.php:809
 #, php-format
 msgid "Your next renewal stays on %s."
 msgstr "다음 갱신일은 %s로 유지됩니다."
 
-#: includes/Admin/Page.php:811
+#: includes/Admin/Page.php:812
 msgid "Nothing is charged today."
 msgstr "오늘은 청구되는 금액이 없습니다."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:815
+#: includes/Admin/Page.php:816
 #, php-format
 msgid "The price difference is credited at your next renewal on %s."
 msgstr "가격 차이는 다음 갱신일(%s)에 반영됩니다."
 
-#: includes/Admin/Page.php:817
+#: includes/Admin/Page.php:818
 msgid "The price difference is credited at your next renewal."
 msgstr "가격 차이는 다음 갱신 시 반영됩니다."
 
-#: includes/Admin/Page.php:820
+#: includes/Admin/Page.php:821
 msgid "Shall we continue?"
 msgstr "계속하시겠습니까?"
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:823
+#: includes/Admin/Page.php:824
 #, php-format
 msgid "Yes, charge %s"
 msgstr "예, %s 청구"
 
-#: includes/Admin/Page.php:823
+#: includes/Admin/Page.php:824
 msgid "Yes, switch plan"
 msgstr "예, 요금제 변경"
 
-#: includes/Admin/Page.php:827
+#: includes/Admin/Page.php:828
 msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
 msgstr "다른 카드로 결제하시겠습니까? '구독 관리'를 열어 결제 수단을 업데이트한 후 요금제를 다시 변경하세요."
 
 #. translators: %s: last four digits of a card
-#: includes/Admin/Page.php:855
+#: includes/Admin/Page.php:856
 #, php-format
 msgid "ending in %s"
 msgstr "끝자리 %s"
 
 #. translators: 1: card brand, for example Visa, 2: last four digits
-#: includes/Admin/Page.php:858
+#: includes/Admin/Page.php:859
 #, php-format
 msgid "%1$s ending in %2$s"
 msgstr "%1$s, 끝자리 %2$s"
 
-#: includes/Admin/Page.php:866
+#: includes/Admin/Page.php:867
 msgid "Free"
 msgstr "Free"
 
-#: includes/Admin/Page.php:884
+#: includes/Admin/Page.php:885
 msgid "Sharing is paused until you confirm your e-mail address."
 msgstr "이메일 주소를 확인할 때까지 공유가 일시 중지됩니다."
 
 #. translators: %d: days left
-#: includes/Admin/Page.php:886
+#: includes/Admin/Page.php:887
 #, php-format
 msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
 msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
 msgstr[0] "이메일 주소를 확인하세요. 확인하지 않으면 %d일 후 공유가 일시 중지됩니다."
 
-#: includes/Admin/Page.php:889
+#: includes/Admin/Page.php:890
 msgid "Send the link again"
 msgstr "링크 다시 보내기"
 
-#: includes/Admin/Page.php:922
+#: includes/Admin/Page.php:923
 msgid "Bluesky handle"
 msgstr "Bluesky 사용자 이름"
 
-#: includes/Admin/Page.php:923
+#: includes/Admin/Page.php:924
 msgid "App password"
 msgstr "앱 비밀번호"
 
-#: includes/Admin/Page.php:924
+#: includes/Admin/Page.php:925
 msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
 msgstr "Bluesky 기본 비밀번호가 아닌 앱 비밀번호를 사용하세요. 이와 같은 앱에서만 사용할 수 있으며, Bluesky에서 언제든지 삭제할 수 있습니다."
 
-#: includes/Admin/Page.php:925
+#: includes/Admin/Page.php:926
 msgid "How do I get an app password?"
 msgstr "앱 비밀번호는 어떻게 받나요?"
 
 #. translators: %s: link to the Bluesky app password page
-#: includes/Admin/Page.php:926
+#: includes/Admin/Page.php:927
 #, php-format
 msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
 msgstr "%s을(를) 엽니다(또는 Bluesky에서: 설정 > 개인정보 및 보안 > 앱 비밀번호)."
 
-#: includes/Admin/Page.php:927
+#: includes/Admin/Page.php:928
 msgid "Click \"Add App Password\" and name it SmokyPost."
 msgstr "'Add App Password'를 클릭하고 이름을 SmokyPost로 지정하세요."
 
-#: includes/Admin/Page.php:928
+#: includes/Admin/Page.php:929
 msgid "Copy the password Bluesky shows and paste it here."
 msgstr "Bluesky에 표시된 비밀번호를 복사하여 여기에 붙여 넣으세요."
 
-#: includes/Admin/Page.php:934
+#: includes/Admin/Page.php:935
 msgid "Your Mastodon server"
 msgstr "Mastodon 서버"
 
-#: includes/Admin/Page.php:935
+#: includes/Admin/Page.php:936
 msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
 msgstr "계정이 있는 서버의 주소(예: mastodon.social) 또는 @이름@mastodon.social 형식의 전체 이름을 입력하세요. 해당 서버에서 SmokyPost를 승인하게 됩니다."
 
-#: includes/Admin/Page.php:974
+#: includes/Admin/Page.php:975
 msgid "Signed in. Now choose the account this site shares to."
 msgstr "로그인했습니다. 이제 이 사이트가 공유할 계정을 선택하세요."
 
-#: includes/Admin/Page.php:976
+#: includes/Admin/Page.php:977
 msgid "The sign-in was cancelled."
 msgstr "로그인이 취소되었습니다."
 
-#: includes/Admin/Page.php:977
+#: includes/Admin/Page.php:978
 msgid "The sign-in did not work. Please try again."
 msgstr "로그인에 실패했습니다. 다시 시도하세요."
 
-#: includes/Admin/Page.php:993
+#: includes/Admin/Page.php:994
 msgid "Good to know:"
 msgstr "알아 두세요:"
 
-#: includes/Admin/Page.php:993
+#: includes/Admin/Page.php:994
 msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
 msgstr "SmokyPost는 다른 플러그인, 가져오기 도구 또는 REST API로 생성된 게시물을 포함해 새 게시물을 게시할 때 자동으로 공유합니다. 아래 각 플랫폼 카드 또는 '설정'에서 플랫폼별로 자동 공유를 켜거나 끌 수 있습니다."
 
-#: includes/Admin/Page.php:995
+#: includes/Admin/Page.php:996
 msgid "Got it"
 msgstr "알겠습니다"
 
-#: includes/Admin/Page.php:995
+#: includes/Admin/Page.php:996
 msgid "Open settings"
 msgstr "설정 열기"
 
-#: includes/Admin/Page.php:1007
+#: includes/Admin/Page.php:1008
 msgid "SmokyPost is almost ready."
 msgstr "SmokyPost 준비가 거의 끝났습니다."
 
-#: includes/Admin/Page.php:1007
+#: includes/Admin/Page.php:1008
 msgid "Connect this site"
 msgstr "이 사이트 연결"
 
-#: includes/Admin/Page.php:1020
+#: includes/Admin/Page.php:1021
 msgid "You are not allowed to do this."
 msgstr "이 작업을 수행할 권한이 없습니다."
 
-#: includes/Admin/Page.php:1066 includes/Admin/Page.php:1134
+#: includes/Admin/Page.php:1067 includes/Admin/Page.php:1135
 msgid "Please enter a valid e-mail address."
 msgstr "올바른 이메일 주소를 입력하세요."
 
-#: includes/Admin/Page.php:1068
+#: includes/Admin/Page.php:1069
 msgid "Please enter your password."
 msgstr "비밀번호를 입력하세요."
 
-#: includes/Admin/Page.php:1070
+#: includes/Admin/Page.php:1071
 msgid "Please use a password with at least 8 characters."
 msgstr "8자 이상의 비밀번호를 사용하세요."
 
-#: includes/Admin/Page.php:1072
+#: includes/Admin/Page.php:1073
 msgid "Please accept the Terms of Service and the Privacy Policy."
 msgstr "이용 약관과 개인정보 처리방침에 동의하세요."
 
-#: includes/Admin/Page.php:1095
+#: includes/Admin/Page.php:1096
 msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
 msgstr "계정이 준비되었고 이 사이트가 연결되었습니다. 이메일 주소를 확인할 수 있도록 메일을 보냈습니다."
 
-#: includes/Admin/Page.php:1111
+#: includes/Admin/Page.php:1112
 msgid "Signed in. This site is connected."
 msgstr "로그인했습니다. 이 사이트가 연결되었습니다."
 
-#: includes/Admin/Page.php:1117
+#: includes/Admin/Page.php:1118
 msgid "Please enter your license key."
 msgstr "라이선스 키를 입력하세요."
 
-#: includes/Admin/Page.php:1128
+#: includes/Admin/Page.php:1129
 msgid "License activated. This site is connected."
 msgstr "라이선스가 활성화되었습니다. 이 사이트가 연결되었습니다."
 
-#: includes/Admin/Page.php:1137
+#: includes/Admin/Page.php:1138
 msgid "If an account exists for this address, we sent a link to reset the password."
 msgstr "이 주소로 가입된 계정이 있으면 비밀번호 재설정 링크를 보냈습니다."
 
-#: includes/Admin/Page.php:1145
+#: includes/Admin/Page.php:1146
 msgid "This site is disconnected from SmokyPost."
 msgstr "이 사이트와 SmokyPost의 연결이 해제되었습니다."
 
-#: includes/Admin/Page.php:1170
+#: includes/Admin/Page.php:1171
 msgid "Please choose valid dates."
 msgstr "올바른 날짜를 선택하세요."
 
-#: includes/Admin/Page.php:1174
+#: includes/Admin/Page.php:1175
 msgid "The first date must be before the last date."
 msgstr "시작 날짜는 종료 날짜보다 앞서야 합니다."
 
 #. translators: %d: number of items
-#: includes/Admin/Page.php:1188
+#: includes/Admin/Page.php:1189
 #, php-format
 msgid "Cleared %d item from the history."
 msgid_plural "Cleared %d items from the history."
 msgstr[0] "기록에서 %d개 항목을 지웠습니다."
 
-#: includes/Admin/Page.php:1188
+#: includes/Admin/Page.php:1189
 msgid "There was nothing to clear. Items that are still being sent stay in the list."
 msgstr "지울 항목이 없습니다. 아직 전송 중인 기록은 목록에 남아 있습니다."
 
-#: includes/Admin/Page.php:1196
+#: includes/Admin/Page.php:1197
 msgid "We sent the confirmation link again."
 msgstr "확인 링크를 다시 보냈습니다."
 
-#: includes/Admin/Page.php:1246
+#: includes/Admin/Page.php:1247
 msgid "Connected. Now choose the account this site shares to."
 msgstr "연결되었습니다. 이제 이 사이트가 공유할 계정을 선택하세요."
 
-#: includes/Admin/Page.php:1281
+#: includes/Admin/Page.php:1282
 msgid "That plan change has expired. Please choose the plan again."
 msgstr "이 요금제 변경이 만료되었습니다. 요금제를 다시 선택하세요."
 
-#: includes/Admin/Page.php:1293
+#: includes/Admin/Page.php:1294
 msgid "Your plan is being changed. It can take a minute to show here."
 msgstr "요금제를 변경하는 중입니다. 여기에 표시되기까지 1분 정도 걸릴 수 있습니다."
 
-#: includes/Admin/Page.php:1310
+#: includes/Admin/Page.php:1311
 msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
 msgstr "환불이 요청되었고 구독이 취소되었습니다. Paddle이 결제에 사용한 카드로 환불하며, 며칠 걸릴 수 있습니다."
 
 #. translators: 1: page name, 2: platform name
-#: includes/Admin/Page.php:1332
+#: includes/Admin/Page.php:1333
 #, php-format
 msgid "%1$s is now connected to %2$s."
 msgstr "%1$s이(가) 이제 %2$s에 연결되었습니다."
 
-#: includes/Admin/Page.php:1348 includes/Admin/Page.php:1358
+#: includes/Admin/Page.php:1349 includes/Admin/Page.php:1359
 msgid "Settings saved."
 msgstr "설정이 저장되었습니다."
 
-#: includes/Admin/Page.php:1366
+#: includes/Admin/Page.php:1367
 msgid "SmokyPost test e-mail"
 msgstr "SmokyPost 테스트 이메일"
 
-#: includes/Admin/Page.php:1367
+#: includes/Admin/Page.php:1368
 msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
 msgstr "SmokyPost에서 보낸 테스트 이메일입니다. 이 메일을 읽을 수 있다면 SmokyPost 이메일이 정상적으로 도착하는 것입니다."
 
 #. translators: %s: e-mail addresses
-#: includes/Admin/Page.php:1371
+#: includes/Admin/Page.php:1372
 #, php-format
 msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
 msgstr "테스트 이메일을 %s(으)로 보냈습니다. 받은편지함과 스팸 폴더를 확인하세요."
 
 #. translators: %s: error from the mail server
-#: includes/Admin/Page.php:1378
+#: includes/Admin/Page.php:1379
 #, php-format
 msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
 msgstr "테스트 이메일을 보내지 못했습니다: %s 서버, 포트, 암호화를 확인하세요."
 
-#: includes/Admin/Page.php:1379
+#: includes/Admin/Page.php:1380
 msgid "The test e-mail could not be sent. Check the server, port and encryption."
 msgstr "테스트 이메일을 보내지 못했습니다. 서버, 포트, 암호화를 확인하세요."
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1394
+#: includes/Admin/Page.php:1395
 #, php-format
 msgid "Automatic sharing to %s is on."
 msgstr "%s(으)로의 자동 공유가 켜졌습니다."
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1396
+#: includes/Admin/Page.php:1397
 #, php-format
 msgid "Automatic sharing to %s is off."
 msgstr "%s(으)로의 자동 공유가 꺼졌습니다."

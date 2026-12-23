@@ -274,7 +274,7 @@ msgstr "Anda sudah masuk, tetapi akun Anda tidak dapat ditampilkan: %s"
 msgid "Try again"
 msgstr "Coba lagi"
 
-#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:769 includes/Admin/Page.php:825 includes/Editor.php:149 includes/Editor.php:485
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:770 includes/Admin/Page.php:826 includes/Editor.php:149 includes/Editor.php:485
 msgid "Cancel"
 msgstr "Batal"
 
@@ -657,7 +657,7 @@ msgstr "Unduh SmokyPost Pro"
 msgid "The link works for an hour. You can come back here and get a new one any time."
 msgstr "Tautan berlaku selama satu jam. Anda dapat kembali ke sini kapan saja untuk mendapatkan yang baru."
 
-#: includes/Admin/Page.php:678 includes/Admin/Page.php:1319 includes/Api.php:134
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1320 includes/Api.php:134
 msgid "Something went wrong. Please try again."
 msgstr "Terjadi kesalahan. Coba lagi."
 
@@ -703,354 +703,354 @@ msgstr "Pembayaran diproses dengan aman oleh Paddle. Harga dalam dolar AS, dan p
 msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
 msgstr "Perubahan paket berlaku segera. Anda akan melihat dan menyetujui jumlah pastinya sebelum ada yang ditagihkan."
 
-#: includes/Admin/Page.php:728 includes/Admin/Page.php:829
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:830
 msgid "Manage subscription"
 msgstr "Kelola langganan"
 
-#: includes/Admin/Page.php:738
+#: includes/Admin/Page.php:739
 msgid "Queue and calendar"
 msgstr "Antrean dan kalender"
 
-#: includes/Admin/Page.php:739
+#: includes/Admin/Page.php:740
 msgid "Automatic re-sharing"
 msgstr "Berbagi ulang otomatis"
 
-#: includes/Admin/Page.php:740
+#: includes/Admin/Page.php:741
 msgid "Different text for each platform"
 msgstr "Teks berbeda untuk setiap platform"
 
-#: includes/Admin/Page.php:741
+#: includes/Admin/Page.php:742
 msgid "Connection links for clients"
 msgstr "Tautan koneksi untuk klien"
 
-#: includes/Admin/Page.php:756
+#: includes/Admin/Page.php:757
 msgid "Cancel and refund"
 msgstr "Batalkan dan minta pengembalian dana"
 
-#: includes/Admin/Page.php:758
+#: includes/Admin/Page.php:759
 msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
 msgstr "Pengembalian dana tersedia dalam 14 hari sejak pembayaran pertama. Anda dapat menghentikan perpanjangan kapan saja di \"Kelola langganan\"."
 
-#: includes/Admin/Page.php:759 includes/Admin/Page.php:770
+#: includes/Admin/Page.php:760 includes/Admin/Page.php:771
 msgid "Questions about a payment? Write to info@smokypost.com."
 msgstr "Pertanyaan tentang penagihan? Tulis ke info@smokypost.com."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:765
+#: includes/Admin/Page.php:766
 #, php-format
 msgid "You can cancel and get a full refund until %s."
 msgstr "Anda dapat membatalkan dan mendapat pengembalian dana penuh hingga %s."
 
-#: includes/Admin/Page.php:767
+#: includes/Admin/Page.php:768
 msgid "Cancel and get a refund"
 msgstr "Batalkan dan minta pengembalian dana"
 
-#: includes/Admin/Page.php:767
+#: includes/Admin/Page.php:768
 msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
 msgstr "Batalkan langganan dan minta pengembalian dana penuh? Seluruh pembayaran Anda dikembalikan ke kartu yang digunakan. Tidak ada potongan untuk hari yang telah dipakai. Paket Anda berakhir segera dan situs ini kembali ke Free."
 
-#: includes/Admin/Page.php:769
+#: includes/Admin/Page.php:770
 msgid "Yes, cancel and refund"
 msgstr "Ya, batalkan dan kembalikan dana"
 
-#: includes/Admin/Page.php:783 includes/Admin/Page.php:867
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
 msgid "Starter"
 msgstr "Starter"
 
-#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
 msgid "Pro"
 msgstr "Pro"
 
-#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
+#: includes/Admin/Page.php:786 includes/Admin/Page.php:870
 msgid "Agency"
 msgstr "Agency"
 
 #. translators: %s: plan name
-#: includes/Admin/Page.php:794
+#: includes/Admin/Page.php:795
 #, php-format
 msgid "Switch to the %s plan"
 msgstr "Beralih ke %s"
 
 #. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
-#: includes/Admin/Page.php:800
+#: includes/Admin/Page.php:801
 #, php-format
 msgid "You will be charged %1$s today on the card you paid with (%2$s)."
 msgstr "Hari ini %1$s (%2$s) akan ditagihkan ke kartu yang Anda gunakan untuk membayar."
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:803
+#: includes/Admin/Page.php:804
 #, php-format
 msgid "You will be charged %s today on the card you paid with."
 msgstr "Hari ini %s akan ditagihkan ke kartu yang Anda gunakan untuk membayar."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:808
+#: includes/Admin/Page.php:809
 #, php-format
 msgid "Your next renewal stays on %s."
 msgstr "Perpanjangan berikutnya tetap pada %s."
 
-#: includes/Admin/Page.php:811
+#: includes/Admin/Page.php:812
 msgid "Nothing is charged today."
 msgstr "Tidak ada yang ditagihkan hari ini."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:815
+#: includes/Admin/Page.php:816
 #, php-format
 msgid "The price difference is credited at your next renewal on %s."
 msgstr "Selisih harga akan diperhitungkan pada perpanjangan berikutnya, %s."
 
-#: includes/Admin/Page.php:817
+#: includes/Admin/Page.php:818
 msgid "The price difference is credited at your next renewal."
 msgstr "Selisih harga akan diperhitungkan pada perpanjangan berikutnya."
 
-#: includes/Admin/Page.php:820
+#: includes/Admin/Page.php:821
 msgid "Shall we continue?"
 msgstr "Lanjutkan?"
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:823
+#: includes/Admin/Page.php:824
 #, php-format
 msgid "Yes, charge %s"
 msgstr "Ya, tagih %s"
 
-#: includes/Admin/Page.php:823
+#: includes/Admin/Page.php:824
 msgid "Yes, switch plan"
 msgstr "Ya, ubah paket"
 
-#: includes/Admin/Page.php:827
+#: includes/Admin/Page.php:828
 msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
 msgstr "Ingin membayar dengan kartu lain? Buka \"Kelola langganan\", perbarui metode pembayaran, lalu ubah paket lagi."
 
 #. translators: %s: last four digits of a card
-#: includes/Admin/Page.php:855
+#: includes/Admin/Page.php:856
 #, php-format
 msgid "ending in %s"
 msgstr "berakhiran %s"
 
 #. translators: 1: card brand, for example Visa, 2: last four digits
-#: includes/Admin/Page.php:858
+#: includes/Admin/Page.php:859
 #, php-format
 msgid "%1$s ending in %2$s"
 msgstr "%1$s, berakhiran %2$s"
 
-#: includes/Admin/Page.php:866
+#: includes/Admin/Page.php:867
 msgid "Free"
 msgstr "Free"
 
-#: includes/Admin/Page.php:884
+#: includes/Admin/Page.php:885
 msgid "Sharing is paused until you confirm your e-mail address."
 msgstr "Berbagi dijeda sampai Anda mengonfirmasi alamat email Anda."
 
 #. translators: %d: days left
-#: includes/Admin/Page.php:886
+#: includes/Admin/Page.php:887
 #, php-format
 msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
 msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
 msgstr[0] "Konfirmasi alamat email Anda. Jika tidak, berbagi akan dijeda dalam %d hari."
 
-#: includes/Admin/Page.php:889
+#: includes/Admin/Page.php:890
 msgid "Send the link again"
 msgstr "Kirim ulang tautan"
 
-#: includes/Admin/Page.php:922
+#: includes/Admin/Page.php:923
 msgid "Bluesky handle"
 msgstr "Nama pengguna Bluesky"
 
-#: includes/Admin/Page.php:923
+#: includes/Admin/Page.php:924
 msgid "App password"
 msgstr "Kata sandi aplikasi"
 
-#: includes/Admin/Page.php:924
+#: includes/Admin/Page.php:925
 msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
 msgstr "Gunakan kata sandi aplikasi, bukan kata sandi utama Bluesky. Kata sandi ini hanya dapat dipakai oleh aplikasi seperti ini dan dapat Anda hapus kapan saja di Bluesky."
 
-#: includes/Admin/Page.php:925
+#: includes/Admin/Page.php:926
 msgid "How do I get an app password?"
 msgstr "Bagaimana cara mendapatkan kata sandi aplikasi?"
 
 #. translators: %s: link to the Bluesky app password page
-#: includes/Admin/Page.php:926
+#: includes/Admin/Page.php:927
 #, php-format
 msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
 msgstr "Buka %s (atau di Bluesky: Pengaturan > Privasi dan Keamanan > Kata Sandi Aplikasi)."
 
-#: includes/Admin/Page.php:927
+#: includes/Admin/Page.php:928
 msgid "Click \"Add App Password\" and name it SmokyPost."
 msgstr "Klik \"Add App Password\" dan beri nama SmokyPost."
 
-#: includes/Admin/Page.php:928
+#: includes/Admin/Page.php:929
 msgid "Copy the password Bluesky shows and paste it here."
 msgstr "Salin kata sandi yang ditampilkan Bluesky dan tempel di sini."
 
-#: includes/Admin/Page.php:934
+#: includes/Admin/Page.php:935
 msgid "Your Mastodon server"
 msgstr "Server Mastodon Anda"
 
-#: includes/Admin/Page.php:935
+#: includes/Admin/Page.php:936
 msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
 msgstr "Alamat server tempat akun Anda berada, misalnya mastodon.social, atau nama lengkap Anda dalam format @nama@mastodon.social. Anda akan mengizinkan SmokyPost di server tersebut."
 
-#: includes/Admin/Page.php:974
+#: includes/Admin/Page.php:975
 msgid "Signed in. Now choose the account this site shares to."
 msgstr "Anda sudah masuk. Sekarang pilih akun yang akan menjadi tujuan berbagi situs ini."
 
-#: includes/Admin/Page.php:976
+#: includes/Admin/Page.php:977
 msgid "The sign-in was cancelled."
 msgstr "Login dibatalkan."
 
-#: includes/Admin/Page.php:977
+#: includes/Admin/Page.php:978
 msgid "The sign-in did not work. Please try again."
 msgstr "Login gagal. Coba lagi."
 
-#: includes/Admin/Page.php:993
+#: includes/Admin/Page.php:994
 msgid "Good to know:"
 msgstr "Perlu diketahui:"
 
-#: includes/Admin/Page.php:993
+#: includes/Admin/Page.php:994
 msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
 msgstr "SmokyPost membagikan tulisan baru secara otomatis saat dipublikasikan, termasuk yang dibuat oleh plugin lain, alat impor, atau REST API. Anda dapat menyalakan atau mematikan berbagi otomatis per platform di kartu masing-masing di bawah atau di Pengaturan."
 
-#: includes/Admin/Page.php:995
+#: includes/Admin/Page.php:996
 msgid "Got it"
 msgstr "Mengerti"
 
-#: includes/Admin/Page.php:995
+#: includes/Admin/Page.php:996
 msgid "Open settings"
 msgstr "Buka Pengaturan"
 
-#: includes/Admin/Page.php:1007
+#: includes/Admin/Page.php:1008
 msgid "SmokyPost is almost ready."
 msgstr "SmokyPost hampir siap."
 
-#: includes/Admin/Page.php:1007
+#: includes/Admin/Page.php:1008
 msgid "Connect this site"
 msgstr "Hubungkan situs ini"
 
-#: includes/Admin/Page.php:1020
+#: includes/Admin/Page.php:1021
 msgid "You are not allowed to do this."
 msgstr "Anda tidak diizinkan melakukan tindakan ini."
 
-#: includes/Admin/Page.php:1066 includes/Admin/Page.php:1134
+#: includes/Admin/Page.php:1067 includes/Admin/Page.php:1135
 msgid "Please enter a valid e-mail address."
 msgstr "Masukkan alamat email yang valid."
 
-#: includes/Admin/Page.php:1068
+#: includes/Admin/Page.php:1069
 msgid "Please enter your password."
 msgstr "Masukkan kata sandi Anda."
 
-#: includes/Admin/Page.php:1070
+#: includes/Admin/Page.php:1071
 msgid "Please use a password with at least 8 characters."
 msgstr "Gunakan kata sandi minimal 8 karakter."
 
-#: includes/Admin/Page.php:1072
+#: includes/Admin/Page.php:1073
 msgid "Please accept the Terms of Service and the Privacy Policy."
 msgstr "Setujui Ketentuan Layanan dan Kebijakan Privasi."
 
-#: includes/Admin/Page.php:1095
+#: includes/Admin/Page.php:1096
 msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
 msgstr "Akun Anda sudah siap dan situs ini terhubung. Kami mengirim email agar Anda dapat mengonfirmasi alamat Anda."
 
-#: includes/Admin/Page.php:1111
+#: includes/Admin/Page.php:1112
 msgid "Signed in. This site is connected."
 msgstr "Anda sudah masuk. Situs ini terhubung."
 
-#: includes/Admin/Page.php:1117
+#: includes/Admin/Page.php:1118
 msgid "Please enter your license key."
 msgstr "Masukkan kunci lisensi Anda."
 
-#: includes/Admin/Page.php:1128
+#: includes/Admin/Page.php:1129
 msgid "License activated. This site is connected."
 msgstr "Lisensi diaktifkan. Situs ini terhubung."
 
-#: includes/Admin/Page.php:1137
+#: includes/Admin/Page.php:1138
 msgid "If an account exists for this address, we sent a link to reset the password."
 msgstr "Jika ada akun dengan alamat itu, kami telah mengirim tautan untuk mengatur ulang kata sandi."
 
-#: includes/Admin/Page.php:1145
+#: includes/Admin/Page.php:1146
 msgid "This site is disconnected from SmokyPost."
 msgstr "Situs ini telah diputuskan dari SmokyPost."
 
-#: includes/Admin/Page.php:1170
+#: includes/Admin/Page.php:1171
 msgid "Please choose valid dates."
 msgstr "Pilih tanggal yang valid."
 
-#: includes/Admin/Page.php:1174
+#: includes/Admin/Page.php:1175
 msgid "The first date must be before the last date."
 msgstr "Tanggal mulai harus sebelum tanggal akhir."
 
 #. translators: %d: number of items
-#: includes/Admin/Page.php:1188
+#: includes/Admin/Page.php:1189
 #, php-format
 msgid "Cleared %d item from the history."
 msgid_plural "Cleared %d items from the history."
 msgstr[0] "%d entri dihapus dari riwayat."
 
-#: includes/Admin/Page.php:1188
+#: includes/Admin/Page.php:1189
 msgid "There was nothing to clear. Items that are still being sent stay in the list."
 msgstr "Tidak ada yang dihapus. Entri yang masih dikirim tetap ada di daftar."
 
-#: includes/Admin/Page.php:1196
+#: includes/Admin/Page.php:1197
 msgid "We sent the confirmation link again."
 msgstr "Kami mengirim ulang tautan konfirmasi."
 
-#: includes/Admin/Page.php:1246
+#: includes/Admin/Page.php:1247
 msgid "Connected. Now choose the account this site shares to."
 msgstr "Terhubung. Sekarang pilih akun yang akan menjadi tujuan berbagi situs ini."
 
-#: includes/Admin/Page.php:1281
+#: includes/Admin/Page.php:1282
 msgid "That plan change has expired. Please choose the plan again."
 msgstr "Perubahan paket ini telah kedaluwarsa. Pilih paket lagi."
 
-#: includes/Admin/Page.php:1293
+#: includes/Admin/Page.php:1294
 msgid "Your plan is being changed. It can take a minute to show here."
 msgstr "Paket Anda sedang diubah. Mungkin perlu satu menit hingga muncul di sini."
 
-#: includes/Admin/Page.php:1310
+#: includes/Admin/Page.php:1311
 msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
 msgstr "Pengembalian dana diminta dan langganan dibatalkan. Paddle mengembalikan uang ke kartu yang Anda gunakan; ini bisa memakan waktu beberapa hari."
 
 #. translators: 1: page name, 2: platform name
-#: includes/Admin/Page.php:1332
+#: includes/Admin/Page.php:1333
 #, php-format
 msgid "%1$s is now connected to %2$s."
 msgstr "%1$s sekarang terhubung ke %2$s."
 
-#: includes/Admin/Page.php:1348 includes/Admin/Page.php:1358
+#: includes/Admin/Page.php:1349 includes/Admin/Page.php:1359
 msgid "Settings saved."
 msgstr "Pengaturan disimpan."
 
-#: includes/Admin/Page.php:1366
+#: includes/Admin/Page.php:1367
 msgid "SmokyPost test e-mail"
 msgstr "E-mail uji SmokyPost"
 
-#: includes/Admin/Page.php:1367
+#: includes/Admin/Page.php:1368
 msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
 msgstr "Ini adalah e-mail uji dari SmokyPost. Jika Anda bisa membacanya, e-mail dari SmokyPost sampai kepada Anda."
 
 #. translators: %s: e-mail addresses
-#: includes/Admin/Page.php:1371
+#: includes/Admin/Page.php:1372
 #, php-format
 msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
 msgstr "E-mail uji dikirim ke %s. Periksa kotak masuk dan folder spam Anda."
 
 #. translators: %s: error from the mail server
-#: includes/Admin/Page.php:1378
+#: includes/Admin/Page.php:1379
 #, php-format
 msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
 msgstr "E-mail uji tidak dapat dikirim: %s Periksa server, port, dan enkripsi."
 
-#: includes/Admin/Page.php:1379
+#: includes/Admin/Page.php:1380
 msgid "The test e-mail could not be sent. Check the server, port and encryption."
 msgstr "E-mail uji tidak dapat dikirim. Periksa server, port, dan enkripsi."
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1394
+#: includes/Admin/Page.php:1395
 #, php-format
 msgid "Automatic sharing to %s is on."
 msgstr "Berbagi otomatis ke %s dinyalakan."
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1396
+#: includes/Admin/Page.php:1397
 #, php-format
 msgid "Automatic sharing to %s is off."
 msgstr "Berbagi otomatis ke %s dimatikan."

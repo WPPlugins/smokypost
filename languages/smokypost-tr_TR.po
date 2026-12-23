@@ -274,7 +274,7 @@ msgstr "Giriş yaptınız, ancak hesaplarınız listelenemedi: %s"
 msgid "Try again"
 msgstr "Tekrar dene"
 
-#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:769 includes/Admin/Page.php:825 includes/Editor.php:149 includes/Editor.php:485
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:770 includes/Admin/Page.php:826 includes/Editor.php:149 includes/Editor.php:485
 msgid "Cancel"
 msgstr "Vazgeç"
 
@@ -658,7 +658,7 @@ msgstr "SmokyPost Pro'yu indir"
 msgid "The link works for an hour. You can come back here and get a new one any time."
 msgstr "Bağlantı bir saat geçerli. İstediğiniz zaman buraya dönüp yenisini alabilirsiniz."
 
-#: includes/Admin/Page.php:678 includes/Admin/Page.php:1319 includes/Api.php:134
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1320 includes/Api.php:134
 msgid "Something went wrong. Please try again."
 msgstr "Bir şeyler ters gitti. Lütfen yeniden deneyin."
 
@@ -704,356 +704,356 @@ msgstr "Ödemeler Paddle üzerinden güvenle alınır. Fiyatlar ABD doları cins
 msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
 msgstr "Paket değişikliği hemen uygulanır. Tahsilat yapılmadan önce tam tutarı görür ve onaylarsınız."
 
-#: includes/Admin/Page.php:728 includes/Admin/Page.php:829
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:830
 msgid "Manage subscription"
 msgstr "Aboneliği yönet"
 
-#: includes/Admin/Page.php:738
+#: includes/Admin/Page.php:739
 msgid "Queue and calendar"
 msgstr "Kuyruk ve takvim"
 
-#: includes/Admin/Page.php:739
+#: includes/Admin/Page.php:740
 msgid "Automatic re-sharing"
 msgstr "Otomatik yeniden paylaşım"
 
-#: includes/Admin/Page.php:740
+#: includes/Admin/Page.php:741
 msgid "Different text for each platform"
 msgstr "Her platform için ayrı metin"
 
-#: includes/Admin/Page.php:741
+#: includes/Admin/Page.php:742
 msgid "Connection links for clients"
 msgstr "Müşteri bağlantı linkleri"
 
-#: includes/Admin/Page.php:756
+#: includes/Admin/Page.php:757
 msgid "Cancel and refund"
 msgstr "İptal ve iade"
 
-#: includes/Admin/Page.php:758
+#: includes/Admin/Page.php:759
 msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
 msgstr "İade, ilk ödemenizden sonraki 14 gün içinde yapılır. Yenilemeyi istediğiniz zaman aboneliği yönet bölümünden durdurabilirsiniz."
 
-#: includes/Admin/Page.php:759 includes/Admin/Page.php:770
+#: includes/Admin/Page.php:760 includes/Admin/Page.php:771
 msgid "Questions about a payment? Write to info@smokypost.com."
 msgstr "Bir ödemeyle ilgili sorunuz mu var? info@smokypost.com adresine yazın."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:765
+#: includes/Admin/Page.php:766
 #, php-format
 msgid "You can cancel and get a full refund until %s."
 msgstr "%s tarihine kadar iptal edip tam iade alabilirsiniz."
 
-#: includes/Admin/Page.php:767
+#: includes/Admin/Page.php:768
 msgid "Cancel and get a refund"
 msgstr "İptal et ve iade al"
 
-#: includes/Admin/Page.php:767
+#: includes/Admin/Page.php:768
 msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
 msgstr "Aboneliği iptal edip tam iade almak istiyor musunuz? Ödediğiniz her şey, ödeme yaptığınız karta iade edilir. Kullandığınız günler için hiçbir kesinti yapılmaz. Paketiniz hemen sona erer ve bu site ücretsiz pakete döner."
 
-#: includes/Admin/Page.php:769
+#: includes/Admin/Page.php:770
 msgid "Yes, cancel and refund"
 msgstr "Evet, iptal et ve iade al"
 
-#: includes/Admin/Page.php:783 includes/Admin/Page.php:867
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
 msgid "Starter"
 msgstr "Başlangıç"
 
-#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
 msgid "Pro"
 msgstr "Pro"
 
-#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
+#: includes/Admin/Page.php:786 includes/Admin/Page.php:870
 msgid "Agency"
 msgstr "Ajans"
 
 #. translators: %s: plan name
-#: includes/Admin/Page.php:794
+#: includes/Admin/Page.php:795
 #, php-format
 msgid "Switch to the %s plan"
 msgstr "%s paketine geç"
 
 #. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
-#: includes/Admin/Page.php:800
+#: includes/Admin/Page.php:801
 #, php-format
 msgid "You will be charged %1$s today on the card you paid with (%2$s)."
 msgstr "Bugün %1$s tutarında ödeme, ilk ödemeyi yaptığınız karttan (%2$s) çekilecek."
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:803
+#: includes/Admin/Page.php:804
 #, php-format
 msgid "You will be charged %s today on the card you paid with."
 msgstr "Bugün %s tutarında ödeme, ilk ödemeyi yaptığınız kartınızdan çekilecek."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:808
+#: includes/Admin/Page.php:809
 #, php-format
 msgid "Your next renewal stays on %s."
 msgstr "Bir sonraki yenileme tarihi değişmez: %s."
 
-#: includes/Admin/Page.php:811
+#: includes/Admin/Page.php:812
 msgid "Nothing is charged today."
 msgstr "Bugün hiçbir ödeme alınmaz."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:815
+#: includes/Admin/Page.php:816
 #, php-format
 msgid "The price difference is credited at your next renewal on %s."
 msgstr "Fiyat farkı, %s tarihindeki bir sonraki yenilemede hesabınıza yansıtılır."
 
-#: includes/Admin/Page.php:817
+#: includes/Admin/Page.php:818
 msgid "The price difference is credited at your next renewal."
 msgstr "Fiyat farkı, bir sonraki yenilemede hesabınıza yansıtılır."
 
-#: includes/Admin/Page.php:820
+#: includes/Admin/Page.php:821
 msgid "Shall we continue?"
 msgstr "Devam edelim mi?"
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:823
+#: includes/Admin/Page.php:824
 #, php-format
 msgid "Yes, charge %s"
 msgstr "Evet, %s çek"
 
-#: includes/Admin/Page.php:823
+#: includes/Admin/Page.php:824
 msgid "Yes, switch plan"
 msgstr "Evet, paketi değiştir"
 
-#: includes/Admin/Page.php:827
+#: includes/Admin/Page.php:828
 msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
 msgstr "Başka bir kartla ödemek mi istiyorsunuz? Aboneliği yönet bölümünden ödeme yönteminizi güncelleyin, sonra paketi yeniden seçin."
 
 #. translators: %s: last four digits of a card
-#: includes/Admin/Page.php:855
+#: includes/Admin/Page.php:856
 #, php-format
 msgid "ending in %s"
 msgstr "sonu %s"
 
 #. translators: 1: card brand, for example Visa, 2: last four digits
-#: includes/Admin/Page.php:858
+#: includes/Admin/Page.php:859
 #, php-format
 msgid "%1$s ending in %2$s"
 msgstr "%1$s, sonu %2$s"
 
-#: includes/Admin/Page.php:866
+#: includes/Admin/Page.php:867
 msgid "Free"
 msgstr "Ücretsiz"
 
-#: includes/Admin/Page.php:884
+#: includes/Admin/Page.php:885
 msgid "Sharing is paused until you confirm your e-mail address."
 msgstr "E-posta adresinizi onaylayana kadar paylaşım duraklatıldı."
 
 #. translators: %d: days left
-#: includes/Admin/Page.php:886
+#: includes/Admin/Page.php:887
 #, php-format
 msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
 msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
 msgstr[0] "Lütfen e-posta adresinizi onaylayın. Onaylamazsanız paylaşım %d gün sonra durur."
 msgstr[1] "Lütfen e-posta adresinizi onaylayın. Onaylamazsanız paylaşım %d gün sonra durur."
 
-#: includes/Admin/Page.php:889
+#: includes/Admin/Page.php:890
 msgid "Send the link again"
 msgstr "Bağlantıyı yeniden gönder"
 
-#: includes/Admin/Page.php:922
+#: includes/Admin/Page.php:923
 msgid "Bluesky handle"
 msgstr "Bluesky kullanıcı adı (handle)"
 
-#: includes/Admin/Page.php:923
+#: includes/Admin/Page.php:924
 msgid "App password"
 msgstr "Uygulama parolası"
 
-#: includes/Admin/Page.php:924
+#: includes/Admin/Page.php:925
 msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
 msgstr "Ana Bluesky parolanızı değil, bir uygulama parolası kullanın. Yalnızca bunun gibi uygulamalar kullanabilir ve istediğiniz zaman Bluesky'den silebilirsiniz."
 
-#: includes/Admin/Page.php:925
+#: includes/Admin/Page.php:926
 msgid "How do I get an app password?"
 msgstr "Uygulama parolasını nereden alırım?"
 
 #. translators: %s: link to the Bluesky app password page
-#: includes/Admin/Page.php:926
+#: includes/Admin/Page.php:927
 #, php-format
 msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
 msgstr "%s adresini açın (veya Bluesky'de Ayarlar > Gizlilik ve güvenlik > Uygulama parolaları)."
 
-#: includes/Admin/Page.php:927
+#: includes/Admin/Page.php:928
 msgid "Click \"Add App Password\" and name it SmokyPost."
 msgstr "\"Add App Password\" düğmesine tıklayın ve adını SmokyPost koyun."
 
-#: includes/Admin/Page.php:928
+#: includes/Admin/Page.php:929
 msgid "Copy the password Bluesky shows and paste it here."
 msgstr "Bluesky'nin gösterdiği parolayı kopyalayıp buraya yapıştırın."
 
-#: includes/Admin/Page.php:934
+#: includes/Admin/Page.php:935
 msgid "Your Mastodon server"
 msgstr "Mastodon sunucunuz"
 
-#: includes/Admin/Page.php:935
+#: includes/Admin/Page.php:936
 msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
 msgstr "Hesabınızın bulunduğu sunucunun adresi, örneğin mastodon.social, ya da @ad@mastodon.social gibi tam adınız. SmokyPost'u o sunucuda onaylayacaksınız."
 
-#: includes/Admin/Page.php:974
+#: includes/Admin/Page.php:975
 msgid "Signed in. Now choose the account this site shares to."
 msgstr "Giriş yapıldı. Şimdi bu sitenin paylaşacağı hesabı seçin."
 
-#: includes/Admin/Page.php:976
+#: includes/Admin/Page.php:977
 msgid "The sign-in was cancelled."
 msgstr "Giriş iptal edildi."
 
-#: includes/Admin/Page.php:977
+#: includes/Admin/Page.php:978
 msgid "The sign-in did not work. Please try again."
 msgstr "Giriş başarısız oldu. Lütfen yeniden deneyin."
 
-#: includes/Admin/Page.php:993
+#: includes/Admin/Page.php:994
 msgid "Good to know:"
 msgstr "Bilmeniz iyi olur:"
 
-#: includes/Admin/Page.php:993
+#: includes/Admin/Page.php:994
 msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
 msgstr "SmokyPost yeni yazıları yayımlandıkları anda otomatik paylaşır; başka eklentilerin, içe aktarıcıların veya REST API'nin oluşturduğu yazılar da buna dahildir. Otomatik paylaşımı her platform için aşağıdaki kartından veya ayarlar'dan açıp kapatabilirsiniz."
 
-#: includes/Admin/Page.php:995
+#: includes/Admin/Page.php:996
 msgid "Got it"
 msgstr "Anladım"
 
-#: includes/Admin/Page.php:995
+#: includes/Admin/Page.php:996
 msgid "Open settings"
 msgstr "Ayarları aç"
 
-#: includes/Admin/Page.php:1007
+#: includes/Admin/Page.php:1008
 msgid "SmokyPost is almost ready."
 msgstr "SmokyPost neredeyse hazır."
 
-#: includes/Admin/Page.php:1007
+#: includes/Admin/Page.php:1008
 msgid "Connect this site"
 msgstr "Bu siteyi bağlayın"
 
-#: includes/Admin/Page.php:1020
+#: includes/Admin/Page.php:1021
 msgid "You are not allowed to do this."
 msgstr "Bunu yapma yetkiniz yok."
 
-#: includes/Admin/Page.php:1066 includes/Admin/Page.php:1134
+#: includes/Admin/Page.php:1067 includes/Admin/Page.php:1135
 msgid "Please enter a valid e-mail address."
 msgstr "Lütfen geçerli bir e-posta adresi girin."
 
-#: includes/Admin/Page.php:1068
+#: includes/Admin/Page.php:1069
 msgid "Please enter your password."
 msgstr "Lütfen parolanızı girin."
 
-#: includes/Admin/Page.php:1070
+#: includes/Admin/Page.php:1071
 msgid "Please use a password with at least 8 characters."
 msgstr "Lütfen en az 8 karakterli bir parola kullanın."
 
-#: includes/Admin/Page.php:1072
+#: includes/Admin/Page.php:1073
 msgid "Please accept the Terms of Service and the Privacy Policy."
 msgstr "Lütfen hizmet koşulları'nı ve gizlilik politikası'nı kabul edin."
 
-#: includes/Admin/Page.php:1095
+#: includes/Admin/Page.php:1096
 msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
 msgstr "Hesabınız hazır ve bu site bağlandı. Adresinizi onaylamanız için size bir e-posta gönderdik."
 
-#: includes/Admin/Page.php:1111
+#: includes/Admin/Page.php:1112
 msgid "Signed in. This site is connected."
 msgstr "Giriş yapıldı. Bu site bağlandı."
 
-#: includes/Admin/Page.php:1117
+#: includes/Admin/Page.php:1118
 msgid "Please enter your license key."
 msgstr "Lütfen lisans anahtarınızı girin."
 
-#: includes/Admin/Page.php:1128
+#: includes/Admin/Page.php:1129
 msgid "License activated. This site is connected."
 msgstr "Lisans etkinleştirildi. Bu site bağlandı."
 
-#: includes/Admin/Page.php:1137
+#: includes/Admin/Page.php:1138
 msgid "If an account exists for this address, we sent a link to reset the password."
 msgstr "Bu adresle bir hesap varsa parola sıfırlama bağlantısı gönderdik."
 
-#: includes/Admin/Page.php:1145
+#: includes/Admin/Page.php:1146
 msgid "This site is disconnected from SmokyPost."
 msgstr "Bu sitenin SmokyPost bağlantısı kesildi."
 
-#: includes/Admin/Page.php:1170
+#: includes/Admin/Page.php:1171
 msgid "Please choose valid dates."
 msgstr "Lütfen geçerli tarihler seçin."
 
-#: includes/Admin/Page.php:1174
+#: includes/Admin/Page.php:1175
 msgid "The first date must be before the last date."
 msgstr "Başlangıç tarihi bitiş tarihinden önce olmalı."
 
 #. translators: %d: number of items
-#: includes/Admin/Page.php:1188
+#: includes/Admin/Page.php:1189
 #, php-format
 msgid "Cleared %d item from the history."
 msgid_plural "Cleared %d items from the history."
 msgstr[0] "Geçmişten %d kayıt temizlendi."
 msgstr[1] "Geçmişten %d kayıt temizlendi."
 
-#: includes/Admin/Page.php:1188
+#: includes/Admin/Page.php:1189
 msgid "There was nothing to clear. Items that are still being sent stay in the list."
 msgstr "Temizlenecek bir şey yok. Hâlâ gönderilmekte olan kayıtlar listede kalır."
 
-#: includes/Admin/Page.php:1196
+#: includes/Admin/Page.php:1197
 msgid "We sent the confirmation link again."
 msgstr "Onay bağlantısını yeniden gönderdik."
 
-#: includes/Admin/Page.php:1246
+#: includes/Admin/Page.php:1247
 msgid "Connected. Now choose the account this site shares to."
 msgstr "Bağlandı. Şimdi bu sitenin paylaşım yapacağı hesabı seçin."
 
-#: includes/Admin/Page.php:1281
+#: includes/Admin/Page.php:1282
 msgid "That plan change has expired. Please choose the plan again."
 msgstr "Bu paket değişikliğinin süresi doldu. Lütfen paketi yeniden seçin."
 
-#: includes/Admin/Page.php:1293
+#: includes/Admin/Page.php:1294
 msgid "Your plan is being changed. It can take a minute to show here."
 msgstr "Paketiniz değiştiriliyor. Burada görünmesi bir dakika sürebilir."
 
-#: includes/Admin/Page.php:1310
+#: includes/Admin/Page.php:1311
 msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
 msgstr "İade talebiniz alındı ve aboneliğiniz iptal edildi. Paddle parayı ödeme yaptığınız karta iade eder; kartınızda görünmesi birkaç gün sürebilir."
 
 #. translators: 1: page name, 2: platform name
-#: includes/Admin/Page.php:1332
+#: includes/Admin/Page.php:1333
 #, php-format
 msgid "%1$s is now connected to %2$s."
 msgstr "%2$s için %1$s bağlandı."
 
-#: includes/Admin/Page.php:1348 includes/Admin/Page.php:1358
+#: includes/Admin/Page.php:1349 includes/Admin/Page.php:1359
 msgid "Settings saved."
 msgstr "Ayarlar kaydedildi."
 
-#: includes/Admin/Page.php:1366
+#: includes/Admin/Page.php:1367
 msgid "SmokyPost test e-mail"
 msgstr "SmokyPost deneme e-postası"
 
-#: includes/Admin/Page.php:1367
+#: includes/Admin/Page.php:1368
 msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
 msgstr "Bu, SmokyPost'tan gönderilmiş bir deneme e-postasıdır. Bunu okuyabiliyorsanız SmokyPost e-postaları size ulaşıyor demektir."
 
 #. translators: %s: e-mail addresses
-#: includes/Admin/Page.php:1371
+#: includes/Admin/Page.php:1372
 #, php-format
 msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
 msgstr "Deneme e-postası %s adresine gönderildi. Gelen kutunuza ve istenmeyen klasörünüze bakın."
 
 #. translators: %s: error from the mail server
-#: includes/Admin/Page.php:1378
+#: includes/Admin/Page.php:1379
 #, php-format
 msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
 msgstr "Deneme e-postası gönderilemedi: %s Sunucuyu, portu ve şifrelemeyi kontrol edin."
 
-#: includes/Admin/Page.php:1379
+#: includes/Admin/Page.php:1380
 msgid "The test e-mail could not be sent. Check the server, port and encryption."
 msgstr "Deneme e-postası gönderilemedi. Sunucuyu, portu ve şifrelemeyi kontrol edin."
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1394
+#: includes/Admin/Page.php:1395
 #, php-format
 msgid "Automatic sharing to %s is on."
 msgstr "%s için otomatik paylaşım açıldı."
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1396
+#: includes/Admin/Page.php:1397
 #, php-format
 msgid "Automatic sharing to %s is off."
 msgstr "%s için otomatik paylaşım kapatıldı."

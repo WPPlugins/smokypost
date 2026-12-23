@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, bluesky
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.9
+Stable tag: 0.3.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,7 @@ Automatically share new and old posts and pages to your social media accounts. N
 
 SmokyPost shares your WordPress posts and pages to your social media accounts when you publish them. Connect your accounts in a few clicks, choose a page for each platform, and keep publishing as usual. You do not need developer accounts or API keys: you sign in with your normal account and SmokyPost does the rest.
 
-**Available now:** Facebook Pages, Instagram business accounts, Bluesky, Mastodon and Tumblr.
+**Available now:** Facebook Pages, Instagram business accounts, Bluesky, Mastodon and Tumblr. With the SmokyPost Pro add-on you can also share to Google Business Profile.
 
 **Coming soon:** LinkedIn company pages and Threads. The plugin is ready for them, but the platforms have to approve SmokyPost before everyone can connect an account. Until then, connecting these may not work yet. More platforms are on the way.
 
@@ -42,7 +42,7 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 
 = Free and paid plans =
 
-SmokyPost is free to use. The free plan of the SmokyPost service covers one site and 30 items a day, each shared to all the platforms above, with automatic and manual sharing and one-time scheduling. A Pro plan is for people who need more, such as a sharing queue with a calendar, automatic re-sharing of older items, a different text for each platform and links for clients. Plans and prices are listed at https://www.smokypost.com/.
+SmokyPost is free to use. The free plan of the SmokyPost service covers one site and 30 items a day, each shared to all the platforms above, with automatic and manual sharing and one-time scheduling. A Pro plan is for people who need more, such as sharing to Google Business Profile, a sharing queue with a calendar, automatic re-sharing of older items, a different text for each platform and links for clients. Plans and prices are listed at https://www.smokypost.com/.
 
 Everything in this plugin works without paying. The extra Pro features come as a separate add-on plugin, SmokyPost Pro, which you download after paying.
 
@@ -64,7 +64,7 @@ After you connect, the plugin sends:
 * with each request: the address of the site's wp-cron.php. The service calls this address every few minutes, so status updates and e-mail notifications also go out on time on sites with few visitors.
 * when the site is disconnected: whether it was the Disconnect button or deleting the plugin.
 
-Your social account tokens are stored encrypted on the SmokyPost servers in Germany and are never stored on your site. The service then publishes to Facebook and Instagram (Meta Platforms), LinkedIn, Bluesky, Mastodon, Threads (Meta Platforms) and Tumblr on your behalf. For Bluesky it keeps the app password you enter, encrypted, and never your main password. When you remove a platform or disconnect the site, the connection is deleted from the service, and uninstalling the plugin disconnects the site. To have your account data deleted, write to info@smokypost.com or use https://www.smokypost.com/data-deletion/.
+Your social account tokens are stored encrypted on the SmokyPost servers in Germany and are never stored on your site. The service then publishes to Facebook and Instagram (Meta Platforms), LinkedIn, Bluesky, Mastodon, Threads (Meta Platforms) and Tumblr, and with SmokyPost Pro to Google Business Profile, on your behalf. For Bluesky it keeps the app password you enter, encrypted, and never your main password. When you remove a platform or disconnect the site, the connection is deleted from the service, and uninstalling the plugin disconnects the site. To have your account data deleted, write to info@smokypost.com or use https://www.smokypost.com/data-deletion/.
 
 Payments for paid plans are handled by Paddle (Paddle.com Market Limited), which sells the plan to you as the merchant of record. When you choose a paid plan, you are sent to Paddle's secure checkout and Paddle collects your payment details and billing address. SmokyPost never sees or stores your card number, and receives only the information needed to activate your plan (your plan, its renewal status and Paddle's customer and subscription IDs).
 
@@ -88,7 +88,7 @@ No. You sign in with your normal account; SmokyPost uses its own apps.
 
 = Which platforms are supported? =
 
-Facebook Pages, Instagram business and creator accounts, Bluesky accounts, Mastodon accounts (any Mastodon server) and Tumblr blogs work today. LinkedIn company pages and Threads profiles are coming soon: SmokyPost is built for them, but each platform has to approve it before everyone can connect. More platforms are planned.
+Facebook Pages, Instagram business and creator accounts, Bluesky accounts, Mastodon accounts (any Mastodon server) and Tumblr blogs work today. Google Business Profile works with the SmokyPost Pro add-on. LinkedIn company pages and Threads profiles are coming soon: SmokyPost is built for them, but each platform has to approve it before everyone can connect. More platforms are planned.
 
 = Is it free? =
 
@@ -155,6 +155,9 @@ English is the original. Turkish is written and checked by the author, a native 
 5. Settings: content types, message template, hashtags, default image and rules for automatically created items.
 
 == Upgrade Notice ==
+
+= 0.3.10 =
+Google Business Profile is now available with SmokyPost Pro.
 
 = 0.3.9 =
 Pro is available. Find it with the Buy Pro links on the Plugins page and the SmokyPost screen.
@@ -271,6 +274,9 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.3.10 =
+* Google Business Profile is now available with the SmokyPost Pro add-on, and is listed with the Pro features on the Account tab.
 
 = 0.3.9 =
 * SmokyPost Pro can be bought now: a Buy Pro link on the Plugins page and a Buy Pro button on the SmokyPost screen open the plans on the Account tab. They are not shown once you have Pro.

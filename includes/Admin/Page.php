@@ -735,6 +735,7 @@ final class Page {
 	 */
 	private static function render_pro_features() {
 		$features = array(
+			'Google Business Profile',
 			__( 'Queue and calendar', 'smokypost' ),
 			__( 'Automatic re-sharing', 'smokypost' ),
 			__( 'Different text for each platform', 'smokypost' ),
